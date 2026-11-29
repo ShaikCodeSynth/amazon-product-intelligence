@@ -1,0 +1,271 @@
+{
+  "started_at": "2026-11-29T16:40:38",
+  "status": "SUCCESS",
+  "input_file": "data/raw/amazon.csv",
+  "output_file": "data/processed/amazon_clean.parquet",
+  "reviews_file": "data/processed/amazon_reviews.parquet",
+  "quarantine_file": "data/quarantine/amazon_quarantine.csv",
+  "steps": [
+    {
+      "step": "TEXT CLEANING",
+      "rows_before": 1465,
+      "rows_after": 1465,
+      "duration_sec": 0.209,
+      "details": {
+        "Text columns": 16,
+        "Cells trimmed": "697",
+        "Placeholders -> NA": "3",
+        "rating": "1 placeholder(s)",
+        "rating_count": "2 placeholder(s)"
+      }
+    },
+    {
+      "step": "TYPE CONVERSION",
+      "rows_before": 1465,
+      "rows_after": 1465,
+      "duration_sec": 0.009,
+      "details": {
+        "discounted_price": "text -> float64 (currency)",
+        "actual_price": "text -> float64 (currency)",
+        "discount_percentage": "text -> float64 (percentage)",
+        "rating": "text -> float64 (decimal)",
+        "rating_count": "text -> Int64 (integer)",
+        "Invalid values": "0"
+      }
+    },
+    {
+      "step": "REMOVE DUPLICATES",
+      "rows_before": 1465,
+      "rows_after": 1351,
+      "duration_sec": 0.017,
+      "details": {
+        "Exact duplicates": "0 rows removed",
+        "Duplicate product_id": "92 IDs | 114 rows removed",
+        "Kept copy": "highest rating_count",
+        "Unique product_id": "1,351"
+      }
+    },
+    {
+      "step": "MISSING VALUES",
+      "rows_before": 1351,
+      "rows_after": 1348,
+      "duration_sec": 0.009,
+      "details": {
+        "Missing before": "3 cells",
+        "rating": "1 missing -> quarantined",
+        "rating_count": "2 missing -> quarantined",
+        "Rows quarantined": "3",
+        "Missing after": "0 cells (in handled columns)"
+      }
+    },
+    {
+      "step": "CATEGORY SPLIT",
+      "rows_before": 1348,
+      "rows_after": 1348,
+      "duration_sec": 0.033,
+      "details": {
+        "Category depth": "2 to 7 levels",
+        "main_category": "9 unique | top: Electronics",
+        "sub_category": "29 unique | top: Kitchen & Home Appliances",
+        "product_type": "207 unique | top: USB Cables",
+        "Columns added": "main_category, sub_category, product_type"
+      }
+    },
+    {
+      "step": "REVIEW TEXT",
+      "rows_before": 1348,
+      "rows_after": 1348,
+      "duration_sec": 0.17,
+      "details": {
+        "review_title": "1 rows had URLs -> removed",
+        "review_content": "215 rows had URLs -> removed",
+        "reviews_in_data": "min 1 | max 8 | total 10,588 reviews",
+        "Columns added": "reviews_in_data"
+      }
+    },
+    {
+      "step": "OUTLIER FLAGS",
+      "rows_before": 1348,
+      "rows_after": 1348,
+      "duration_sec": 0.007,
+      "details": {
+        "Method": "IQR (k = 1.5), rows are kept",
+        "discounted_price": "209 flagged (15.5%) | limits -2,403.50 to 4,936.50",
+        "actual_price": "185 flagged (13.7%) | limits -4,641.25 to 10,132.75",
+        "rating": "17 flagged (1.3%) | limits 3.30 to 4.90",
+        "rating_count": "130 flagged (9.6%) | limits -21,308.50 to 38,467.50",
+        "Rows with any flag": "350 (26.0%)",
+        "Columns added": "4 (is_<column>_outlier)"
+      }
+    },
+    {
+      "step": "VALIDATION",
+      "rows_before": 1348,
+      "rows_after": 1348,
+      "duration_sec": 0.02,
+      "details": {
+        "rules": 18,
+        "failed_rules": 0
+      }
+    },
+    {
+      "step": "REVIEWS TABLE",
+      "rows_before": 1348,
+      "rows_after": 10588,
+      "duration_sec": 0.032,
+      "details": {
+        "Products": "1,348",
+        "Reviews (rows)": "10,588",
+        "Unique review_id": "9,255",
+        "Unique users": "9,036",
+        "Shared reviews": "759 review_id on more than 1 product",
+        "Repeats removed": "0 (same product + review_id)",
+        "user_name": "filled on 1,340 of 1,348 products (count matched)",
+        "Columns": "product_id, review_position, review_id, user_id, user_name"
+      }
+    }
+  ],
+  "validation": [
+    {
+      "rule": "product_id is unique",
+      "level": "dataset",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "product_id not null",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "product_name not null",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "main_category not null",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "discounted_price not null",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "actual_price not null",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "discount_percentage not null",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "rating not null",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "rating_count not null",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "discounted_price in [1, inf]",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "actual_price in [1, inf]",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "discount_percentage in [0, 100]",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "rating in [1, 5]",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "rating_count in [0, inf]",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "discounted_price <= actual_price",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "product_id matches format",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "img_link matches format",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    },
+    {
+      "rule": "product_link matches format",
+      "level": "row",
+      "failed": 0,
+      "passed": true
+    }
+  ],
+  "quarantined_rows": 3,
+  "reviews_rows": 10588,
+  "final_shape": [
+    1348,
+    24
+  ],
+  "final_dtypes": {
+    "product_id": "str",
+    "product_name": "str",
+    "category": "str",
+    "main_category": "str",
+    "sub_category": "str",
+    "product_type": "str",
+    "discounted_price": "float64",
+    "actual_price": "float64",
+    "discount_percentage": "float64",
+    "rating": "float64",
+    "rating_count": "Int64",
+    "about_product": "str",
+    "user_id": "str",
+    "user_name": "str",
+    "reviews_in_data": "Int64",
+    "review_id": "str",
+    "review_title": "str",
+    "review_content": "str",
+    "img_link": "str",
+    "product_link": "str",
+    "is_discounted_price_outlier": "bool",
+    "is_actual_price_outlier": "bool",
+    "is_rating_outlier": "bool",
+    "is_rating_count_outlier": "bool"
+  },
+  "duration_sec": 0.633
+}

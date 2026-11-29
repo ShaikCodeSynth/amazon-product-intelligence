@@ -1,0 +1,2029 @@
+feature,weight
+word: phone,-1.87415
+"category: Headphones, Earbuds & Accessories",-1.66327
+word: excellent,1.58557
+category: General Purpose Batteries & Battery Chargers,1.42888
+word: bad,-1.32625
+word: mouse,1.3151
+word: awesome,1.30702
+word: charger,1.24948
+word: great,1.24176
+word: sturdy,1.21746
+word: okay,-1.21648
+word: work,-1.19238
+category: External Devices & Data Storage,1.12795
+"category: Printers, Inks & Accessories",-1.02769
+word: small,-0.99492
+word: charging cable,-0.97623
+word: got,0.93473
+word: cover,0.93003
+word: good perfect,0.91018
+word: day,-0.89955
+category: Accessories,0.88846
+word: perfect,0.8763
+word: amazing,0.86284
+word: working,-0.86057
+word: month,-0.85515
+word: better,0.85305
+word: kitchen,0.84649
+word: buy,0.83163
+word: good quality,0.80651
+word: product buy,0.80584
+category: Office Products,0.79508
+word: poor,-0.79453
+word: quality,0.79199
+word: worst,-0.78047
+word: cable good,-0.77731
+word: good best,-0.7679
+word: don buy,-0.76586
+word: price best,0.75687
+word: quality nice,0.75422
+word: best,0.7473
+word: iron,0.74658
+word: long,0.74354
+word: looks,0.74176
+word: installation,0.73859
+word: satisfied good,-0.73658
+word: amazing product,0.73593
+word: price range,-0.73478
+word: ok,-0.72972
+word: superb,0.72636
+word: don,-0.72266
+word: fast charger,0.71417
+category: Craft Materials,0.70981
+word: machine,0.70836
+word: price,-0.70677
+word: purchased,-0.70394
+word: satisfactory,-0.69938
+word: little,0.69185
+word: damaged,-0.69098
+word: heavy,0.68769
+word: working fine,-0.68387
+word: doesn,-0.6666
+word: quality product,0.66605
+word: fast,0.65915
+word: pencil,0.65791
+word: voice,-0.65546
+word: elegant,0.65474
+word: pen,-0.64956
+"category: Heating, Cooling & Air Quality",-0.64878
+word: great quality,0.64076
+word: good good,-0.62941
+word: highly,-0.62918
+word: low,-0.6272
+word: replacement,-0.62488
+word: kids,-0.62452
+word: simple,-0.62298
+word: handle,-0.62036
+word: bit,-0.61803
+word: price good,-0.61165
+word: expensive,0.60991
+word: purpose,-0.60649
+word: issue,-0.60546
+word: product useful,0.60498
+log_actual_price,0.59968
+word: stand,0.59561
+word: gb,0.59543
+word: poor quality,-0.59346
+word: just ok,-0.59115
+word: noise,-0.58579
+word: okay good,-0.58357
+word: carry,0.57823
+word: better good,0.57796
+word: expected,0.57762
+word: date,0.57533
+word: trust,0.57416
+word: quality cable,0.5703
+word: noisy,0.56738
+word: best phone,-0.56135
+word: geyser,0.56119
+word: satisfied product,0.55798
+word: nice quality,0.55708
+word: product review,0.55405
+word: scale,0.54741
+word: product range,0.54686
+word: amazing good,-0.54603
+word: super fast,0.5438
+word: rupees,-0.54285
+word: best product,0.53714
+word: cost,-0.53489
+category: Home & Kitchen,-0.53065
+word: panel,-0.52918
+word: works,0.52897
+word: printer,-0.52323
+word: affordable,0.51862
+word: good original,0.5166
+word: use nice,-0.51592
+word: warranty,-0.51585
+word: bad good,-0.51507
+word: phone nice,-0.51503
+word: buy product,-0.51487
+word: good issues,0.51259
+word: original good,0.51129
+word: excellent good,0.50951
+word: functional,0.50699
+word: bag,-0.50549
+word: missing,-0.50548
+word: original,0.50158
+word: wrist,0.50102
+word: year,-0.5003
+word: durable,0.49774
+word: product super,-0.49688
+word: durability,-0.49479
+word: awesome product,0.49446
+word: speed good,0.49385
+word: low quality,-0.48885
+word: ke,0.48854
+word: exactly,0.4859
+word: waste,-0.48275
+word: worth,-0.48247
+word: online,-0.48227
+word: happy purchase,0.48226
+word: reliable,0.48202
+word: fantastic,0.48105
+word: portable,-0.47993
+category: Wearable Technology,-0.47987
+word: good choice,0.47741
+word: requirements,-0.47683
+word: useful useful,0.47478
+word: check,-0.47414
+word: mixed,-0.47318
+word: short,-0.47314
+word: bad quality,-0.47179
+word: just awesome,0.46915
+word: spare,-0.46891
+word: samsung,-0.46809
+word: unit,-0.46737
+word: connect,-0.46723
+word: hdmi,0.46699
+word: superb good,0.46641
+word: just good,0.46628
+word: button,-0.46596
+word: charging good,0.46181
+word: fine,-0.4609
+word: nice cable,-0.46081
+word: nice nice,-0.45949
+word: good tv,0.45731
+word: product price,-0.45608
+word: good super,0.45422
+word: useful good,0.4539
+word: thank,0.45309
+word: quite good,0.45236
+word: phone requirements,-0.45133
+word: install,0.45018
+word: product got,0.44958
+word: types,-0.44893
+word: new,-0.44877
+word: install nice,0.44815
+word: buying good,-0.44764
+word: steam,0.44657
+word: best charging,-0.44472
+word: pathetic,-0.4434
+word: fine good,-0.44339
+category: Computers & Accessories,0.44229
+word: mouse pad,0.44151
+word: reduced,0.43984
+word: vacuum,-0.43966
+word: mic,-0.43841
+category: Mobiles & Accessories,-0.43818
+word: nice value,-0.43765
+word: saving,-0.43719
+word: phones,0.43594
+category: infrequent_sklearn,-0.43529
+word: charger good,0.43361
+word: exlent,0.43344
+word: money product,0.43328
+word: device,0.43231
+word: updates,-0.4315
+word: weak,-0.43137
+word: mixer,-0.4311
+word: power,-0.43084
+word: ok product,-0.43006
+word: use good,0.42987
+word: flimsy,-0.42962
+word: improvement,-0.42933
+word: felt,0.42902
+word: stick,0.42865
+word: good,0.42447
+word: product easy,0.42428
+word: lid,0.42363
+word: good products,-0.42272
+word: change,0.42223
+word: mixed bag,-0.42208
+word: galaxy mixed,-0.42208
+word: perfect phone,-0.42208
+word: requirements galaxy,-0.42208
+word: mobile good,-0.42188
+word: nicee,0.42151
+word: product best,0.4214
+word: quality excellent,0.42041
+word: upto,0.41984
+word: sound,-0.41855
+word: fabulous,-0.41838
+word: option,-0.418
+word: broken,-0.41715
+word: description,-0.41681
+word: buying,-0.41604
+word: money does,-0.41591
+word: try,0.41523
+word: product good,0.41517
+word: tool,-0.41305
+word: little expensive,0.41295
+word: finished,-0.41253
+word: great value,0.41211
+word: costly,0.41193
+word: given,0.41145
+word: brand,-0.4112
+word: good cable,0.41107
+word: return,-0.411
+word: fast charging,-0.40927
+word: suction,0.40895
+word: service,0.40842
+word: mi,0.4039
+word: damage,-0.4034
+word: complain,0.40328
+word: purchase good,-0.40015
+word: choice,0.39982
+word: basic,-0.39965
+word: mah,-0.39951
+word: brightness,-0.39897
+word: charging really,0.39563
+word: satisfied charging,0.39563
+word: fast value,0.39563
+word: good excellent,0.39508
+word: average,-0.39412
+word: level,-0.39402
+word: box good,0.39388
+word: product cheap,-0.39121
+word: customer,-0.3903
+word: amazon good,-0.38835
+word: smooth,0.38792
+word: useless,-0.38771
+word: running,-0.38737
+word: kodak tv,0.38632
+word: money great,0.38567
+word: money useful,0.38447
+word: time saving,-0.38408
+word: product works,0.3837
+word: quality good,0.3831
+word: battery good,-0.38283
+word: add,-0.38281
+word: product small,-0.38247
+word: compatibility,-0.38114
+word: fine product,0.37995
+word: stylish,0.37952
+word: time,-0.3786
+word: budget mobile,-0.37849
+word: purpose good,-0.37787
+word: problem nice,-0.37657
+word: device good,-0.37642
+word: easy,0.37636
+word: good data,0.37609
+word: light weight,-0.37609
+word: cooking,0.37585
+word: screws,-0.37553
+word: years,0.37501
+word: regular,-0.3735
+word: stand good,0.37285
+word: product working,-0.37185
+word: video,-0.36954
+word: best quality,0.36869
+category: Office Paper Products,0.36805
+word: looking,0.36799
+word: bought,0.36775
+word: review,-0.36737
+word: product excellent,0.36725
+word: good box,0.36695
+word: buy value,-0.36653
+word: quality fast,-0.36629
+word: cable iphone,-0.36629
+word: pricing,0.36625
+word: convenient,-0.36608
+word: features,0.36536
+word: egg,0.36487
+word: damaged product,-0.36425
+word: ambrane,-0.36343
+word: gud,0.36308
+word: camera,-0.36259
+word: ports,-0.36225
+word: decent product,-0.36157
+word: received,-0.36113
+word: handy,-0.3608
+word: good ok,0.3606
+word: product charging,-0.36058
+word: quality bad,-0.35988
+word: required,-0.35892
+word: value nice,-0.35617
+word: cable charging,0.3561
+word: comes,0.35605
+word: sell,-0.35585
+word: good purchase,-0.35584
+word: keys,-0.35501
+category: infrequent_sklearn,0.35476
+word: properly good,-0.35465
+word: pretty,0.35413
+word: solid,0.35359
+word: bar,0.35184
+word: product picture,-0.35128
+word: decent quality,0.35099
+word: product bad,-0.3509
+word: pet,0.35086
+word: sony tv,-0.35066
+word: product right,-0.35023
+word: hard,-0.34976
+word: different,-0.34966
+word: working great,0.34965
+word: product product,-0.34935
+word: calling,-0.34905
+word: choice budget,0.34894
+discount_percentage,-0.34824
+word: price working,-0.34798
+word: delivery,-0.34788
+word: charging nice,-0.34701
+word: like product,-0.34684
+word: product,0.3465
+word: perfect fit,0.34542
+word: premium,0.34519
+word: easily,-0.34515
+word: sleek,0.344
+word: simple use,-0.3435
+word: good mobile,-0.3432
+word: recommend,0.3431
+word: company,-0.34242
+word: long good,0.3413
+word: sound best,-0.34104
+word: proper,-0.34088
+word: product overall,0.34073
+word: superb product,0.34072
+word: good alternative,0.34056
+word: backup,-0.34053
+word: good watch,0.34032
+word: induction stove,-0.34025
+word: nice price,-0.33987
+word: charger nice,0.33944
+word: looks good,0.33927
+word: valuable product,0.33911
+word: worst product,-0.33892
+word: good cord,0.33848
+word: isn,-0.33773
+word: mouse price,0.33692
+word: people,0.33663
+word: strong,0.3362
+word: takes time,-0.33527
+word: value product,0.33515
+word: chopper,0.33462
+word: charging,-0.33457
+word: nicely,-0.33381
+word: things,-0.33378
+word: output,-0.33367
+word: customer service,-0.33288
+word: pad,0.33235
+word: works advertised,0.33191
+word: base,-0.33188
+word: good fine,0.33184
+word: lint,0.33136
+word: remote cover,0.33119
+word: bluetooth,-0.33018
+word: budget friendly,0.33014
+word: waste money,-0.32989
+word: easy handle,-0.32979
+word: minimal usage,-0.32903
+word: iam,-0.32724
+word: good worth,-0.32681
+word: design good,0.32648
+word: ok price,-0.32633
+word: great device,0.32606
+word: perfect price,-0.32605
+word: costly useful,-0.3255
+log_discounted_price,-0.32462
+word: easy install,0.32455
+word: speakers,-0.32414
+word: tv price,0.32389
+word: plus,-0.32281
+word: product great,0.32228
+word: purifier good,0.32226
+word: nice easy,0.32223
+word: utility,-0.32165
+word: costly good,0.32104
+word: cable price,-0.31993
+word: cable value,0.31989
+word: noice,-0.31989
+word: absolutely,0.31976
+word: india,-0.31929
+word: good working,0.31923
+word: parts,-0.31871
+word: buy overall,0.3187
+word: money value,0.3179
+word: good heating,-0.31757
+word: controller,-0.31746
+word: good small,-0.31718
+word: works just,-0.31637
+word: cleaner,-0.31474
+word: pipe,-0.31296
+word: purchase,0.31294
+word: product handy,-0.31267
+word: ideal,-0.31265
+word: good items,0.3105
+word: light good,0.31021
+word: phone worth,-0.31004
+word: deal,0.30939
+word: days,0.30937
+word: price point,0.3092
+word: price worth,-0.30885
+word: apple cable,0.30875
+word: hdmi cable,0.30841
+word: support good,0.30701
+word: operate,-0.307
+word: easy operate,-0.307
+word: good decent,0.30613
+word: charging works,-0.30501
+word: looks like,-0.305
+word: healthy,0.30485
+word: tv sound,-0.30459
+word: classy,0.30444
+word: design,0.30411
+word: headphone,-0.30408
+word: range nice,-0.30407
+word: nice display,-0.30276
+word: good device,0.30253
+word: nice phone,-0.30114
+word: nice serves,-0.30096
+word: perfect size,0.30083
+word: dull,-0.30075
+word: use ok,-0.3
+word: superb quality,0.29888
+word: juicer,0.29871
+word: cables,0.29867
+word: going,0.29838
+word: okay okay,-0.29821
+word: wrong,0.29704
+word: operation,0.29638
+word: terms,0.29625
+word: lcd,-0.29603
+word: super cable,-0.29421
+word: cable type,-0.29421
+word: good braided,-0.29421
+word: product ambrane,-0.29421
+word: type device,-0.29421
+word: issue unit,-0.29421
+word: price issue,-0.29421
+word: good work,-0.2936
+word: dependable,-0.29255
+word: family,-0.29255
+word: writing,-0.29248
+word: boat,-0.29193
+word: beginners,-0.29181
+word: apart,0.29147
+word: adaptor,-0.29102
+word: doesn fit,-0.29101
+word: lot,0.2908
+word: good better,0.29076
+word: clothes,-0.29033
+word: sahi,-0.29014
+word: okay product,-0.28951
+word: laptop stand,0.28921
+word: fryer,0.28916
+word: tracking,0.28891
+word: makes,0.28837
+word: finish,0.2882
+word: early,-0.28792
+word: easy use,0.28762
+word: connectivity good,0.28695
+word: good phone,-0.2868
+word: water purifier,0.28635
+word: product amazon,-0.2863
+word: heat,0.28584
+word: good customer,-0.28565
+word: room,-0.28554
+word: replaced,-0.28459
+word: unit good,-0.28447
+word: extremely,0.28445
+word: budget phone,-0.28443
+word: says,0.2841
+word: samsung smart,-0.28408
+word: tablet,0.28373
+word: best buy,0.28363
+word: buttons,-0.28344
+word: phone budget,-0.28334
+word: storage,0.28328
+word: converter,-0.28192
+word: sufficient,-0.28188
+word: sound quality,-0.2817
+word: app,0.28159
+word: better value,0.28138
+word: heating,-0.28062
+word: havells,0.28039
+word: non,-0.28032
+word: good iron,0.28009
+word: body,-0.27995
+"category: Home Theater, TV & Video",0.27983
+word: good value,0.27857
+word: socket,-0.27827
+word: buy gud,0.27821
+word: didn,-0.27817
+word: changing,-0.27734
+word: outstanding,-0.27703
+word: fan good,0.27692
+word: cons,0.27683
+word: lightweight,-0.27679
+word: purchased good,-0.27583
+word: budget fulfill,-0.27583
+word: phone excellent,-0.27583
+word: fulfill basic,-0.27583
+word: nice features,-0.27583
+word: basic needs,-0.27583
+word: needs affordable,-0.27583
+word: money okie,-0.27583
+word: okie,-0.27583
+word: okie phone,-0.27583
+word: excellent purchased,-0.27583
+word: average phone,-0.27583
+word: fully,0.27447
+word: sent,-0.27447
+word: making,0.27444
+word: pens,-0.27438
+word: feels,0.27416
+word: metal,-0.27401
+word: product does,-0.27393
+word: digital,0.27379
+word: great experience,0.27349
+word: usefull,-0.27299
+word: accessories,0.27259
+word: polished,-0.27231
+word: polished improving,-0.27231
+word: updates best,-0.27231
+word: product itv,-0.27231
+word: budget value,-0.27231
+word: itv,-0.27231
+word: improving,-0.27231
+word: improving updates,-0.27231
+word: working good,-0.27164
+word: like jet,0.27143
+word: time change,0.27143
+word: jet,0.27143
+word: charging like,0.27143
+word: good poor,-0.27109
+word: earphone,-0.27101
+word: perfect good,0.27058
+word: mouse good,0.27009
+word: work good,-0.2697
+word: product single,0.26909
+word: perfect product,0.26841
+word: don know,0.26824
+word: warranty card,-0.2679
+word: definitely,0.26766
+word: box,0.2676
+word: acer,0.26745
+word: usable,-0.26716
+word: touch good,-0.26693
+word: purifier,0.2668
+word: plastic,-0.26656
+word: small size,-0.26595
+word: automatically,-0.26584
+word: range value,-0.26561
+word: paper,0.26559
+word: pretty good,0.26538
+word: great cable,0.26444
+word: better original,0.26392
+word: support,0.26361
+word: product budget,0.26359
+word: diya,0.26346
+word: home good,-0.26308
+word: small good,0.26304
+word: clean,-0.26285
+word: ok best,0.26246
+word: type cable,0.26235
+word: good does,-0.26233
+word: buy nice,0.26202
+word: kodak,0.26186
+word: super good,0.26159
+word: product sturdy,0.26153
+word: good happy,0.26144
+word: thing,0.2613
+word: highly recommended,-0.26118
+word: product used,-0.26069
+word: product wonderful,-0.26038
+word: cell,0.2603
+word: best class,0.26005
+word: good amazing,-0.25999
+word: value,0.25984
+word: good bluetooth,-0.25933
+word: faster,0.25924
+word: best price,-0.25913
+word: grinder,-0.25912
+word: cup,-0.25908
+word: fast good,0.25908
+word: budget price,-0.25904
+word: looks just,-0.25893
+word: work xr,-0.25893
+word: xr,-0.25893
+word: xr good,-0.25893
+word: good dull,-0.25893
+word: dull physical,-0.25893
+word: worked iphone,-0.25893
+word: physical looks,-0.25893
+word: physical,-0.25893
+word: didn work,-0.25893
+word: iphone didn,-0.25893
+word: good price,0.25867
+word: good item,0.25863
+word: nokia,-0.25813
+word: worked,-0.25804
+word: budget good,0.25803
+word: vacuum cleaner,-0.25754
+word: update,0.25735
+word: tv remote,-0.25712
+word: decent,0.2568
+word: amazing value,0.25659
+word: months good,-0.25589
+word: product sound,-0.25554
+word: point,0.25545
+word: tracking touch,0.25538
+word: better bluetooth,0.25538
+word: watch excellent,0.25538
+word: felt good,0.25538
+word: premium looking,0.25538
+word: product tracking,0.25538
+word: touch better,0.25538
+word: good felt,0.25538
+word: looking watch,0.25538
+word: glass,0.2549
+word: cooling,0.25466
+word: product suitable,-0.25454
+word: office use,0.25412
+word: silent,0.25407
+word: original cable,-0.2536
+word: using days,0.25313
+word: fake product,0.25261
+word: television,0.2523
+word: reasonable,0.25216
+word: quality super,-0.25181
+word: using months,-0.25174
+word: just buy,-0.25163
+word: needs,-0.25163
+word: money amazing,0.25117
+word: centre,-0.25096
+word: product nice,0.25075
+word: good elders,-0.25071
+word: elders,-0.25071
+word: product like,-0.24977
+word: keyboard,0.24951
+word: right,-0.24891
+word: just,0.24839
+word: tv using,0.24828
+word: giving,-0.24821
+word: good charger,0.24811
+word: segment,0.24811
+word: prize,-0.24809
+word: headset,-0.24808
+word: picture quality,0.24797
+word: amazon,0.24791
+word: worth buying,-0.24723
+word: charged,0.24622
+word: working months,0.24579
+word: ranjitha,-0.24556
+word: ranjitha good,-0.24556
+word: connectivity,0.24554
+word: charging original,0.24543
+word: noise good,0.24511
+word: make,-0.24503
+word: quality durable,0.24496
+word: cable works,0.24471
+word: books,0.24416
+word: came,-0.24408
+word: weeks,0.24391
+word: upgrade,0.24332
+word: products good,0.24328
+word: good range,0.24326
+word: watch smart,-0.24313
+word: expected good,0.24305
+word: mbps,0.24243
+word: service good,0.24237
+word: case,0.24216
+word: lower,-0.24213
+word: improvements,0.24208
+word: overall,-0.24205
+word: charge,-0.24164
+word: pain,0.24163
+word: using usb,0.24083
+word: usb simply,-0.24048
+word: charging usb,-0.24048
+word: simply perfect,-0.24048
+word: good screen,-0.2396
+word: year use,-0.23958
+word: fancy,0.23923
+word: brands,0.23912
+word: good basic,-0.23906
+word: worthy,0.23906
+word: takes,-0.23828
+word: powerful,-0.23825
+word: best nice,-0.2381
+word: office,0.23767
+word: issues,-0.23755
+word: cable best,0.23694
+word: music,-0.23657
+word: delivered,-0.23639
+word: till,-0.23605
+word: performance,0.23599
+word: good pen,-0.23584
+word: efficient,0.23568
+word: control,0.23561
+word: product little,0.2356
+word: average nice,0.23553
+word: money hai,-0.23526
+word: overall review,-0.23526
+word: hai overall,-0.23526
+word: pros,-0.23514
+word: pros cons,-0.23514
+word: phone normal,-0.23467
+word: technically,-0.23467
+word: worth simple,-0.23467
+word: usage technically,-0.23467
+word: highly worth,-0.23467
+word: good unit,-0.23467
+word: mobile minimal,-0.23467
+word: technically highly,-0.23467
+word: fine nice,-0.2334
+word: cord,-0.23319
+word: comfortable,0.23165
+word: products nice,0.23134
+word: ink,-0.23129
+word: ok ok,0.23091
+word: nice working,0.23052
+word: logitech,0.23024
+word: watt,0.22985
+word: table,0.22962
+word: pay,-0.22956
+word: flaw,0.2292
+word: issues good,-0.22873
+word: additional,0.22799
+word: worth money,-0.22788
+word: heater good,-0.22782
+word: price value,-0.22761
+word: satisfied,0.22761
+word: vs,0.22704
+word: usage,-0.22696
+word: ok good,-0.22684
+word: expect,0.22675
+word: used day,-0.22672
+word: boiler,0.22659
+word: light,-0.22656
+word: quality mouse,-0.22612
+word: product takes,-0.22585
+word: product affordable,0.22575
+word: slow,-0.22527
+word: noise overall,-0.22525
+word: little costly,0.22512
+word: leaking,-0.22506
+word: money quality,0.2249
+word: good geyser,0.22487
+word: replacing,-0.22462
+word: temperature,0.22417
+word: guy,0.22384
+word: installation guy,0.22384
+log_rating_count,0.2237
+word: light working,0.22342
+word: bed,-0.22328
+word: usage good,-0.22306
+word: great phone,-0.2228
+word: minimal,-0.22244
+word: nice worth,0.22229
+word: tv kodak,0.22208
+word: good use,-0.22193
+word: good built,0.22141
+word: friendly tv,0.22041
+word: plz,-0.22037
+word: good machine,0.22032
+word: sony,-0.21983
+word: pin,-0.21938
+word: loud,-0.21909
+word: original mi,0.21836
+word: overpriced,-0.21822
+word: giving stars,-0.21785
+word: good noise,-0.21775
+word: happy product,0.21771
+word: described,-0.21758
+word: multiple,0.21737
+word: poor product,-0.21712
+category: Accessories & Peripherals,-0.21671
+word: camera quality,-0.21665
+word: quality expectations,-0.21665
+word: just fine,-0.21604
+word: product poor,-0.21586
+word: firestick,0.21571
+word: times,-0.21543
+word: use value,-0.21504
+word: quick,0.21477
+word: laga,-0.21463
+word: achha laga,-0.21463
+word: friendly smart,0.21456
+word: size good,0.21456
+word: lenovo,-0.21455
+word: help,-0.21437
+word: going good,0.21418
+word: product time,0.21397
+word: goods,-0.21392
+word: speedy,-0.2138
+word: defective,-0.21323
+word: nice tv,-0.21315
+word: data,0.21281
+word: good deal,0.21276
+word: long lasting,0.21269
+word: lasting,0.21269
+word: flawlessly,0.21256
+word: works flawlessly,0.21256
+word: money spent,0.21213
+word: big,0.21184
+word: money working,-0.21134
+word: worth buy,0.21101
+word: product better,0.21089
+word: connected good,0.21086
+word: connected,0.21086
+word: note,0.21085
+word: good voice,-0.21069
+word: effective good,0.21067
+word: use great,-0.2104
+word: waste product,-0.21031
+word: quality exlent,0.21028
+word: valueable,0.21028
+word: valueable buy,0.21028
+word: touch screen,0.21028
+word: usage camera,0.21028
+word: heating touch,0.21028
+word: exlent mobile,0.21028
+word: discounts heating,0.21028
+word: screen buy,0.21028
+word: mobile valueable,0.21028
+word: device happy,0.21028
+word: bundled discounts,0.21028
+word: discounts,0.21028
+word: vu,-0.21024
+word: battery use,0.20957
+word: valuable,0.20952
+word: loose,-0.20941
+word: care,-0.20919
+word: improved,0.20878
+word: great buy,0.20873
+word: pendrive,0.20796
+word: fantastic good,-0.20735
+word: compact easy,-0.20681
+word: ergonomic,0.20676
+word: space,-0.20664
+word: fine excellent,-0.20633
+word: star,0.20609
+word: good low,0.20586
+word: galaxy,-0.20586
+word: okayish,-0.20538
+word: good performance,0.20514
+word: calls,-0.20491
+word: package,0.20486
+word: buds,-0.20424
+word: good build,0.20392
+word: buy price,0.20389
+word: really fast,0.20364
+word: review good,0.20355
+word: useful,0.20223
+word: quality original,0.20214
+word: wire,-0.20183
+word: mobiles good,-0.20178
+word: compared,-0.20162
+word: center,-0.20148
+word: low price,-0.2012
+word: micro,-0.20061
+word: micro usb,-0.20061
+word: range,-0.20043
+word: awesome good,0.20039
+word: ear,-0.20023
+word: nice products,-0.20022
+word: worth sturdy,0.20016
+word: product reliable,0.20016
+word: sturdy durable,0.20016
+word: durable apple,0.20016
+word: reliable worth,0.20016
+category: Electronics,-0.20006
+word: thanks,-0.2
+word: little slow,-0.19978
+word: minor,-0.1997
+word: transparent,0.19967
+word: use easy,0.19957
+word: good installation,0.19938
+word: available,-0.19927
+word: smoothly,-0.19827
+word: bluetooth connectivity,0.19721
+word: money good,0.19712
+word: recognition,-0.1968
+word: voice recognition,-0.1968
+word: worth price,-0.19612
+word: quite,0.19599
+word: switch,0.19597
+word: received defective,-0.1959
+word: handy good,0.19589
+word: good budget,-0.19575
+word: product home,-0.19542
+word: type,0.19528
+word: good sound,-0.19521
+word: wow,0.19508
+word: does come,0.19508
+word: linux,0.19495
+word: paisa,0.19473
+word: remote control,0.19458
+word: usb,-0.19452
+word: budget amazing,0.19446
+word: mein,-0.1937
+word: love,0.19306
+word: decently,0.19304
+word: capacity gb,0.19293
+word: compatible,-0.19253
+word: budget bad,-0.1925
+word: normal daily,-0.1925
+word: mobile overall,-0.1925
+word: buttery smooth,-0.1925
+word: boring good,-0.1925
+word: phone purchased,-0.1925
+word: sep works,-0.1925
+word: design kinda,-0.1925
+word: kinda boring,-0.1925
+word: purchased sep,-0.1925
+word: boring,-0.1925
+word: phone best,-0.1925
+word: buttery,-0.1925
+word: smooth design,-0.1925
+word: sep,-0.1925
+word: complete package,0.19208
+word: wonderful tv,0.19208
+word: amazon acer,0.19208
+word: complete,0.19208
+word: awful installation,0.19208
+word: television review,0.19208
+word: package nice,0.19208
+word: tv awful,0.19208
+word: service amazon,0.19208
+word: price complete,0.19208
+word: super designed,0.19208
+word: acer television,0.19208
+word: good works,-0.19164
+word: filter,-0.19158
+word: material fast,0.19143
+word: charging costly,0.19143
+word: product support,0.19143
+word: type super,0.19143
+word: charging capabilities,0.19143
+word: cable decent,0.19143
+word: support type,0.19143
+word: quality sturdy,0.19143
+word: capabilities good,0.19143
+word: decent charging,0.19143
+word: capabilities,0.19143
+word: quality ok,-0.1914
+word: place,-0.19138
+word: car,0.19123
+word: rest,-0.19105
+word: consumption,-0.19097
+word: week,-0.19072
+word: delivery good,0.1907
+word: job delivery,0.1907
+word: need purchase,0.1907
+word: good gets,0.1907
+word: budget,-0.19049
+word: good heater,0.19036
+word: buy great,0.18936
+word: experience,0.18907
+word: good fast,-0.1887
+word: option available,-0.18836
+word: good product,-0.18833
+word: easy good,-0.18821
+word: rs average,0.18806
+word: watch enthusiast,0.18806
+word: friendly overall,0.18806
+word: enthusiast,0.18806
+word: person watch,0.18806
+word: accuracy looks,0.18806
+word: having great,0.18806
+word: enthusiast having,0.18806
+word: fancy buy,0.18806
+word: budget rs,0.18806
+word: design accuracy,0.18806
+word: looks fancy,0.18806
+word: buy person,0.18806
+word: gift,-0.1875
+word: helpful,-0.18747
+word: fulfill,-0.1874
+word: good kitchen,0.18691
+word: mind,0.18677
+word: product worthy,-0.18652
+word: fitting,-0.18651
+word: sturdy cable,0.18645
+word: maximum,0.18645
+word: ideal product,-0.18641
+word: range battery,-0.18641
+word: super value,-0.18639
+word: condition,0.18616
+word: touch working,-0.18609
+word: good service,0.18569
+word: hassle,-0.18559
+word: hours,-0.18525
+word: better product,0.18513
+word: old,-0.18496
+word: braided,-0.18495
+word: braided cable,-0.18495
+word: price reduced,0.18455
+word: sabse,-0.18418
+word: good earphones,-0.18393
+word: problems,-0.1833
+word: purchase nice,0.18321
+word: sturdy product,0.18316
+word: miui updates,-0.18226
+word: miui,-0.18226
+word: segment best,-0.18226
+word: don purchase,-0.18226
+word: dependable year,-0.18226
+word: purchase camera,-0.18226
+word: phone dependable,-0.18226
+word: excellent phone,-0.18226
+word: nice software,-0.18226
+word: updates don,-0.18226
+word: future miui,-0.18226
+word: use phone,-0.18226
+word: basic use,-0.18226
+word: future,-0.18226
+word: money afraid,-0.18226
+word: afraid,-0.18226
+word: afraid future,-0.18226
+word: year budget,-0.18226
+word: fitted,-0.18224
+word: auto,0.18178
+word: signal,0.18153
+word: looking good,0.1815
+word: gud product,0.18115
+word: problem,-0.18051
+word: piece,-0.18048
+word: ipad,0.18028
+word: stuff,-0.18022
+word: effective,0.18006
+word: daily use,0.18005
+word: rate,-0.1797
+word: press,-0.17922
+word: blue,-0.17916
+word: capacity,0.17915
+word: product service,0.17897
+word: met,-0.17871
+word: friendly,0.17847
+word: options,0.17842
+word: good used,0.17817
+word: best tv,0.17805
+word: companion,0.17797
+word: best good,-0.17785
+category: Cameras & Photography,-0.17782
+word: wait,0.17747
+word: reasonable price,0.177
+word: does,-0.17638
+word: button working,-0.17608
+word: working perfectly,0.17591
+word: properly,-0.17583
+word: functioning,-0.17561
+category: Home Storage & Organization,-0.1756
+word: rod,-0.17558
+word: advertised,0.17536
+word: android,-0.17478
+word: nice watch,-0.17415
+word: length,-0.174
+word: expectations,-0.17348
+word: quality price,0.1733
+word: size,-0.17311
+word: good mouse,0.17253
+word: battery backup,-0.17245
+word: tap,-0.17233
+word: cable nice,0.17223
+word: gaming mouse,0.1722
+word: needed,0.17152
+word: software,-0.17139
+word: come,-0.17101
+category: Home Audio,-0.17089
+word: seal,-0.17048
+word: loved,0.1704
+word: guys,-0.17031
+word: product compact,0.16984
+word: lag,-0.16981
+word: useful product,-0.16933
+word: delicate,-0.16928
+word: product fan,0.16881
+word: high,-0.16763
+word: use product,-0.16749
+word: product bit,-0.16719
+word: job nice,0.16716
+word: quality amazing,-0.16681
+word: water,-0.16651
+word: nice really,0.16591
+word: really nice,0.16591
+word: usha,0.1658
+word: installation excellent,-0.16562
+word: good portable,-0.16549
+word: longer,0.16506
+word: cheap,-0.16493
+word: product touch,-0.16492
+word: decent good,0.16477
+word: packing,0.16466
+word: included,-0.16453
+word: difficult,-0.16421
+word: money awesome,-0.16413
+word: screen,0.16399
+word: built,0.16396
+word: use amazing,0.16333
+word: authentic,0.1628
+word: product decent,-0.16242
+word: wifi,-0.16196
+word: devices,-0.16195
+word: look,0.16195
+word: wise,0.16166
+word: worthy affordable,0.1616
+word: bahut,-0.16156
+word: tvs,0.16108
+word: clarity,0.16062
+word: ultimate,-0.16059
+word: useful item,0.16002
+word: suited,-0.15936
+word: good worthy,0.15912
+word: tv features,0.15906
+word: good smart,0.15886
+word: ve,0.158
+word: watch,-0.15616
+word: beware bought,0.1559
+word: mobile worth,0.1559
+word: expensive buyers,0.1559
+word: buyers,0.1559
+word: phone little,0.1559
+word: bought mobile,0.1559
+word: flash light,0.1559
+word: flash,0.1559
+word: buyers beware,0.1559
+word: single led,0.1559
+word: led flash,0.1559
+word: price satisfied,0.1559
+word: product value,-0.15567
+word: button doesn,-0.15545
+word: promised,0.15513
+word: designed,0.15447
+word: product really,-0.15436
+word: audio,-0.15392
+word: product don,-0.15358
+word: improve,-0.15309
+word: cut,-0.15271
+word: said,-0.15271
+word: free,-0.15218
+word: good condition,0.15175
+word: saver,-0.15172
+word: defective product,-0.15066
+word: good mark,0.1504
+word: single,0.15021
+word: lovers,-0.14994
+word: delivered good,-0.14984
+word: gadget,0.1495
+word: cable,0.14946
+word: good little,0.14835
+word: useless product,-0.14817
+word: videos,-0.14804
+word: priced,-0.14797
+word: black,0.14794
+word: disk,-0.14747
+word: class,0.14735
+word: kind,-0.14724
+word: kafi,-0.1471
+word: suitable,-0.14706
+word: person,0.14624
+word: worth nice,0.14461
+word: hot water,-0.14453
+word: sales,-0.14428
+word: quality value,-0.14402
+word: nice use,0.1436
+word: happy performance,-0.14318
+word: overall satisfied,0.14303
+word: expansive,-0.14278
+word: like original,-0.14263
+word: great good,-0.14221
+word: soft,-0.14186
+word: induction,0.14175
+word: charm,-0.14133
+word: colour,0.14133
+word: best market,-0.14104
+word: color good,-0.14073
+word: charging speed,-0.14062
+word: ringtone sound,-0.14051
+word: ringtone,-0.14051
+word: exam preparing,-0.14051
+word: brand needs,-0.14051
+word: quickly nokia,-0.14051
+word: center button,-0.14051
+word: students center,-0.14051
+word: centre key,-0.14051
+word: button good,-0.14051
+word: runs,-0.14051
+word: key nice,-0.14051
+word: good exam,-0.14051
+word: improve ringtone,-0.14051
+word: runs quickly,-0.14051
+word: preparing,-0.14051
+word: needs improve,-0.14051
+word: battery runs,-0.14051
+word: preparing students,-0.14051
+word: nokia trusted,-0.14051
+word: exam,-0.14051
+word: super,0.14036
+word: camera good,-0.14021
+word: model,-0.13998
+word: good damaged,-0.13977
+word: pen drive,-0.13975
+word: good type,0.13887
+word: android auto,0.13816
+word: really worth,0.13791
+word: battery,-0.13782
+word: gets job,0.13758
+word: speeds,0.1372
+word: tasty,0.13706
+word: good need,0.13685
+word: sound bass,0.13648
+word: clear,-0.13617
+word: quality awesome,0.13615
+word: worth using,0.13614
+word: mi worth,0.13614
+word: using years,0.13614
+word: thinking twice,0.13614
+word: price mi,0.13614
+word: thinking,0.13614
+word: good thinking,0.13614
+word: expect mi,0.13614
+word: tv average,0.13614
+word: mi smart,0.13614
+word: book,-0.1361
+word: higher,-0.13588
+word: ll,0.1358
+word: comfort,-0.13568
+word: disconnecting,0.13568
+word: bad product,0.13543
+word: durable cable,0.13483
+word: mom,0.13476
+word: laptops,0.13455
+word: affordable price,0.13449
+word: expensive product,0.1344
+word: expected better,0.13423
+word: good temper,0.13423
+word: like gb,0.13423
+word: temper glasses,0.13423
+word: istalle,0.13423
+word: range expected,0.13423
+word: temper,0.13423
+word: gb working,0.13423
+word: gb apart,0.13423
+word: glasses istalle,0.13423
+word: glasses,0.13423
+word: better battery,0.13423
+word: properly gb,0.13423
+word: istalle properly,0.13423
+word: drawbacks,-0.13422
+word: adapter,-0.13402
+word: good don,-0.13315
+word: money works,0.13314
+word: stick nice,0.13277
+word: product power,-0.13273
+word: product using,0.13169
+word: tha,0.13168
+word: rs,0.13147
+word: initial,-0.13142
+word: somewhat,0.13103
+word: medium,-0.13094
+word: good water,-0.13086
+word: difference,0.13061
+word: students,-0.13053
+word: serves,0.1305
+word: kent,-0.12966
+word: stability,-0.12963
+word: quickly,-0.12946
+word: fabric,-0.12886
+word: scroll wheel,-0.12873
+word: purchase average,0.12864
+word: hype,0.12853
+word: average quality,0.12844
+word: ultra,0.12831
+word: lg,0.12821
+word: brightness automatically,-0.12796
+word: sunlight,-0.12796
+word: sunlight good,-0.12796
+word: mobile price,-0.12796
+word: mein sabse,-0.12796
+word: place sunlight,-0.12796
+word: good camera,-0.12796
+word: expectations camera,-0.12796
+word: mast phone,-0.12796
+word: controls brightness,-0.12796
+word: sabse mast,-0.12796
+word: dark place,-0.12796
+word: gaming touch,-0.12796
+word: budget mein,-0.12796
+word: picture sound,0.12791
+word: cord length,-0.12731
+word: excellent product,0.12729
+word: perfect great,0.12709
+word: apple,0.12687
+word: change good,0.12635
+word: pen good,-0.12608
+word: low budget,0.12604
+word: good home,-0.12592
+word: kinda,-0.12586
+word: rahta hai,0.12447
+word: use stas,0.12447
+word: rahta,0.12447
+word: know activate,0.12447
+word: hai speed,0.12447
+word: advertise good,0.12447
+word: advertise,0.12447
+word: warantee good,0.12447
+word: costly excellent,0.12447
+word: diya kyuki,0.12447
+word: nahi diya,0.12447
+word: stas,0.12447
+word: activate warantee,0.12447
+word: activate,0.12447
+word: hi rahta,0.12447
+word: gb hi,0.12447
+word: kyuki capacity,0.12447
+word: kyuki,0.12447
+word: storage good,0.12447
+word: speed advertise,0.12447
+word: stas nahi,0.12447
+word: warantee,0.12447
+word: save,-0.12362
+word: money ok,0.1235
+word: sure,-0.12339
+word: pocket,-0.12212
+word: tv good,0.12207
+word: best performance,0.12195
+word: just wow,-0.12176
+word: product user,0.12173
+word: say,0.12153
+word: rupe,-0.1209
+word: bought rs,-0.1209
+word: losing strength,-0.1209
+word: cable mobiles,-0.1209
+word: dilivery charge,-0.1209
+word: better bought,-0.1209
+word: rs best,-0.1209
+word: dilivery,-0.1209
+word: strength sahi,-0.1209
+word: ki,-0.1209
+word: speeds cheapest,-0.1209
+word: ki dilivery,-0.1209
+word: rupe ki,-0.1209
+word: bs rupe,-0.1209
+word: cheapest micro,-0.1209
+word: cheapest,-0.1209
+word: sahi bs,-0.1209
+word: market boat,-0.1209
+word: boat better,-0.1209
+word: bs,-0.1209
+word: cable market,-0.1209
+word: metal pin,-0.1209
+word: pin losing,-0.1209
+word: look good,0.12089
+word: product awesome,-0.11997
+word: maker,-0.1197
+word: quick good,0.1193
+word: job good,0.11922
+word: heater,0.11922
+word: item good,-0.11895
+word: blower,0.11881
+word: build quality,-0.11832
+word: economical,0.11822
+word: nice iron,0.11822
+word: fan,0.1181
+word: speed,-0.11788
+word: use working,-0.11777
+word: connection,0.11706
+word: forbes,-0.11703
+word: eureka forbes,-0.11703
+word: eureka,-0.11703
+word: beautiful,-0.117
+word: monitor,0.1169
+word: good fan,0.11656
+word: good batteries,0.11652
+word: customer support,-0.11641
+word: lags,0.11615
+word: garbage,0.11615
+word: lags garbage,0.11615
+word: super picture,0.11615
+word: os,0.11615
+word: os lags,0.11615
+word: tv getting,0.11615
+word: getting good,0.11615
+word: experience fantastic,0.11615
+word: garbage quality,0.11615
+word: fantastic super,0.11615
+word: price os,0.11615
+word: charges,0.11596
+word: nice charging,0.11582
+word: duty,-0.11581
+word: life good,0.11541
+word: buy best,0.11519
+word: details,-0.11516
+word: linux support,0.11514
+word: handle great,0.11514
+word: packaging features,0.11514
+word: linux model,0.11514
+word: speed perfect,0.11514
+word: model antenna,0.11514
+word: build connectivity,0.11514
+word: features linux,0.11514
+word: say brands,0.11514
+word: lesser price,0.11514
+word: price easy,0.11514
+word: design build,0.11514
+word: does say,0.11514
+word: connectivity range,0.11514
+word: range packaging,0.11514
+word: brands available,0.11514
+word: nice little,0.11507
+word: car good,0.11465
+word: high value,0.11457
+word: god,-0.11441
+word: nice works,0.11431
+word: exchange,0.11391
+word: good power,0.11381
+word: wanted,0.11361
+word: battery life,0.11326
+word: product worst,-0.113
+word: material good,-0.1127
+word: nice pen,-0.11099
+word: price nice,0.11093
+word: does job,-0.11089
+word: user friendly,0.11025
+word: iron good,0.10987
+word: wire good,-0.10981
+word: neat,-0.10961
+word: bright,-0.10937
+reviews_in_data,-0.10909
+word: smartwatch,0.10891
+word: helpful product,-0.10889
+word: food,-0.10874
+word: air,0.10843
+word: mid,-0.10838
+word: stable,-0.10824
+word: good nice,-0.10787
+word: sound good,0.10782
+word: shown,-0.10775
+word: volume,-0.10774
+word: quality sound,-0.10765
+word: product life,0.10733
+word: product received,0.10687
+word: featured,0.10677
+word: best value,-0.10675
+word: serve,0.10674
+word: serve purpose,0.10674
+word: good okay,-0.10604
+word: price high,-0.10545
+word: users,-0.10541
+word: vaccum cleaner,-0.10536
+word: vaccum,-0.10536
+word: comparing,0.1052
+word: good affordable,0.1051
+word: phone good,-0.10499
+word: hd,-0.10493
+word: defect,-0.10471
+word: really liked,0.10466
+word: transfer,-0.10446
+word: data transfer,-0.10446
+word: need,0.10433
+word: nice product,0.1035
+word: indoor,0.10334
+word: earphones,0.10302
+word: attractive,0.103
+word: getting,-0.10258
+word: product reasonable,0.10255
+word: budget segment,-0.10245
+word: helps,-0.10223
+word: hand,0.10222
+word: weight,-0.10217
+word: stove,-0.1018
+word: items,0.10162
+word: outlet,0.10158
+word: friendly good,0.10116
+word: frother,0.10093
+word: grade,-0.10075
+word: good received,0.10065
+word: normal use,-0.10009
+word: badhiya,-0.09988
+word: think,0.09936
+word: worthy money,0.09927
+word: worth purchase,-0.09893
+word: rating,0.09821
+word: ok nice,0.09816
+word: range budget,-0.09768
+word: best purchase,-0.09727
+word: table good,-0.09683
+word: tv,-0.09667
+word: good material,-0.09648
+word: does work,-0.09628
+word: material,-0.09599
+word: supplied,-0.09562
+word: beware,-0.09548
+word: serves purpose,-0.09547
+word: compare,-0.09529
+word: smoothies,-0.09524
+word: hot,-0.09524
+word: ordered,-0.09484
+word: working properly,-0.09483
+word: inch,0.09458
+word: just perfect,-0.09326
+word: mobile,-0.0932
+word: hai good,-0.09317
+word: hold,-0.09313
+word: excellent quality,-0.09309
+word: money better,0.09306
+word: tv best,0.09306
+word: alternative,0.0929
+word: better nice,0.09277
+word: way,0.09242
+word: product low,-0.09228
+word: flexible,0.09193
+word: trusted,-0.09161
+word: function,0.09145
+word: perfect working,-0.09115
+word: dont,-0.09108
+word: best cable,-0.09065
+word: really good,-0.09061
+word: tank,0.09059
+word: speaker,-0.0902
+word: range good,-0.09017
+word: good charging,-0.09
+word: write,0.08996
+word: budget product,0.08994
+word: super product,0.08967
+word: battery sound,0.08958
+word: channel,0.08945
+word: watch nice,0.08937
+word: time good,-0.08893
+word: thank amazon,-0.08887
+word: honest,-0.08873
+word: experience good,0.08833
+word: hi,0.08802
+word: awesome best,0.08797
+word: product looks,-0.08768
+word: genuine,-0.08736
+word: helping,0.0873
+word: liked good,0.08715
+word: genuine product,0.08697
+word: dark,0.08671
+word: easy clean,-0.08665
+word: money compact,0.08656
+word: works expected,0.08633
+word: fit,0.08591
+word: product watch,0.08548
+word: fast charge,0.08518
+word: copy,-0.08502
+word: home,-0.08492
+word: product fast,0.08487
+word: penny,0.08486
+word: worth penny,0.08486
+word: recommended good,0.08485
+word: fake,0.08451
+word: data cable,0.08446
+word: compact,0.08443
+word: good bad,-0.08389
+word: reviews,0.0838
+word: good superb,0.08379
+word: product expected,-0.08366
+word: earbuds,0.08332
+word: equipment,-0.0833
+word: satisfying,-0.08301
+word: fool worst,-0.08295
+word: nd automatically,-0.08295
+word: problem phone,-0.08295
+word: watch connecting,-0.08295
+word: disconnecting phone,-0.08295
+word: supplied later,-0.08295
+word: product supplied,-0.08295
+word: later exchanged,-0.08295
+word: price low,-0.08295
+word: connecting problem,-0.08295
+word: exchanged battery,-0.08295
+word: make fool,-0.08295
+word: phone nd,-0.08295
+word: life amezing,-0.08295
+word: exchanged,-0.08295
+word: just watch,-0.08295
+word: fool,-0.08295
+word: packaging,-0.08236
+word: low good,0.08231
+word: money easy,-0.0823
+word: ssd,0.08207
+word: money don,0.08189
+word: cover good,0.08176
+word: bass,-0.0816
+word: tb,0.0815
+word: product overpriced,0.0811
+word: coffee,-0.08069
+word: packed,-0.08046
+word: gets,-0.08032
+word: awesome sound,0.08017
+word: months,-0.08012
+word: cleaning,0.07982
+word: taste,0.07971
+word: mark good,0.07935
+word: best budget,0.07926
+word: cold,0.07919
+word: entry,-0.07902
+word: entry level,-0.07902
+word: good sturdy,0.07886
+word: sturdy good,0.07883
+word: pack,-0.07881
+word: normal,-0.07876
+word: ok value,-0.07874
+word: boult,-0.07871
+word: boult audio,-0.07871
+word: good thank,-0.07862
+word: product use,0.0784
+word: happy good,0.07834
+word: affordable product,0.07792
+word: hdd,0.0779
+word: customer care,-0.07728
+word: health,0.07727
+word: watch good,0.07701
+word: power bank,-0.077
+word: bank,-0.077
+word: value money,0.07691
+word: use overall,0.07679
+word: typing,-0.07661
+word: expected best,0.07658
+category: Networking Devices,-0.07615
+word: good really,0.07608
+word: flaws,-0.07588
+word: ok quality,0.07545
+word: precision,0.0754
+word: color,0.07536
+word: vfm,-0.07508
+word: product built,-0.07454
+word: beautiful product,-0.0745
+word: lovely,0.07401
+word: products,-0.07368
+word: pricey,0.07363
+word: extra,0.07354
+word: faulty,-0.0733
+word: item,0.07297
+word: drive,-0.07296
+word: problem good,-0.07248
+word: keeps,0.07229
+word: read review,-0.07229
+word: picture,0.07201
+word: quality okay,-0.07199
+word: grill,-0.07178
+word: upto mark,-0.07162
+word: disappointed,0.07155
+word: headphones,-0.07126
+word: protector,0.07012
+word: connecting,0.07008
+word: nice design,0.06958
+word: ful,0.06952
+word: use best,0.06948
+word: used,-0.06933
+word: good durable,-0.06926
+word: good music,-0.06889
+word: motor,0.06823
+word: money worth,0.06821
+word: remote working,-0.06818
+word: product performance,0.06803
+word: buy trust,0.06803
+word: using,-0.06745
+word: accuracy,-0.06726
+word: nice excellent,0.06686
+word: high quality,0.0668
+word: range best,0.06672
+word: smart,-0.06669
+word: minutes,0.06647
+word: average good,-0.0663
+word: store,0.06596
+word: supports,-0.06589
+word: original product,0.06556
+word: head phone,-0.06555
+word: head,-0.06555
+word: charger original,-0.06483
+word: good awesome,0.06419
+word: just like,0.06349
+word: good average,0.06322
+word: best use,0.06308
+word: steel,0.06305
+word: good day,-0.06263
+word: features make,0.0625
+word: led,-0.0622
+word: correctly,-0.06219
+word: cheap best,0.06205
+word: product perfect,-0.06119
+word: replace,-0.06087
+word: great product,0.05999
+word: rough,-0.05989
+word: winter,0.05955
+word: product quality,0.05862
+word: quantity,-0.0586
+word: good keyboard,0.05838
+word: product costly,0.05838
+word: weight good,0.05837
+word: water heater,0.05835
+word: installation service,0.05812
+word: quality worth,0.05781
+word: selfie stick,-0.05753
+word: selfie,-0.05753
+word: house,-0.05748
+word: spent,0.0574
+word: deal price,-0.05737
+word: external,-0.05718
+word: solution,-0.05665
+word: cheap quality,-0.05655
+word: good cheap,0.0564
+word: product just,-0.05633
+word: cons great,0.05603
+word: small family,-0.05595
+word: heated,-0.05592
+word: sized,0.0559
+word: fits,0.05569
+word: perfect budget,0.05569
+word: ro,-0.05569
+word: pouch,-0.05562
+word: good looking,0.05561
+word: use superb,-0.05553
+word: good just,-0.05457
+word: remove,-0.05432
+word: price great,0.05419
+word: fot,0.05415
+word: according,0.05412
+word: according price,0.05412
+word: quality storage,0.05404
+word: rs good,-0.05363
+word: daily,0.05361
+word: day day,-0.0535
+word: notebook good,-0.05339
+word: far,0.05336
+word: nd,-0.05331
+word: quality material,0.05309
+word: hassle free,-0.05291
+word: key,0.05283
+word: built quality,0.05268
+word: remote,-0.05264
+word: good looks,0.05248
+word: starter,-0.0523
+word: really,0.05212
+word: perfectly,0.05212
+word: stopped,-0.05198
+word: pocket friendly,-0.05182
+word: major,-0.05172
+word: like good,-0.05158
+word: robust,0.05156
+word: quality best,0.05088
+word: nice good,0.05052
+word: working expected,-0.05051
+word: mentioned,0.0503
+word: issue good,0.04999
+word: little bit,0.04955
+word: quality great,0.04928
+word: goog,-0.04916
+word: simple effective,0.04911
+word: works perfect,0.04908
+word: charger quality,-0.04907
+word: plug play,-0.04877
+word: play,-0.04877
+word: poor battery,0.04848
+word: otg,0.04813
+word: later,0.04804
+word: antenna,-0.04788
+word: able,-0.04739
+word: inside,-0.04733
+word: electric,-0.04689
+word: big size,0.04686
+word: product amazing,-0.04668
+word: great best,0.04602
+word: slightly,-0.04585
+word: money nice,-0.04556
+word: bundled,0.04461
+word: magic,-0.04435
+word: twice,0.04423
+word: happy,0.0442
+word: product strong,0.044
+word: mast,0.04395
+word: product satisfied,-0.04346
+word: provide,-0.04301
+word: recommend buy,-0.04217
+word: cable quality,0.04203
+word: meet,0.04178
+word: descent,-0.04168
+word: price works,-0.04163
+word: sturdy micro,-0.04155
+word: price buy,0.04142
+word: product need,-0.04128
+word: order,0.04114
+word: laptop,-0.04113
+word: pro,0.04087
+word: hai,-0.04086
+word: good gaming,0.04063
+word: mobiles,-0.04062
+word: charging speeds,0.0406
+word: good buy,-0.04048
+word: working nice,0.04015
+word: help exchange,-0.03986
+word: exchange return,-0.03986
+word: phone pouch,-0.03986
+word: thankful,-0.03986
+word: plz help,-0.03986
+word: pouch received,-0.03986
+word: good pricerange,-0.03986
+word: phone properly,-0.03986
+word: return ll,-0.03986
+word: nice sound,-0.03986
+word: sound wonderful,-0.03986
+word: properly plz,-0.03986
+word: received overall,-0.03986
+word: thankful worth,-0.03986
+word: money head,-0.03986
+word: ll thankful,-0.03986
+word: pricerange working,-0.03986
+word: pricerange,-0.03986
+word: holder,-0.03978
+word: click,0.03977
+word: buy good,0.03893
+word: value price,0.03833
+word: buy ok,-0.03791
+word: quality remote,0.03764
+word: product okay,-0.03762
+word: prompt,-0.03715
+word: good useful,0.03696
+word: simply,0.03667
+word: quality works,0.03665
+word: money,0.0365
+word: best deal,0.03626
+word: disconnected,-0.03611
+word: decent buy,0.03611
+word: range great,-0.03598
+word: did,0.03597
+word: ok satisfied,0.03572
+word: awful,-0.03571
+word: offered,-0.0356
+word: worth product,-0.03533
+word: tight,-0.03506
+word: provided,0.03498
+word: tiny,-0.03472
+word: stylus,0.0346
+word: set,-0.03453
+word: good beginners,-0.03442
+word: display,0.03429
+word: losing,0.034
+word: far good,-0.03366
+word: scroll,-0.03362
+word: average product,0.03357
+word: plug,0.03316
+word: heats,0.03231
+word: good great,0.03224
+word: packaging good,-0.03223
+word: overall ok,0.03217
+word: stops,-0.03177
+word: day use,0.03151
+word: product kitchen,0.03146
+word: cute,0.0314
+word: overall good,-0.03136
+word: good stand,0.03127
+word: flaws good,0.0312
+word: great deal,0.03111
+word: user,-0.03072
+word: boil,-0.03045
+word: product superb,0.03038
+word: know,-0.03003
+word: notes,-0.02977
+word: does support,-0.02976
+word: fair,-0.02966
+word: works fine,0.02961
+word: charge good,-0.02908
+word: works good,0.02888
+word: photo,-0.0283
+word: ui,-0.02814
+word: nahi,-0.0281
+word: poor good,0.02802
+word: okay use,-0.0279
+word: detailed,-0.02743
+word: cable support,0.02743
+word: product worth,0.0269
+word: job,0.02677
+word: achha,-0.0265
+word: product description,0.02641
+word: performance good,-0.02636
+word: impressive,-0.0263
+word: good packaging,0.02594
+word: trusted brand,-0.0258
+word: holding,-0.02557
+word: stopped working,-0.02537
+word: want,0.02533
+word: like,-0.02453
+word: veri,0.02449
+word: stars,-0.02444
+word: smart watch,-0.02421
+word: lover,0.02411
+word: controls,0.0234
+word: size small,-0.02333
+word: kettle,0.02315
+word: worthy product,-0.02286
+word: buy normal,-0.02279
+word: router,0.02262
+word: doesn work,-0.02136
+word: lesser,-0.0213
+word: provider,0.02104
+word: proof,0.02068
+word: gap,0.02055
+word: wired,-0.02043
+word: good size,-0.02029
+word: gaming,-0.02018
+word: misleading,0.02011
+word: quality durability,-0.01951
+word: installation experience,-0.01948
+word: camera phone,0.01936
+word: cook,-0.0192
+word: good light,-0.01875
+word: seller,0.01866
+word: satisfaction,-0.01855
+word: supporting,0.01845
+word: remote works,0.01814
+word: having,0.01684
+word: notebook,0.01679
+word: support fast,-0.01604
+word: nice,-0.016
+word: bit expensive,-0.016
+word: touch,-0.01591
+word: liked,0.01577
+word: beast,0.01539
+word: port,0.01479
+word: money average,0.01466
+word: nice gadget,-0.01447
+word: super nice,0.01439
+word: usb cable,0.01417
+word: tv working,0.01376
+word: strength,0.01344
+word: accurate,0.01328
+word: good plastic,-0.01325
+word: product average,-0.01315
+word: long time,-0.01266
+word: overall nice,-0.01243
+word: money best,-0.01233
+word: good cost,0.01223
+word: feature,-0.01191
+word: product durability,-0.01152
+category: Kitchen & Home Appliances,-0.01141
+word: standard,-0.01141
+word: use,0.01128
+word: great tv,-0.01115
+word: room heater,-0.01099
+word: worth good,-0.01083
+word: totally,0.01075
+word: quality impressive,0.01061
+word: till good,0.01054
+word: good easy,-0.01039
+word: great design,0.01024
+word: easy carry,-0.00952
+word: second,0.00925
+word: life,-0.00867
+word: iron box,0.00847
+word: portable easy,0.0084
+word: love good,0.00825
+word: cost effective,0.00802
+word: wonderful product,-0.00799
+word: mark,0.00786
+word: product delivered,0.00781
+word: awsome,0.00764
+word: normal usage,0.00704
+word: jar,-0.0069
+word: nice purchase,0.00659
+word: mixer grinder,-0.00659
+word: late,0.00654
+word: read,-0.00637
+word: good battery,0.00634
+word: card,-0.0063
+word: good overall,0.00621
+word: product gud,0.00568
+word: adhesion,-0.00515
+word: cool,0.00458
+word: build,-0.00452
+word: milk,-0.00418
+word: product ok,-0.00409
+word: fragile,-0.00389
+word: hp,0.00373
+word: iphone,0.00373
+word: smart tv,-0.00347
+word: market,-0.00324
+word: smell,0.00308
+word: quality poor,0.00297
+word: cable sturdy,0.00283
+word: sale,-0.00261
+word: defective piece,-0.00246
+word: wonderful,-0.00233
+word: value good,0.00223
+word: guard,-0.00218
+word: feet,-0.00205
+word: smart features,-0.00153
+word: review nice,-0.00108
+word: travel,0.00076
+word: recommended,0.00067
+word: quality performance,-0.00054
+word: intended,0.0005
+word: batteries,-0.00049
+word: blender,0.0002
+word: nice best,6e-05

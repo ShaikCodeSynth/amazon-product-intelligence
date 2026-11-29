@@ -1,0 +1,21 @@
+# Conda environment for the Amazon Sales Dataset project
+# The environment lives inside the project, in the ds_env/ folder.
+#
+# Run these from the project folder (amazon_sales_dataset):
+#   Create : conda env create -p ./ds_env -f environment.yml
+#   Use    : conda activate ./ds_env
+#   Update : conda env update -p ./ds_env -f environment.yml --prune
+
+name: ds_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas        # load, inspect and clean the data
+  - pyarrow       # save the cleaned data as Parquet (cleaning stage)
+  - pyyaml        # read config/cleaning_config.yaml
+  - pytest        # run the automatic tests in tests/
+  - matplotlib-base  # charts for the analysis stage
+  - libblas=*=*openblas  # maths library for numpy (MKL crashed on this PC)
+  - scikit-learn  # machine learning models (modeling stage)
+  - streamlit     # web app (deployment stage)

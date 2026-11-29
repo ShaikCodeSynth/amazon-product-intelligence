@@ -1,0 +1,16 @@
+# Look of the web app - same colours as the project's charts
+[theme]
+base = "light"
+primaryColor = "#257de0"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f5f7"
+textColor = "#191919"
+font = "sans serif"
+
+[server]
+address = "localhost"        # only this computer can open the app (not the network)
+headless = true              # do not ask for an e-mail on first start
+runOnSave = false
+
+[browser]
+gatherUsageStats = false     # do not send usage statistics

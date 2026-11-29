@@ -1,0 +1,6 @@
+﻿column,discounted_price,actual_price,discount_percentage,rating,rating_count
+discounted_price,1.0,0.935,-0.365,0.077,0.147
+actual_price,0.935,1.0,-0.063,0.032,0.11
+discount_percentage,-0.365,-0.063,1.0,-0.15,-0.132
+rating,0.077,0.032,-0.15,1.0,0.193
+rating_count,0.147,0.11,-0.132,0.193,1.0

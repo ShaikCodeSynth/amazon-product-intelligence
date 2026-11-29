@@ -1,0 +1,119 @@
+# =====================================================================
+# Amazon Sales Dataset - Data Cleaning Configuration
+# ---------------------------------------------------------------------
+# All cleaning rules live here. Change a rule in this file instead of
+# editing the Python code. Paths are relative to the project folder.
+# =====================================================================
+
+paths:
+  raw_file: data/raw/amazon.csv
+  interim_dir: data/interim
+  processed_file: data/processed/amazon_clean.parquet
+  reviews_file: data/processed/amazon_reviews.parquet
+  quarantine_file: data/quarantine/amazon_quarantine.csv
+  report_file: reports/data_cleaning/cleaning_report.json
+  log_file: logs/cleaning.log
+
+pipeline:
+  save_interim: false            # true = save the result of every step to data/interim/
+
+# ---- Step 1: text cleaning -----------------------------------------
+text_cleaning:
+  collapse_whitespace: true      # "a   b" -> "a b", removes line breaks
+  # Cells that mean "no value" (compared lower-case, after trimming)
+  placeholders: ["", "|", "na", "n/a", "nan", "null", "none", "nil", "-", "--", "?"]
+
+# ---- Step 2: type conversion ---------------------------------------
+type_conversion:
+  currency:
+    columns: [discounted_price, actual_price]
+    remove: ["₹", ","]
+    dtype: float64
+  percentage:
+    columns: [discount_percentage]
+    remove: ["%"]
+    dtype: float64
+  decimal:
+    columns: [rating]
+    remove: []
+    dtype: float64
+  integer:
+    columns: [rating_count]
+    remove: [","]                # also handles Indian grouping: 1,79,691
+    dtype: Int64                 # nullable integer
+
+# ---- Step 3: duplicates --------------------------------------------
+duplicates:
+  key: product_id
+  keep_by: rating_count          # keep the copy with the highest value (most recent)
+
+# ---- Step 4: missing values ----------------------------------------
+# Strategy per column:
+#   quarantine = move the row to data/quarantine/ (not silently deleted)
+#   median     = fill with the column median
+#   zero       = fill with 0
+missing_values:
+  strategy:
+    rating: quarantine
+    rating_count: quarantine
+
+# ---- Step 5: category split ----------------------------------------
+category_split:
+  source: category
+  separator: "|"
+  readable_names: true           # "Computers&Accessories" -> "Computers & Accessories"
+  keep_source: true              # keep the original full category path
+  new_columns:
+    main_category: 0             # first level
+    sub_category: 1              # second level
+    product_type: -1             # last level
+
+# ---- Step 6: review text -------------------------------------------
+review_text:
+  columns: [review_title, review_content]
+  remove_urls: true              # image links inside reviews, e.g. https://m.media-amazon.com/...
+  count_from: review_id          # count comma-separated review IDs per product
+  count_column: reviews_in_data  # new column: number of reviews included in the dataset
+
+# ---- Step 7: outlier flags -----------------------------------------
+# Outliers are real products, so they are KEPT and only flagged:
+# adds a True/False column is_<column>_outlier for each column.
+outlier_flags:
+  method: iqr
+  iqr_multiplier: 1.5
+  columns: [discounted_price, actual_price, rating, rating_count]
+
+# ---- Step 8: validation --------------------------------------------
+validation:
+  unique: [product_id]
+  not_null:
+    - product_id
+    - product_name
+    - main_category
+    - discounted_price
+    - actual_price
+    - discount_percentage
+    - rating
+    - rating_count
+  ranges:                        # [min, max], null = no limit
+    discounted_price: [1, null]
+    actual_price: [1, null]
+    discount_percentage: [0, 100]
+    rating: [1, 5]
+    rating_count: [0, null]
+  comparisons:                   # [left column, operator, right column]
+    - [discounted_price, "<=", actual_price]
+  patterns:                      # the whole value must match the pattern
+    product_id: "[A-Z0-9]{10}"   # Amazon ASIN, e.g. B07JW9H4J1
+    img_link: "https://\\S+"
+    product_link: "https://\\S+"
+
+# ---- Step 9: reviews table -----------------------------------------
+# A second output with one row per review (data/processed/amazon_reviews.parquet).
+# Only columns that line up 1-to-1 are split. Review titles and texts contain
+# commas themselves, so they cannot be split safely and stay in the product table.
+reviews_table:
+  key: product_id
+  separator: ","
+  split_columns: [review_id, user_id]   # always the same count per product
+  optional_columns: [user_name]         # used only where the count matches

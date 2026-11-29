@@ -1,0 +1,61 @@
+# =====================================================================
+# Amazon Sales Dataset - Analysis Configuration
+# ---------------------------------------------------------------------
+# Which analyses run, their settings and the chart style.
+# Paths are relative to the project folder.
+# =====================================================================
+
+paths:
+  products_file: data/processed/amazon_clean.parquet
+  reviews_file: data/processed/amazon_reviews.parquet
+  figures_dir: reports/analysis/figures
+  tables_dir: reports/analysis/tables
+  summary_file: reports/analysis/analysis_summary.md
+  log_file: logs/analysis.log
+
+# Analyses run in this order. Remove a name to skip it.
+analyses:
+  - overview
+  - pricing_discounts
+  - ratings
+  - categories
+  - popularity
+  - reviews_users
+  - correlations
+
+settings:
+  exclude_outliers: false        # true = drop rows flagged is_<column>_outlier first
+  top_n: 10                      # size of "top" lists and charts
+  min_category_products: 10      # categories with fewer products are left out of
+                                 # average comparisons (1-2 products are not reliable)
+
+  price_bands:                   # discounted price bands in ₹ (null = no upper limit)
+    edges: [0, 200, 500, 1000, 5000, null]
+    labels: ["Under ₹200", "₹200-499", "₹500-999", "₹1,000-4,999", "₹5,000+"]
+
+  discount_bands:                # discount % bands
+    edges: [0, 25, 50, 75, 100]
+    labels: ["0-24%", "25-49%", "50-74%", "75-100%"]
+
+  correlation_method: spearman   # spearman suits skewed data (prices, counts)
+  correlation_columns:
+    - discounted_price
+    - actual_price
+    - discount_percentage
+    - rating
+    - rating_count
+
+charts:
+  dpi: 150
+  width: 9                       # inches
+  height: 5
+  font: Segoe UI
+  colors:                        # colour-blind-safe reference palette
+    primary: "#257de0"           # single-series marks
+    secondary: "#f47230"         # second series / highlight
+    ink: "#191919"               # titles, value labels
+    muted: "#666666"             # axis text, subtitles
+    grid: "#e7e7e7"
+    axis: "#c2c2c2"
+    surface: "#ffffff"
+    diverging: ["#1757ac", "#efefef", "#c4302f"]   # negative - neutral - positive

@@ -1,0 +1,92 @@
+# =====================================================================
+# Amazon Sales Dataset - Modeling Configuration
+# ---------------------------------------------------------------------
+# Goal: predict if a product is highly rated (rating >= threshold).
+# Paths are relative to the project folder.
+# =====================================================================
+
+paths:
+  products_file: data/processed/amazon_clean.parquet
+  features_file: data/features/features.parquet
+  models_dir: models
+  figures_dir: reports/modeling/figures
+  metrics_dir: reports/modeling/metrics
+  report_file: reports/modeling/model_report.md
+  log_file: logs/modeling.log
+
+# ---- Target (what the model predicts) ------------------------------
+target:
+  source: rating
+  threshold: 4.2                 # rating >= 4.2 -> 1 (high), else 0
+  name: is_high_rated
+
+# ---- Features (what the model learns from) --------------------------
+# 'rating' itself is never a feature (that would be cheating).
+features:
+  numeric:
+    - discounted_price
+    - actual_price
+    - discount_percentage
+    - rating_count
+    - reviews_in_data
+  log_transform:                 # very skewed -> log(1 + x)
+    - discounted_price
+    - actual_price
+    - rating_count
+  categorical:
+    - main_category
+    - sub_category
+  min_category_count: 5          # rarer categories are grouped as "infrequent"
+  text:
+    column: review_title         # the short titles customers wrote
+    max_features: 2000           # keep the 2,000 most useful words / word pairs
+    ngram_range: [1, 2]          # single words and two-word phrases
+    min_df: 3                    # a word must appear in 3+ products
+    stop_words: english          # drop words like "the", "and"
+
+# ---- Train / test split --------------------------------------------
+split:
+  test_size: 0.2                 # 20% kept aside for the final test
+  random_state: 42               # same split every run
+  stratify: true                 # same high/low balance in train and test
+  group_variants: true           # products sharing reviews (colour/size variants)
+                                 # stay together, so test products are truly unseen
+
+cross_validation:
+  folds: 5
+
+# ---- Models ----------------------------------------------------------
+models:
+  baseline:
+    strategy: most_frequent      # always predicts the most common class
+  logistic_regression:
+    C: 1.0
+    max_iter: 2000
+    class_weight: balanced
+  random_forest:
+    n_estimators: 300
+    max_depth: null
+    min_samples_leaf: 2
+    class_weight: balanced
+    random_state: 42
+
+selection_metric: f1             # best model = highest cross-validated F1
+
+explain:
+  top_n: 15                      # features shown in the importance chart
+
+charts:                          # same style as the analysis stage
+  dpi: 150
+  width: 9
+  height: 5
+  font: Segoe UI
+  colors:
+    primary: "#257de0"
+    secondary: "#f47230"
+    tertiary: "#00b894"
+    ink: "#191919"
+    muted: "#666666"
+    grid: "#e7e7e7"
+    axis: "#c2c2c2"
+    surface: "#ffffff"
+    diverging: ["#1757ac", "#efefef", "#c4302f"]

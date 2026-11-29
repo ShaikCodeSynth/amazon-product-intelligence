@@ -1,0 +1,4 @@
+model,cv_f1_mean,cv_f1_std,cv_roc_auc_mean,cv_roc_auc_std,cv_accuracy_mean,cv_accuracy_std,cv_balanced_accuracy_mean,cv_balanced_accuracy_std,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc,test_balanced_accuracy
+baseline,0.0,0.0,0.5,0.0,0.5362,0.0011,0.5,0.0,0.537,0.0,0.0,0.0,0.5,0.5
+logistic_regression,0.659,0.0328,0.7421,0.0157,0.6828,0.0298,0.6814,0.03,0.7148,0.7069,0.656,0.6805,0.8033,0.7108
+random_forest,0.6535,0.025,0.7369,0.0167,0.6781,0.0231,0.6767,0.0222,0.737,0.75,0.648,0.6953,0.831,0.7309

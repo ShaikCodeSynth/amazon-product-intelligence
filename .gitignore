@@ -1,0 +1,35 @@
+# =====================================================================
+# Files Git should NOT track
+# Rule: track code, configs, tests, docs and the raw data;
+#       skip things that are re-created by running the pipelines.
+# =====================================================================
+
+# ---- Conda environment (rebuild with: conda env create -p ./ds_env -f environment.yml)
+ds_env/
+
+# ---- Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ---- Personal editor settings (contain paths of this computer)
+.vscode/
+
+# ---- Generated data (re-created by the cleaning / modeling pipelines)
+data/interim/*
+data/processed/*
+data/features/*
+data/quarantine/*
+!data/**/.gitkeep
+
+# ---- Trained model (re-created by: python -m src.modeling.main)
+models/*
+!models/.gitkeep
+
+# ---- Logs (re-created on every run)
+logs/
+
+# ---- Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,11 @@
+﻿column_a,column_b,correlation,strength
+discounted_price,actual_price,0.935,strong
+discounted_price,discount_percentage,-0.365,weak
+rating,rating_count,0.193,no clear
+discount_percentage,rating,-0.15,no clear
+discounted_price,rating_count,0.147,no clear
+discount_percentage,rating_count,-0.132,no clear
+actual_price,rating_count,0.11,no clear
+discounted_price,rating,0.077,no clear
+actual_price,discount_percentage,-0.063,no clear
+actual_price,rating,0.032,no clear

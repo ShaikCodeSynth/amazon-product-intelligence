@@ -1,0 +1,10 @@
+[project]
+name = "amazon-sales-dataset"
+version = "0.1.0"
+description = "Data understanding and cleaning for the Amazon sales dataset"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]          # lets tests import src.cleaning
+testpaths = ["tests"]
+addopts = "-v"

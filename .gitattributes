@@ -1,0 +1,8 @@
+# Keep line endings stable on every computer
+* text=auto eol=lf
+
+# Data files: store byte-for-byte, never convert line endings
+*.csv -text
+*.parquet binary
+*.joblib binary
+*.png binary
