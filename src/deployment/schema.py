@@ -9,6 +9,8 @@ Accepted input (one product from the form, or many rows from a CSV):
     main_category      text
     sub_category       text
     review_title       review titles, separated by commas
+    review_content     optional - full review texts (improves the prediction)
+    about_product      optional - product description (improves the prediction)
     product_id         optional - created if missing
 """
 
@@ -16,9 +18,10 @@ import pandas as pd
 
 REQUIRED = ["discounted_price", "actual_price", "rating_count", "reviews_in_data",
             "main_category", "sub_category", "review_title"]
+OPTIONAL_TEXT = ["review_content", "about_product"]
 NUMERIC = ["discounted_price", "actual_price", "discount_percentage", "rating_count",
            "reviews_in_data"]
-TEXT = ["main_category", "sub_category", "review_title"]
+TEXT = ["main_category", "sub_category", "review_title", *OPTIONAL_TEXT]
 
 
 class InputError(ValueError):
@@ -52,6 +55,9 @@ def validate_frame(df: pd.DataFrame, limits: dict) -> tuple[pd.DataFrame, pd.Dat
     for col in NUMERIC:
         if col in data.columns:
             data[col] = _to_number(data[col])
+    for col in OPTIONAL_TEXT:                       # optional text -> empty when missing
+        if col not in data.columns:
+            data[col] = ""
     for col in TEXT:
         data[col] = data[col].astype("string").fillna("").str.strip()
 

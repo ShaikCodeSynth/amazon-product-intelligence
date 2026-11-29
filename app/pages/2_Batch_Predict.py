@@ -20,7 +20,9 @@ st.title("Predict many products")
 st.markdown(
     f"Upload a CSV file with one product per row (up to {max_rows:,} rows). "
     f"Required columns: {', '.join(f'`{c}`' for c in REQUIRED)}. "
-    "Optional: `product_id`, `product_name`, `discount_percentage`. "
+    "Optional: `product_id`, `product_name`, `discount_percentage`, `review_content` "
+    "(full review texts) and `about_product` (product description) - these two improve "
+    "the prediction. "
     "Separate several review titles with commas."
 )
 

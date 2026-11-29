@@ -9,7 +9,7 @@ from tests.deployment.conftest import make_products
 def test_predict_one_high_and_not_high(service, good_product):
     high = service.predict_one(good_product)
     assert high["prediction"] == "High rating" and high["prob_high_rating"] > 0.5
-    assert "excellent" in high["words"]["high"]
+    assert {"excellent", "great", "excellent product"} & set(high["words"]["high"])
 
     low = service.predict_one({**good_product, "review_title": "bad product,waste of money"})
     assert low["prediction"] == "Not high"

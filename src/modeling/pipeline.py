@@ -18,7 +18,8 @@ from . import evaluation, explain, predict, report
 from .config import PROJECT_DIR
 from .data_loader import load_products
 from .estimators import ESTIMATORS, make_pipeline
-from .features.build_features import TEXT_FEATURE, build_feature_table, numeric_columns
+from .features.build_features import (build_feature_table, numeric_columns, text_feature_name,
+                                      text_specs)
 from .features.target import class_balance
 from .logger import blank_line, get_logger, kv
 from .split import split_data, variant_groups
@@ -77,10 +78,10 @@ def run_pipeline(cfg: dict, model_names: list[str] | None = None) -> dict:
         kv(log, "Target balance", class_balance(y))
         kv(log, "Numeric features", ", ".join(numeric_columns(X, cfg)))
         kv(log, "Category features", ", ".join(cfg["features"]["categorical"]))
-        kv(log, "Text feature", f"{cfg['features']['text']['column']} -> TF-IDF "
-                                f"(up to {cfg['features']['text']['max_features']:,} terms)")
-        empty_text = int((X[TEXT_FEATURE] == "").sum())
-        kv(log, "Empty review text", f"{empty_text} products")
+        for spec in text_specs(cfg):
+            empty = int((X[text_feature_name(spec["column"])] == "").sum())
+            kv(log, "Text feature", f"{spec['column']} -> TF-IDF (up to "
+                                    f"{spec['max_features']:,} terms) | {empty} empty")
         paths["features_file"].parent.mkdir(parents=True, exist_ok=True)
         X.assign(**{y.name: y}).to_parquet(paths["features_file"], index=False)
         kv(log, "Saved", _rel(paths["features_file"]))
@@ -149,7 +150,8 @@ def run_pipeline(cfg: dict, model_names: list[str] | None = None) -> dict:
     # ---- 05 explain ---------------------------------------------------------------------
     with Step(log, 5, "EXPLAIN MODEL"):
         explain_name = best if best != "baseline" else "logistic_regression"
-        weights = explain.feature_weights(trained[explain_name])
+        labels = explain.text_labels(cfg)
+        weights = explain.feature_weights(trained[explain_name], labels)
         weights.round(5).to_csv(paths["metrics_dir"] / "feature_weights.csv", index=False)
         kind = weights.columns[1]
         if kind == "weight":
@@ -165,7 +167,7 @@ def run_pipeline(cfg: dict, model_names: list[str] | None = None) -> dict:
 
         # The logistic model is also explained when the forest wins (signed words are clearer)
         if explain_name != "logistic_regression" and "logistic_regression" in trained:
-            lr_weights = explain.feature_weights(trained["logistic_regression"])
+            lr_weights = explain.feature_weights(trained["logistic_regression"], labels)
             lr_weights.round(5).to_csv(paths["metrics_dir"] / "feature_weights_logistic.csv",
                                        index=False)
             fig = explain.weights_figure(lr_weights, LABELS["logistic_regression"],
@@ -186,7 +188,7 @@ def run_pipeline(cfg: dict, model_names: list[str] | None = None) -> dict:
             "trained_on_rows": len(X),
             "features": {"numeric": numeric_columns(X, cfg),
                          "categorical": cfg["features"]["categorical"],
-                         "text": cfg["features"]["text"]["column"]},
+                         "text": [s["column"] for s in text_specs(cfg)]},
             "test_scores": {k.replace("test_", ""): round(float(v), 4)
                             for k, v in best_row.items() if k.startswith("test_")},
             "cv_f1_mean": round(float(best_row["cv_f1_mean"]), 4),

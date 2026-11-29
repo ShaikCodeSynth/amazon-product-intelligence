@@ -41,6 +41,15 @@ with st.form("product"):
         height=150,
         help="The short titles customers wrote above their reviews. The model learns most "
              "from these words.")
+    c1, c2 = st.columns(2)
+    review_text = c1.text_area(
+        "Review texts (optional)", height=110,
+        placeholder="e.g. Charging is fast and the cable feels sturdy...",
+        help="The full reviews customers wrote. Optional, but improves the prediction.")
+    description = c2.text_area(
+        "Product description (optional)", height=110,
+        placeholder="e.g. Fast charging USB-C cable, braided nylon, 1.5 m...",
+        help="The seller's 'About this item' text. Optional, but improves the prediction.")
     submitted = st.form_submit_button("Predict", type="primary")
 
 if submitted:
@@ -54,6 +63,8 @@ if submitted:
         "main_category": main_category,
         "sub_category": sub_category,
         "review_title": ",".join(line.replace(",", " ") for line in lines),
+        "review_content": review_text.strip(),
+        "about_product": description.strip(),
     }
     try:
         result = service.predict_one(values)

@@ -43,14 +43,16 @@ for i, (file, caption) in enumerate(charts):
 
 st.subheader("Features the model uses")
 f = meta["features"]
+text_cols = f["text"] if isinstance(f["text"], list) else [f["text"]]
 st.markdown(f"- **Numbers:** {', '.join(f['numeric'])}\n"
             f"- **Categories:** {', '.join(f['categorical'])}\n"
-            f"- **Text:** words in `{f['text']}`")
+            f"- **Text:** words in {', '.join(f'`{c}`' for c in text_cols)}")
 
 st.subheader("Limits")
 st.markdown(
-    "- About 3 in 10 predictions are wrong - a screening aid, not a final decision.\n"
-    "- The model learns from review titles, so it suits products that already have reviews.\n"
+    f"- About {round((1 - meta['test_scores']['accuracy']) * 10)} in 10 predictions are "
+    "wrong - a screening aid, not a final decision.\n"
+    "- The model learns from reviews, so it suits products that already have reviews.\n"
     "- Trained on 1,348 products from amazon.in; other shops or countries may differ.\n"
     f"- Saved {meta['saved_at']} with scikit-learn {meta['scikit_learn']}, "
     f"Python {meta['python']}."

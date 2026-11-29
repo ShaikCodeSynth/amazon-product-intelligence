@@ -40,6 +40,6 @@ st.markdown(
     "- **Batch Predict** - upload a CSV with many products and download the predictions.\n"
     "- **Model Info** - scores, charts and the limits of the model."
 )
-st.info("About 7 in 10 predictions are right. Use the result as a screening aid, not a "
-        "final decision. The model needs review titles, so it suits products that already "
+st.info(f"About {round(scores['accuracy'] * 10)} in 10 predictions are right. Use the result as a screening aid, not a "
+        "final decision. The model learns from reviews, so it suits products that already "
         "have reviews.")

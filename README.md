@@ -8,8 +8,8 @@ The project covers every stage of a data science workflow: environment setup, da
 |---|---|
 | **Data** | `amazon.csv` – 1,465 product listings from amazon.in (prices, discounts, ratings, reviews) |
 | **Clean data** | 1,348 unique products + 10,588 reviews |
-| **Model** | Logistic regression on price, discount, popularity, category and review-title words |
-| **Model result** | 71% accuracy · F1 0.68 · ROC-AUC 0.80 on unseen products (baseline: 54% accuracy) |
+| **Model** | Logistic regression on price, discount, popularity, category and the words in review titles, review texts and product descriptions |
+| **Model result** | 78% accuracy · F1 0.76 · ROC-AUC 0.85 on unseen products (baseline: 54% accuracy) |
 | **App** | Local Streamlit app: predict one product, predict a CSV, view model info |
 | **Tests** | 94 automatic tests (`python -m pytest`) |
 
@@ -84,7 +84,7 @@ Rejected rows are saved to `data/quarantine/` with the reason, not silently dele
 
 ### 04 – Machine learning
 - **Target:** `is_high_rated` = rating ≥ 4.2 (46% of products).
-- **Features:** log prices, discount, log rating count, number of reviews, categories, and TF-IDF words from review titles.
+- **Features:** log prices, discount, log rating count, number of reviews, categories, and TF-IDF words from review titles, full review texts and product descriptions.
 - **Fair evaluation:**
   - 80/20 split, with colour and size variants that share reviews always kept on the same side.
   - Feature steps are fitted on training data only.
@@ -93,17 +93,18 @@ Rejected rows are saved to `data/quarantine/` with the reason, not silently dele
 | Model | Accuracy | F1 | ROC-AUC |
 |---|---|---|---|
 | Baseline (always "not high") | 0.537 | 0.000 | 0.500 |
-| **Logistic regression (chosen)** | **0.715** | **0.680** | **0.803** |
-| Random forest | 0.737 | 0.695 | 0.831 |
+| **Logistic regression (chosen, C=2)** | **0.781** | **0.763** | **0.848** |
+| Random forest | 0.748 | 0.699 | 0.823 |
 
-- **Words towards high rating:** *excellent, awesome, great, sturdy*.
-- **Words towards not high:** *bad, okay, phone*.
+- **Words towards high rating:** *excellent, awesome, charger* (titles), *looks* (review texts).
+- **Words towards not high:** *bad, okay, phone* (titles), *ok* (review texts).
+- **Model improvement:** adding review texts and product descriptions raised cross-validated ROC-AUC from 0.742 to 0.790 and F1 from 0.659 to 0.699. Cross-validation on the training data is the more reliable estimate of the gain; the test-set jump (accuracy 71.5% → 78.1%) is larger than that.
 
 ### 05 – Deployment
 A Streamlit app with 4 pages:
 
 - **Home:** what the app does, plus the model's scores.
-- **Predict Product:** enter prices, number of ratings, category and review titles, and get a prediction, its probability, a confidence label and the words that influenced it.
+- **Predict Product:** enter prices, number of ratings, category and review titles (review texts and a product description are optional), and get a prediction, its probability, a confidence label and the words that influenced it.
 - **Batch Predict:** upload a CSV (or use `data/samples/sample_products.csv`), see the predictions and skipped rows with reasons, and download the results.
 - **Model Info:** the model comparison, charts, the features used and the model's limits.
 
@@ -161,8 +162,8 @@ amazon_sales_dataset/
 
 ## Limits
 
-- The model learns from review titles, so it suits products that **already have reviews**, not brand-new listings.
-- About **3 in 10 predictions are wrong**, so use the model as a screening aid, not a final decision.
+- The model learns from reviews, so it suits products that **already have reviews**, not brand-new listings.
+- About **1 in 4 to 5 predictions is wrong**, so use the model as a screening aid, not a final decision.
 - The data covers 1,348 products from amazon.in at one point in time. There are no sales numbers, so `rating_count` is used as the popularity measure.
 
 ---

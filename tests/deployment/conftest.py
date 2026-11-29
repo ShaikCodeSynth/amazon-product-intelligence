@@ -33,13 +33,18 @@ def make_products(n: int = 60) -> pd.DataFrame:
         "sub_category": np.where(np.arange(n) % 4 == 0, "Cables", "Kitchen"),
         "review_title": ["excellent product,great quality" if h else "bad product,waste of money"
                          for h in high],
+        "review_content": ["works great, very happy" if h else "broke quickly, unhappy"
+                           for h in high],
+        "about_product": ["fast charging cable" if i % 2 else "steel kitchen tool"
+                          for i in range(n)],
     })
 
 
 @pytest.fixture(scope="session")
 def models_dir(tmp_path_factory):
     cfg = load_modeling_config()
-    cfg["features"]["text"]["min_df"] = 1
+    for spec in cfg["features"]["text"]:
+        spec["min_df"] = 1
     cfg["features"]["min_category_count"] = 2
     X, y = build_feature_table(make_products(), cfg)
     model = make_pipeline("logistic_regression", X, cfg).fit(X, y)

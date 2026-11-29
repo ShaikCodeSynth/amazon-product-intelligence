@@ -11,9 +11,9 @@ Run from the project folder:
 import pandas as pd
 
 from .config import load_config
-from .schema import REQUIRED
+from .schema import OPTIONAL_TEXT, REQUIRED
 
-COLUMNS = ["product_id", "product_name", *REQUIRED, "discount_percentage"]
+COLUMNS = ["product_id", "product_name", *REQUIRED, "discount_percentage", *OPTIONAL_TEXT]
 
 
 def make_sample(products: pd.DataFrame, rows: int, seed: int = 7) -> pd.DataFrame:

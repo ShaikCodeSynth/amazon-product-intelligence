@@ -1,7 +1,7 @@
 import numpy as np
 import pandas as pd
 
-from src.modeling.features.build_features import (TEXT_FEATURE, build_feature_table,
+from src.modeling.features.build_features import (build_feature_table, text_feature_name,
                                                   make_preprocessor, numeric_columns)
 from src.modeling.features.numeric_features import add_numeric
 from src.modeling.features.text_features import clean_titles
@@ -22,7 +22,8 @@ def test_log_columns_renamed_and_transformed():
 def test_feature_table_has_no_rating(products, cfg):
     X, y = build_feature_table(products, cfg)
     assert "rating" not in X.columns                      # no target leakage
-    assert TEXT_FEATURE in X.columns
+    for col in ("review_title", "review_content", "about_product"):
+        assert text_feature_name(col) in X.columns
     assert y.tolist() == (products["rating"] >= 4.2).astype(int).tolist()
     assert numeric_columns(X, cfg) == ["log_discounted_price", "log_actual_price",
                                        "discount_percentage", "log_rating_count",

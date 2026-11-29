@@ -23,7 +23,8 @@ def test_cross_validation_with_groups(products, cfg):
 def test_explain_logistic_weights(products, cfg):
     X, y = build_feature_table(products, cfg)
     model = make_pipeline("logistic_regression", X, cfg).fit(X, y)
-    weights = explain.feature_weights(model).set_index("feature")["weight"]
+    labels = explain.text_labels(cfg)                       # as in the real pipeline
+    weights = explain.feature_weights(model, labels).set_index("feature")["weight"]
     assert weights["word: excellent"] > 0                  # pushes towards high
     assert weights["word: bad"] < 0                        # pushes towards not high
 
@@ -32,3 +33,7 @@ def test_readable_feature_names():
     assert explain.readable("txt__waste money") == "word: waste money"
     assert explain.readable("cat__main_category_Electronics") == "category: Electronics"
     assert explain.readable("num__log_rating_count") == "log_rating_count"
+    labels = {"review_title": "word", "review_content": "review word"}
+    assert explain.readable("txt_review_title__great", labels) == "word: great"
+    content = explain.readable("txt_review_content__works well", labels)
+    assert content == "review word: works well"

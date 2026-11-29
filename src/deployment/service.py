@@ -10,7 +10,7 @@ from pathlib import Path
 import pandas as pd
 
 from ..modeling.config import load_config as load_modeling_config
-from ..modeling.explain import feature_weights
+from ..modeling.explain import feature_weights, text_labels
 from ..modeling.features.build_features import build_features
 from ..modeling.features.text_features import clean_titles
 from ..modeling.predict import load_model
@@ -34,9 +34,10 @@ class PredictionService:
         return {name: sorted(map(str, cats)) for name, cats in zip(names, encoder.categories_)}
 
     def _word_weights(self) -> pd.Series:
-        """Weights of the words (logistic regression only; empty for other models)."""
+        """Weights of the review-title words (logistic regression only; empty otherwise).
+        Title words carry the label 'word'; review / description words have their own."""
         try:
-            table = feature_weights(self.model)
+            table = feature_weights(self.model, text_labels(self.modeling_cfg))
         except ValueError:
             return pd.Series(dtype="float64")
         if table.columns[1] != "weight":

@@ -8,11 +8,19 @@ import pandas as pd
 
 from ..analysis import charts
 
-PREFIXES = {"num__": "", "cat__": "category: ", "txt__": "word: "}
+PREFIXES = {"num__": "", "cat__": "category: "}
 
 
-def readable(name: str) -> str:
-    """'txt__waste money' -> 'word: waste money', 'cat__main_category_Electronics' -> ..."""
+def readable(name: str, labels: dict[str, str] | None = None) -> str:
+    """Turn scikit-learn feature names into plain labels:
+        'txt_review_title__waste money'   -> 'word: waste money'
+        'txt_review_content__works well'  -> 'review word: works well'  (label from config)
+        'cat__main_category_Electronics'  -> 'category: Electronics'
+    """
+    if name.startswith("txt"):
+        transformer, word = name.split("__", 1)
+        column = transformer.removeprefix("txt").removeprefix("_")
+        return f"{(labels or {}).get(column, 'word')}: {word}"
     for prefix, label in PREFIXES.items():
         if name.startswith(prefix):
             return label + name[len(prefix):].replace("main_category_", "")\
@@ -20,9 +28,16 @@ def readable(name: str) -> str:
     return name
 
 
-def feature_weights(model) -> pd.DataFrame:
+def text_labels(cfg: dict) -> dict[str, str]:
+    """{column: label} for the text columns in the modeling config."""
+    from .features.build_features import text_specs
+    return {s["column"]: s.get("label", "word") for s in text_specs(cfg)}
+
+
+def feature_weights(model, labels: dict[str, str] | None = None) -> pd.DataFrame:
     """One row per feature with its weight (logistic) or importance (forest)."""
-    names = [readable(n) for n in model.named_steps["features"].get_feature_names_out()]
+    names = [readable(n, labels)
+             for n in model.named_steps["features"].get_feature_names_out()]
     clf = model.named_steps["model"]
     if hasattr(clf, "coef_"):
         values, kind = clf.coef_[0], "weight"

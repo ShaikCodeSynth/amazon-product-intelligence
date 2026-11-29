@@ -17,7 +17,8 @@ from src.modeling.config import load_config
 @pytest.fixture
 def cfg():
     config = load_config()
-    config["features"]["text"]["min_df"] = 1
+    for spec in config["features"]["text"]:
+        spec["min_df"] = 1
     config["features"]["min_category_count"] = 2
     config["cross_validation"]["folds"] = 3
     config["models"]["random_forest"]["n_estimators"] = 30
@@ -48,5 +49,9 @@ def products():
         "main_category": np.where(np.arange(n) % 3 == 0, "Electronics", "Home & Kitchen"),
         "sub_category": np.where(np.arange(n) % 4 == 0, "Cables", "Kitchen"),
         "review_title": titles,
+        "review_content": [t.replace(",", ". ") + ". Would recommend." if h else
+                           t.replace(",", ". ") + ". Returned it." for t, h in zip(titles, high)],
+        "about_product": ["USB cable|fast charging" if i % 2 else "Kitchen tool|steel"
+                          for i in range(n)],
         "review_id": review_ids,
     })

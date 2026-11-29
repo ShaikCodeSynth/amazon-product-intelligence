@@ -36,7 +36,7 @@ def write_report(path: Path, cfg: dict, n_products: int, balance: str, split_siz
         "## Goal",
         "",
         f"Predict if a product is **highly rated** ({t['source']} >= {t['threshold']}) from its "
-        "price, discount, popularity, category and review titles.",
+        "price, discount, popularity, category, review titles, review texts and product description.",
         "",
         f"- Products: {n_products:,} | {balance}",
         f"- Train / test: {split_sizes[0]:,} / {split_sizes[1]:,} products "
@@ -63,7 +63,7 @@ def write_report(path: Path, cfg: dict, n_products: int, balance: str, split_siz
         *[f"![{p.stem}]({p.relative_to(path.parent).as_posix()})\n" for p in figures],
         "## Limits",
         "",
-        "- Review titles are written by customers who already rated the product, so the "
+        "- Reviews are written by customers who already rated the product, so the "
         "model suits judging products that have reviews - not brand-new listings.",
         "- 1,348 products is a small dataset; scores can move a few points with a different split.",
         "- Colour/size variants share reviews; they are kept on the same side of the "

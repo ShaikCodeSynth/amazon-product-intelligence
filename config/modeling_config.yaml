@@ -37,12 +37,28 @@ features:
     - main_category
     - sub_category
   min_category_count: 5          # rarer categories are grouped as "infrequent"
+  # One TF-IDF word list per text column. 'label' names the words in charts.
+  # Adding review_content + about_product raised cross-validated ROC-AUC
+  # from 0.742 to 0.790 (training data only).
   text:
-    column: review_title         # the short titles customers wrote
-    max_features: 2000           # keep the 2,000 most useful words / word pairs
-    ngram_range: [1, 2]          # single words and two-word phrases
-    min_df: 3                    # a word must appear in 3+ products
-    stop_words: english          # drop words like "the", "and"
+    - column: review_title       # the short titles customers wrote
+      label: word
+      max_features: 2000         # keep the 2,000 most useful words / word pairs
+      ngram_range: [1, 2]        # single words and two-word phrases
+      min_df: 3                  # a word must appear in 3+ products
+      stop_words: english        # drop words like "the", "and"
+    - column: review_content     # the full review texts
+      label: review word
+      max_features: 5000
+      ngram_range: [1, 2]
+      min_df: 3
+      stop_words: english
+    - column: about_product      # the seller's product description
+      label: description word
+      max_features: 5000
+      ngram_range: [1, 2]
+      min_df: 3
+      stop_words: english
 
 # ---- Train / test split --------------------------------------------
 split:
@@ -60,7 +76,7 @@ models:
   baseline:
     strategy: most_frequent      # always predicts the most common class
   logistic_regression:
-    C: 1.0
+    C: 2.0                       # best of 0.1-5 in cross-validation (C=1: F1 0.691, C=2: 0.699)
     max_iter: 2000
     class_weight: balanced
   random_forest:
