@@ -16,6 +16,6 @@ dependencies:
   - pyyaml        # read config/cleaning_config.yaml
   - pytest        # run the automatic tests in tests/
   - matplotlib-base  # charts for the analysis stage
-  - libblas=*=*openblas  # maths library for numpy (MKL crashed on this PC)
+  - libblas=*=*openblas  # OpenBLAS maths library (more reliable than MKL on some Windows PCs)
   - scikit-learn  # machine learning models (modeling stage)
   - streamlit     # web app (deployment stage)

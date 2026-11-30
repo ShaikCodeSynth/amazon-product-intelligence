@@ -1,5 +1,9 @@
 # Amazon Sales Dataset – End-to-End Data Science Project
 
+[![tests](https://github.com/ShaikCodeSynth/amazon_sales_data_science_project/actions/workflows/tests.yml/badge.svg)](https://github.com/ShaikCodeSynth/amazon_sales_data_science_project/actions/workflows/tests.yml)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 From a raw Amazon India product file to a **web app that predicts whether a product will be highly rated** (4.2 stars or more).
 
 The project covers every stage of a data science workflow: environment setup, data understanding, cleaning, analysis, machine learning and deployment. Each stage is a tested Python package with its own config file and log.
@@ -11,29 +15,37 @@ The project covers every stage of a data science workflow: environment setup, da
 | **Model** | Logistic regression on price, discount, popularity, category and the words in review titles, review texts and product descriptions |
 | **Model result** | 78% accuracy · F1 0.76 · ROC-AUC 0.85 on unseen products (baseline: 54% accuracy) |
 | **App** | Local Streamlit app: predict one product, predict a CSV, view model info |
-| **Tests** | 94 automatic tests (`python -m pytest`) |
+| **Tests** | 94 automatic tests (`python -m pytest`), run on GitHub for every push |
+
+<p align="center">
+  <img src="reports/modeling/figures/03_feature_weights.png" width="49%" alt="Words and categories that push a prediction towards a high rating">
+  <img src="reports/modeling/figures/01_roc_curves.png" width="49%" alt="ROC curves of the models on the test set">
+</p>
 
 ---
 
 ## Quick start
 
-Run these in a normal **PowerShell** terminal (not "PowerShell Extension"):
+Run these in a terminal (on Windows: a normal **PowerShell** terminal):
 
 ```powershell
-cd C:\Users\it\Desktop\coding_smith\amazon_sales_dataset
+# 1. Get the code
+git clone https://github.com/ShaikCodeSynth/amazon_sales_data_science_project.git
+cd amazon_sales_data_science_project
 
-# 1. Create the environment (once)
+# 2. Create the environment (once) - conda ...
 conda env create -p ./ds_env -f environment.yml
 conda activate ./ds_env
+#    ... or pip:  python -m venv .venv,  activate it,  pip install -r requirements.txt
 
-# 2. Run the whole pipeline
+# 3. Run the whole pipeline
 Get-ChildItem src\understanding\0*.py | ForEach-Object { python $_.FullName }   # understand
 python -m src.cleaning.main                                                     # clean
 python -m src.analysis.main                                                     # analyse
 python -m src.modeling.main                                                     # train model
 python -m src.deployment.sample_data                                            # sample CSV for the app
 
-# 3. Start the app, then open http://localhost:8501
+# 4. Start the app, then open http://localhost:8501
 streamlit run app/streamlit_app.py
 ```
 
@@ -82,6 +94,11 @@ Rejected rows are saved to `data/quarantine/` with the reason, not silently dele
 - Popularity is concentrated: the top 10% of products hold **61%** of all ratings.
 - Price and rating are not related (Spearman 0.08).
 
+<p align="center">
+  <img src="reports/analysis/figures/02_discount_by_price_band.png" width="49%" alt="Average discount by price band">
+  <img src="reports/analysis/figures/04_products_per_category.png" width="49%" alt="Products per main category">
+</p>
+
 ### 04 – Machine learning
 - **Target:** `is_high_rated` = rating ≥ 4.2 (46% of products).
 - **Features:** log prices, discount, log rating count, number of reviews, categories, and TF-IDF words from review titles, full review texts and product descriptions.
@@ -112,6 +129,14 @@ Input is checked before predicting, so impossible values get a clear message ins
 
 ---
 
+## Data source
+
+- **Dataset:** [Amazon Sales Dataset](https://www.kaggle.com/datasets/karkavelrajaj/amazon-sales-dataset) by karkavelrajaj on Kaggle: product listings scraped from amazon.in (1,465 rows, 16 columns).
+- **License:** the data stays under the terms set by its publisher on the Kaggle page. The MIT license in this repository covers the code only.
+- **Personal data:** the file includes reviewer names and user IDs as published in the original dataset. The analysis only uses them as anonymous counts (for example, reviews per user).
+
+---
+
 ## Project structure
 
 ```
@@ -138,7 +163,10 @@ amazon_sales_dataset/
 ├── tests/                  94 automatic tests, one folder per stage
 ├── environment.yml         Python 3.12, pandas, pyarrow, pyyaml, pytest,
 │                           matplotlib-base, scikit-learn, streamlit, OpenBLAS
-└── pyproject.toml          project info and pytest settings
+├── requirements.txt        pip alternative to environment.yml
+├── pyproject.toml          project info and pytest settings
+├── .github/workflows/      runs the tests on GitHub for every push
+└── LICENSE                 MIT (code only; the dataset keeps its own terms)
 ```
 
 ---
@@ -173,7 +201,7 @@ amazon_sales_dataset/
 | Problem | Fix |
 |---|---|
 | `conda` is not recognized, or `conda env list` shows nothing | Use a normal PowerShell terminal, not "PowerShell Extension" |
-| NumPy crashes with `0xc06d007f` | The MKL maths library is broken on this PC; `environment.yml` already uses OpenBLAS |
+| NumPy crashes with `0xc06d007f` (Windows) | The MKL maths library fails on some PCs; `environment.yml` already uses OpenBLAS |
 | Browser shows `ERR_CONNECTION_REFUSED` | The app isn't running; start it and open http://localhost:8501 |
 | `No trained model found` in the app | Run `python -m src.modeling.main` |
 | `... not found - run the cleaning pipeline first` | Run the stages in order (Quick start, step 2) |
