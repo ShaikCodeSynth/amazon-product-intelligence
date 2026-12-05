@@ -35,7 +35,7 @@ if log.empty:
 
 health = mode_health(db, mode, service.version, service.reference, mon)
 live = log[log["model_version"] == service.version]
-c1, c2, c3, c4 = st.columns(4)
+c1, c2, c3, c4 = st.columns([3, 2, 2, 2])  # wide enough for "INSUFFICIENT"
 c1.metric("Health", f"{STATUS_ICON[health['status']]} {health['status']}")
 c2.metric("Predictions (live version)", f"{len(live):,}")
 c3.metric("Called 'high'", f"{(live['prediction'] == 'High rating').mean():.0%}" if len(live) else "-")
@@ -65,6 +65,7 @@ else:
     st.dataframe(
         health["drift"].assign(status=lambda t: t["status"].map(lambda s: f"{STATUS_ICON[s]} {s}")),
         hide_index=True,
+        height=36 * (len(health["drift"]) + 1) + 3,  # show every row, no scrolling
         width="stretch",
         column_config={
             "psi": st.column_config.ProgressColumn(

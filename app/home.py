@@ -39,26 +39,25 @@ for mode, label in get_modes().items():
         cfg["paths"]["prediction_log"], mode, service.version, service.reference, cfg["monitoring"]
     )
     with st.container(border=True):
-        st.subheader(label)
+        st.subheader(f"{label} · `{service.version}`", anchor=False)
         uses = ", ".join(meta["inputs"])
         st.caption(f"Uses: {uses}")
-        c1, c2, c3, c4, c5 = st.columns(5)
-        c1.metric("Live version", service.version)
+        c1, c2, c3 = st.columns(3)
         f1, f1_range = score_with_range(meta, "f1")
-        c2.metric(
+        c1.metric(
             "F1 (test)",
             f1,
             help=f1_range + f". Cross-validated F1: {meta['cv_f1_mean']:.2f}"
             f" ± {meta['cv_f1_std']:.2f}. Baseline (always 'not high'): 0.00.",
         )
         auc, auc_range = score_with_range(meta, "roc_auc")
-        c3.metric("ROC-AUC (test)", auc, help=auc_range + ". 0.5 = guessing, 1.0 = perfect.")
-        c4.metric(
+        c2.metric("ROC-AUC (test)", auc, help=auc_range + ". 0.5 = guessing, 1.0 = perfect.")
+        c3.metric(
             "Threshold",
             f"{service.threshold:.2f}",
             help="Chosen at training from the cost of each kind of mistake.",
         )
-        c5.metric("Health", f"{STATUS_ICON[health['status']]} {health['status']}", help=health["message"])
+        st.markdown(f"**Health: {STATUS_ICON[health['status']]} {health['status']}** - {health['message']}")
         st.caption(
             f"{f1_range} (F1) · {auc_range} (ROC-AUC) · "
             f"{meta['trained_on_rows']:,} products · {health['rows']:,} predictions logged"
