@@ -1,11 +1,14 @@
 # Amazon Product Intelligence – End-to-End Data Science Project
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://shaikcodesynth-amazon-product-intellige-appstreamlit-app-5xorxq.streamlit.app)
 [![tests](https://github.com/ShaikCodeSynth/amazon-product-intelligence/actions/workflows/tests.yml/badge.svg)](https://github.com/ShaikCodeSynth/amazon-product-intelligence/actions/workflows/tests.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
 ![Lint: ruff](https://img.shields.io/badge/lint-ruff-orange)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green)
 
 From a raw Amazon India product file to a **monitored web app that predicts whether a product will be highly rated** (4.2 stars or more).
+
+**Live demo:** [shaikcodesynth-amazon-product-intellige-appstreamlit-app-5xorxq.streamlit.app](https://shaikcodesynth-amazon-product-intellige-appstreamlit-app-5xorxq.streamlit.app) - the public demo shows simulated monitoring traffic, and rollback is switched off there.
 
 The project covers every stage of a data science workflow: environment setup, data understanding, cleaning, analysis, machine learning, deployment and **production operation** (model registry, release gate, rollback, monitoring). Each stage is a tested Python package with its own config file and log.
 
@@ -15,7 +18,7 @@ The project covers every stage of a data science workflow: environment setup, da
 | **Clean data** | 1,348 unique products + 10,588 reviews |
 | **Models** | Two logistic-regression models: **Existing product** (uses reviews) and **New listing** (no reviews needed) |
 | **Results** (unseen products, 95% range) | Existing product: F1 **0.75** (0.68–0.81), ROC-AUC **0.85** (0.80–0.89) · New listing: F1 **0.71** (0.64–0.77), ROC-AUC **0.81** (0.76–0.86) · Baseline F1 0.00 |
-| **App** | Local Streamlit app: predict, batch predict, model info, monitoring, model registry |
+| **App** | Streamlit app ([live demo](https://shaikcodesynth-amazon-product-intellige-appstreamlit-app-5xorxq.streamlit.app)): predict, batch predict, model info, monitoring, model registry |
 | **Operations** | Versioned registry with SHA-256 checks, release gate, rollback, prediction log, drift (PSI) |
 | **Quality** | 147 automatic tests + ruff, run on GitHub for every push and pull request |
 

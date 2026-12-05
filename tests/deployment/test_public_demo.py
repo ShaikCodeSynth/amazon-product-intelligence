@@ -81,3 +81,13 @@ def test_registry_page_is_read_only_in_public_demo(monkeypatch, tmp_path):
     finally:
         st.cache_data.clear()
         st.cache_resource.clear()
+
+
+def test_community_cloud_is_detected_from_the_app_folder():
+    import sys
+
+    sys.path.insert(0, str(PROJECT / "app"))
+    from common import on_community_cloud
+
+    assert on_community_cloud(Path("/mount/src/amazon-product-intelligence"))
+    assert not on_community_cloud(PROJECT)

@@ -5,6 +5,7 @@ src/ package importable. The service is cached per (mode, live version):
 after a promotion or rollback the next page load uses the new version.
 """
 
+import os
 import sys
 from pathlib import Path
 
@@ -14,7 +15,7 @@ if str(PROJECT_DIR) not in sys.path:
 
 import streamlit as st  # noqa: E402
 
-from src.deployment.config import load_config  # noqa: E402
+from src.deployment.config import DEMO_ENV, load_config  # noqa: E402
 from src.deployment.service import PredictionService  # noqa: E402
 from src.modeling import registry  # noqa: E402
 from src.modeling.config import load_config as load_modeling_config  # noqa: E402
@@ -24,7 +25,15 @@ STATUS_ICON = {"OK": "🟢", "WATCH": "🟠", "ACT": "🔴", "INSUFFICIENT": "�
 
 @st.cache_data
 def get_config() -> dict:
-    return load_config()
+    cfg = load_config()
+    if on_community_cloud(PROJECT_DIR) and not os.environ.get(DEMO_ENV):
+        cfg["public_demo"] = True  # public link: no rollback, demo traffic
+    return cfg
+
+
+def on_community_cloud(project_dir: Path) -> bool:
+    """Streamlit Community Cloud runs every app from /mount/src/<repository>."""
+    return project_dir.as_posix().startswith("/mount/src/")
 
 
 @st.cache_data
