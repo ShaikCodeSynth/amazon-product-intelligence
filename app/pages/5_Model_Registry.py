@@ -54,16 +54,18 @@ st.dataframe(
     },
 )
 
-st.subheader("Roll back")
-c1, c2 = st.columns([2, 3])
-target_mode = c1.selectbox("Model", [m for m in labels if m in reg["live"]], format_func=labels.get)
-older = registry.load_registry(models_dir)["versions"]
-current = reg["live"].get(target_mode)
-idx = next(i for i, v in enumerate(older) if v["version"] == current)
-candidates = [v for v in older[:idx] if v["mode"] == target_mode and v["status"] == "retired"]
-if not candidates:
-    c2.info(f"`{current}` is live and there is no earlier retired version to go back to.")
-else:
+
+def rollback_section() -> None:
+    """Pick a mode, give a reason, confirm, roll back to the previous retired version."""
+    c1, c2 = st.columns([2, 3])
+    target_mode = c1.selectbox("Model", [m for m in labels if m in reg["live"]], format_func=labels.get)
+    versions = registry.load_registry(models_dir)["versions"]
+    current = reg["live"].get(target_mode)
+    idx = next(i for i, v in enumerate(versions) if v["version"] == current)
+    candidates = [v for v in versions[:idx] if v["mode"] == target_mode and v["status"] == "retired"]
+    if not candidates:
+        c2.info(f"`{current}` is live and there is no earlier retired version to go back to.")
+        return
     c2.markdown(f"Live: `{current}` → roll back to `{candidates[-1]['version']}`")
     reason = c2.text_input(
         "Reason (kept in the audit trail)",
@@ -74,6 +76,16 @@ else:
         done = registry.rollback(models_dir, target_mode, reason.strip())
         st.success(f"`{done['version']}` is live again.")
         st.rerun()
+
+
+st.subheader("Roll back")
+if cfg["public_demo"]:
+    st.info(
+        "Rollback is switched off on this public demo, so visitors cannot change the live "
+        "model. Run the app locally to try it (see the README)."
+    )
+else:
+    rollback_section()
 
 st.subheader("Audit trail")
 st.dataframe(pd.DataFrame(reg["events"]).iloc[::-1], hide_index=True, width="stretch")

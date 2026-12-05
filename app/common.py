@@ -52,6 +52,14 @@ def _service(mode: str, live_version: str | None) -> PredictionService:
     )
 
 
+@st.cache_resource(show_spinner="Preparing the demo data (first start only)...")
+def _seed_demo_traffic() -> int:
+    """Public demo: fill an empty prediction log once per app start."""
+    from src.monitoring.replay import seed_if_empty
+
+    return seed_if_empty(get_config())
+
+
 def page_setup(title: str) -> dict:
     """Same browser-tab title, icon and layout on every page."""
     cfg = get_config()
@@ -60,6 +68,8 @@ def page_setup(title: str) -> dict:
         page_icon=cfg["app"]["icon"],
         layout=cfg["app"]["layout"],
     )
+    if cfg["public_demo"]:
+        _seed_demo_traffic()
     return cfg
 
 

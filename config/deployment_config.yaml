@@ -36,6 +36,12 @@ default_mode: reviewed           # mode shown first: reviewed | new_listing
 # config/modeling_config.yaml). Set a number here only to override it for testing.
 decision_threshold: null
 
+# ---- Public demo (e.g. Streamlit Community Cloud) --------------------------
+# true: rollback is switched off, and an empty prediction log is filled with
+# simulated traffic at start. Turn on without editing this file by setting the
+# environment variable / Streamlit secret AMAZON_APP_PUBLIC_DEMO = "true".
+public_demo: false
+
 # ---- Monitoring ------------------------------------------------------------
 monitoring:
   min_rows: 300                  # fewer logged predictions -> INSUFFICIENT (PSI is noisy below)

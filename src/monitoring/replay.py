@@ -13,6 +13,9 @@ Run from the project folder:
     python -m src.monitoring.replay --rows 500 --days 14
     python -m src.monitoring.replay --price-factor 1.8    # simulate a price rise -> drift
     python -m src.monitoring.replay --clear               # delete all replay rows
+
+The public demo app calls seed_if_empty() once at start, so its Monitoring page
+has data to show (see public_demo in config/deployment_config.yaml).
 """
 
 import argparse
@@ -28,7 +31,7 @@ from ..deployment.schema import validate_frame
 from ..deployment.service import PredictionService
 from ..modeling.config import load_config as load_modeling_config
 from ..modeling.config import modes
-from .prediction_log import clear_log, log_predictions, new_request_id
+from .prediction_log import clear_log, log_predictions, new_request_id, read_log
 
 
 def replay(
@@ -71,6 +74,39 @@ def replay(
     return logged
 
 
+def replay_all(cfg: dict, rows: int, days: int, price_factor: float = 1.0) -> dict[str, tuple[str, int]]:
+    """Replay every mode that has a live model: {mode: (version, rows logged)}."""
+    p = cfg["paths"]
+    products = pd.read_parquet(p["products_file"])
+    done = {}
+    for mode in modes(load_modeling_config(p["modeling_config"])):
+        try:
+            service = PredictionService(
+                p["models_dir"], p["modeling_config"], cfg["input_limits"], mode, p["prediction_log"]
+            )
+        except FileNotFoundError as err:
+            print(f"{mode}: skipped ({err})", file=sys.stderr)
+            continue
+        done[mode] = (service.version, replay(service, products, rows, days, price_factor))
+    return done
+
+
+def seed_if_empty(cfg: dict, rows: int = 600, days: int = 7) -> int:
+    """Fill an empty prediction log with replay traffic; returns the rows logged.
+
+    The clean data is re-created from data/raw/amazon.csv first if it is missing
+    (a fresh clone, e.g. on Streamlit Community Cloud, has only the raw file).
+    """
+    if not read_log(cfg["paths"]["prediction_log"]).empty:
+        return 0
+    if not cfg["paths"]["products_file"].exists():
+        from ..cleaning.main import main as clean
+
+        if clean([]) != 0:
+            return 0
+    return sum(n for _, n in replay_all(cfg, rows, days).values())
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Send simulated traffic through the live models.")
     parser.add_argument("--rows", type=int, default=600, help="predictions per mode")
@@ -84,20 +120,8 @@ def main(argv: list[str] | None = None) -> int:
     if args.clear:
         print(f"Deleted {clear_log(p['prediction_log'], source='replay'):,} replay rows")
         return 0
-    products = pd.read_parquet(p["products_file"])
-    for mode in modes(load_modeling_config(p["modeling_config"])):
-        try:
-            service = PredictionService(
-                p["models_dir"], p["modeling_config"], cfg["input_limits"], mode, p["prediction_log"]
-            )
-        except FileNotFoundError as err:
-            print(f"{mode}: skipped ({err})", file=sys.stderr)
-            continue
-        n = replay(service, products, args.rows, args.days, args.price_factor)
-        print(
-            f"{mode}: logged {n:,} replay predictions with {service.version} "
-            f"(price factor {args.price_factor:g})"
-        )
+    for mode, (version, n) in replay_all(cfg, args.rows, args.days, args.price_factor).items():
+        print(f"{mode}: logged {n:,} replay predictions with {version} (price factor {args.price_factor:g})")
     return 0
 
 

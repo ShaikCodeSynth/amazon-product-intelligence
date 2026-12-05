@@ -1,0 +1,224 @@
+{
+  "live": {
+    "reviewed": "reviewed-v1",
+    "new_listing": "new_listing-v1"
+  },
+  "versions": [
+    {
+      "version": "reviewed-v1",
+      "mode": "reviewed",
+      "file": "reviewed-v1.joblib",
+      "sha256": "aad9fada9a09b9320a9def579674ee1ef728801b04dab8a3e7f91b8a686ff281",
+      "reference_file": "reviewed-v1_reference.json",
+      "status": "live",
+      "registered": "2026-12-05T10:29:03",
+      "gate": "first version of this mode; F1 gain over baseline 0.746",
+      "metadata": {
+        "model": "logistic_regression",
+        "mode": "reviewed",
+        "mode_label": "Existing product (has reviews)",
+        "goal": "rating >= 4.2",
+        "trained_on_rows": 1078,
+        "inputs": [
+          "discounted_price",
+          "actual_price",
+          "discount_percentage",
+          "rating_count",
+          "reviews_in_data",
+          "main_category",
+          "sub_category",
+          "review_title",
+          "review_content",
+          "about_product"
+        ],
+        "features": {
+          "numeric": [
+            "log_discounted_price",
+            "log_actual_price",
+            "discount_percentage",
+            "log_rating_count",
+            "reviews_in_data"
+          ],
+          "categorical": [
+            "main_category",
+            "sub_category"
+          ],
+          "text": [
+            "review_title",
+            "review_content",
+            "about_product"
+          ]
+        },
+        "decision": {
+          "threshold": 0.55,
+          "cost_false_positive": 1.0,
+          "cost_false_negative": 1.0
+        },
+        "test_scores": {
+          "accuracy": 0.7852,
+          "precision": 0.8252,
+          "recall": 0.68,
+          "f1": 0.7456,
+          "roc_auc": 0.8481,
+          "balanced_accuracy": 0.7779
+        },
+        "test_ranges": {
+          "accuracy": {
+            "value": 0.7852,
+            "low": 0.737,
+            "high": 0.8333
+          },
+          "precision": {
+            "value": 0.8252,
+            "low": 0.7521,
+            "high": 0.8958
+          },
+          "recall": {
+            "value": 0.68,
+            "low": 0.5926,
+            "high": 0.7581
+          },
+          "f1": {
+            "value": 0.7456,
+            "low": 0.6813,
+            "high": 0.8051
+          },
+          "roc_auc": {
+            "value": 0.8481,
+            "low": 0.8048,
+            "high": 0.8909
+          },
+          "balanced_accuracy": {
+            "value": 0.7779,
+            "low": 0.7325,
+            "high": 0.8261
+          }
+        },
+        "test_rows": 270,
+        "baseline_test_f1": 0.0,
+        "cv_f1_mean": 0.6985,
+        "cv_f1_std": 0.0282,
+        "python": "3.12.16",
+        "scikit_learn": "1.9.1",
+        "pandas": "3.1.0"
+      }
+    },
+    {
+      "version": "new_listing-v1",
+      "mode": "new_listing",
+      "file": "new_listing-v1.joblib",
+      "sha256": "3e084e57c705b870852bae41fb37746a7732131b02f046cdce760ffcd2f24603",
+      "reference_file": "new_listing-v1_reference.json",
+      "status": "live",
+      "registered": "2026-12-05T10:29:38",
+      "gate": "first version of this mode; F1 gain over baseline 0.710",
+      "metadata": {
+        "model": "logistic_regression",
+        "mode": "new_listing",
+        "mode_label": "New listing (before any review)",
+        "goal": "rating >= 4.2",
+        "trained_on_rows": 1078,
+        "inputs": [
+          "discounted_price",
+          "actual_price",
+          "discount_percentage",
+          "main_category",
+          "sub_category",
+          "about_product"
+        ],
+        "features": {
+          "numeric": [
+            "log_discounted_price",
+            "log_actual_price",
+            "discount_percentage"
+          ],
+          "categorical": [
+            "main_category",
+            "sub_category"
+          ],
+          "text": [
+            "about_product"
+          ]
+        },
+        "decision": {
+          "threshold": 0.5,
+          "cost_false_positive": 1.0,
+          "cost_false_negative": 1.0
+        },
+        "test_scores": {
+          "accuracy": 0.7333,
+          "precision": 0.7154,
+          "recall": 0.704,
+          "f1": 0.7097,
+          "roc_auc": 0.8068,
+          "balanced_accuracy": 0.7313
+        },
+        "test_ranges": {
+          "accuracy": {
+            "value": 0.7333,
+            "low": 0.6778,
+            "high": 0.7852
+          },
+          "precision": {
+            "value": 0.7154,
+            "low": 0.6341,
+            "high": 0.7951
+          },
+          "recall": {
+            "value": 0.704,
+            "low": 0.6218,
+            "high": 0.7786
+          },
+          "f1": {
+            "value": 0.7097,
+            "low": 0.6403,
+            "high": 0.7722
+          },
+          "roc_auc": {
+            "value": 0.8068,
+            "low": 0.7575,
+            "high": 0.8562
+          },
+          "balanced_accuracy": {
+            "value": 0.7313,
+            "low": 0.6768,
+            "high": 0.7847
+          }
+        },
+        "test_rows": 270,
+        "baseline_test_f1": 0.0,
+        "cv_f1_mean": 0.6634,
+        "cv_f1_std": 0.0389,
+        "python": "3.12.16",
+        "scikit_learn": "1.9.1",
+        "pandas": "3.1.0"
+      }
+    }
+  ],
+  "events": [
+    {
+      "time": "2026-12-05T10:29:03",
+      "action": "registered",
+      "version": "reviewed-v1",
+      "reason": "first version of this mode; F1 gain over baseline 0.746"
+    },
+    {
+      "time": "2026-12-05T10:29:03",
+      "action": "promoted",
+      "version": "reviewed-v1",
+      "reason": "release gate passed: first version of this mode; F1 gain over baseline 0.746"
+    },
+    {
+      "time": "2026-12-05T10:29:38",
+      "action": "registered",
+      "version": "new_listing-v1",
+      "reason": "first version of this mode; F1 gain over baseline 0.710"
+    },
+    {
+      "time": "2026-12-05T10:29:38",
+      "action": "promoted",
+      "version": "new_listing-v1",
+      "reason": "release gate passed: first version of this mode; F1 gain over baseline 0.710"
+    }
+  ]
+}

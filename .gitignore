@@ -23,9 +23,13 @@ data/features/*
 data/quarantine/*
 !data/**/.gitkeep
 
-# ---- Trained models + registry (re-created by: python -m src.modeling.main)
+# ---- Trained models: the registry and its versions ARE tracked, so the public
+#      app serves exactly the tested, registered models. Anything else is not.
 models/*
 !models/.gitkeep
+!models/registry.json
+!models/*-v[0-9]*.joblib
+!models/*-v[0-9]*_reference.json
 
 # ---- Prediction log (written by the app and src.monitoring.replay)
 monitoring/*
