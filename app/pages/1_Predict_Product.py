@@ -7,7 +7,18 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # find app/common.py
 
-from common import get_modes, load_service_or_stop, mode_picker, page_setup  # noqa: E402
+from common import (  # noqa: E402
+    AMBER,
+    GREEN,
+    ORANGE,
+    RED,
+    TEAL,
+    get_modes,
+    html,
+    load_service_or_stop,
+    mode_picker,
+    page_setup,
+)
 
 from src.deployment.schema import InputError  # noqa: E402
 
@@ -105,50 +116,38 @@ if submitted:
         st.stop()
 
     prob = result["prob_high_rating"]
-    st.divider()
-    c1, c2, c3 = st.columns(3)
-    c1.metric("Prediction", ("⭐ " if result["prediction"] == "High rating" else "") + result["prediction"])
-    c2.metric("Chance of a high rating", f"{prob:.0%}")
-    c3.metric(
-        "Confidence",
-        result["confidence"],
-        help=f"Distance of {prob:.0%} from the threshold {service.threshold:.0%}.",
+    high = result["prediction"] == "High rating"
+    colours = (GREEN, TEAL) if high else (AMBER, ORANGE)
+    html(
+        f'<div class="result" style="background:linear-gradient(120deg,{colours[0]},{colours[1]})">'
+        f'<div class="big">{"⭐ HIGH RATING" if high else "NOT HIGH"}</div>'
+        f'<div class="sub"><b>{prob:.0%}</b> chance of 4.2★ or more · confidence '
+        f"<b>{result['confidence']}</b> · called 'high' from {service.threshold:.0%}</div></div>"
     )
-    st.progress(
-        float(prob),
-        text=f"{prob:.0%} likely to be rated "
-        f"{service.metadata['goal'].split('>=')[1].strip()}+ stars "
-        f"(called 'high' from {service.threshold:.0%})",
-    )
+    st.progress(float(prob), text=f"Chance of a high rating: {prob:.0%}")
     st.caption(
         f"Discount: {result['discount_percentage']:.0f}% · request "
         f"`{result['request_id']}` · model `{result['model_version']}` · logged for "
         "monitoring"
     )
 
-    st.subheader("What pushed this prediction")
+    st.subheader("What pushed this prediction", anchor=False)
     push = result["contributions"]
     if push.empty:
         st.write("_This model type gives no per-feature explanation._")
     else:
-        top = float(push["push"].abs().max())
-        st.dataframe(
-            push.assign(
-                direction=["towards high" if v > 0 else "towards not high" for v in push["push"]],
-                strength=push["push"].abs() / top,
-            ),
-            hide_index=True,
-            width="stretch",
-            column_order=["feature", "direction", "strength"],
-            column_config={
-                "strength": st.column_config.ProgressColumn(
-                    "Strength", min_value=0.0, max_value=1.0, format=" "
-                )
-            },
+        top = float(push["push"].abs().max()) or 1.0
+        rows = "".join(
+            f'<div class="bar"><div>{"🟢" if v > 0 else "🔴"} {f}</div><div class="track">'
+            f'<div class="fill" style="width:{abs(v) / top:.0%};background:{GREEN if v > 0 else RED}">'
+            "</div></div></div>"
+            for f, v in zip(push["feature"], push["push"], strict=True)
         )
+        html(f'<div class="bars">{rows}</div>')
         st.caption(
-            "Feature value × the weight the model learned. Numbers are compared with "
-            "the average training product, so a typical price pushes little."
+            "🟢 towards high · 🔴 towards not high. Feature value × the weight the model "
+            "learned. Numbers are compared with the average training product, so a typical "
+            "price pushes little."
         )
     if reviewed and (result["words"]["high"] or result["words"]["not_high"]):
         c1, c2 = st.columns(2)

@@ -22,6 +22,92 @@ from src.modeling.config import load_config as load_modeling_config  # noqa: E40
 
 STATUS_ICON = {"OK": "🟢", "WATCH": "🟠", "ACT": "🔴", "INSUFFICIENT": "⚪"}
 
+# ---- Look: "Amazon sunrise" ----------------------------------------------------
+ORANGE, PINK, NAVY, TEAL = "#ff9900", "#ff4f6d", "#232f3e", "#00a8a8"
+GREEN, AMBER, RED, GREY = "#18a558", "#f59e0b", "#e5484d", "#8a94a6"
+STATUS_COLOR = {"OK": GREEN, "WATCH": AMBER, "ACT": RED, "INSUFFICIENT": GREY}
+
+STYLE = f"""
+<style>
+[data-testid="stSidebar"] {{
+  background: linear-gradient(180deg, #fff4e8 0%, #ffe9ef 100%);
+}}
+h1, h2, h3 {{ color: {NAVY}; }}
+[data-testid="stMetric"] {{
+  background: #ffffff; border-radius: 14px; padding: 14px 18px;
+  border-left: 6px solid {ORANGE}; box-shadow: 0 2px 10px rgba(35, 47, 62, 0.08);
+}}
+[data-testid="stMetricValue"] {{ color: {NAVY}; }}
+[data-testid="stVerticalBlockBorderWrapper"] {{
+  border-radius: 16px; box-shadow: 0 4px 18px rgba(35, 47, 62, 0.06);
+}}
+[data-testid="stBaseButton-primary"], [data-testid="stBaseButton-primaryFormSubmit"],
+.stButton > button[kind="primary"], .stFormSubmitButton > button[kind="primary"] {{
+  background: linear-gradient(90deg, {ORANGE}, {PINK}); border: none; color: white;
+  font-weight: 600; border-radius: 10px;
+}}
+.hero {{
+  background: linear-gradient(120deg, {ORANGE} 0%, #ff6f3c 45%, {PINK} 100%);
+  border-radius: 22px; padding: 34px 38px; color: white; margin-bottom: 18px;
+  box-shadow: 0 10px 30px rgba(255, 79, 109, 0.25);
+}}
+.hero h1 {{ color: white; margin: 0; font-size: 2.6rem; line-height: 1.15; }}
+.hero p {{ color: rgba(255, 255, 255, 0.95); font-size: 1.15rem; margin: 10px 0 0 0; }}
+.tiles {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px;
+  margin: 6px 0 22px 0; }}
+.tile {{ border-radius: 16px; padding: 16px 20px; color: white;
+  box-shadow: 0 4px 14px rgba(35, 47, 62, 0.12); }}
+.tile .v {{ font-size: 2rem; font-weight: 700; line-height: 1.1; }}
+.tile .l {{ font-size: 0.9rem; opacity: 0.95; }}
+.steps {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px;
+  margin: 4px 0 20px 0; }}
+.step {{ background: #fff8f1; border: 1px solid #ffe0c2; border-radius: 16px; padding: 16px 18px; }}
+.step b {{ color: {NAVY}; }}
+.step .n {{ display: inline-block; width: 28px; height: 28px; border-radius: 50%; color: white;
+  background: linear-gradient(135deg, {ORANGE}, {PINK}); text-align: center; line-height: 28px;
+  font-weight: 700; margin-right: 8px; }}
+.badge {{ display: inline-block; padding: 3px 12px; border-radius: 999px; color: white;
+  font-weight: 700; font-size: 0.85rem; letter-spacing: 0.02em; }}
+.result {{ border-radius: 20px; padding: 24px 28px; color: white; margin: 8px 0 14px 0;
+  box-shadow: 0 8px 26px rgba(35, 47, 62, 0.15); }}
+.result .big {{ font-size: 2.2rem; font-weight: 800; line-height: 1.1; }}
+.result .sub {{ font-size: 1.05rem; opacity: 0.95; margin-top: 6px; }}
+.bars {{ margin: 6px 0 10px 0; }}
+.bar {{ display: grid; grid-template-columns: minmax(180px, 2fr) 3fr; gap: 12px; align-items: center;
+  padding: 5px 0; border-bottom: 1px solid #f1f1f1; font-size: 0.93rem; }}
+.bar .track {{ background: #f3f4f6; border-radius: 999px; height: 12px; overflow: hidden; }}
+.bar .fill {{ height: 12px; border-radius: 999px; }}
+</style>
+"""
+
+
+def inject_style() -> None:
+    st.markdown(STYLE, unsafe_allow_html=True)
+
+
+def html(markup: str) -> None:
+    st.markdown(markup, unsafe_allow_html=True)
+
+
+def hero(title: str, subtitle: str) -> None:
+    html(f'<div class="hero"><h1>{title}</h1><p>{subtitle}</p></div>')
+
+
+def tiles(items: list[tuple[str, str, str]]) -> None:
+    """Coloured number tiles: [(value, label, colour), ...]."""
+    cells = "".join(
+        f'<div class="tile" style="background:{c}"><div class="v">{v}</div><div class="l">{label}</div></div>'
+        for v, label, c in items
+    )
+    html(f'<div class="tiles">{cells}</div>')
+
+
+def badge(status: str) -> str:
+    return (
+        f'<span class="badge" style="background:{STATUS_COLOR.get(status, GREY)}">'
+        f"{STATUS_ICON.get(status, '')} {status}</span>"
+    )
+
 
 @st.cache_data
 def get_config() -> dict:
@@ -77,6 +163,7 @@ def page_setup(title: str) -> dict:
         page_icon=cfg["app"]["icon"],
         layout=cfg["app"]["layout"],
     )
+    inject_style()
     if cfg["public_demo"]:
         _seed_demo_traffic()
     return cfg

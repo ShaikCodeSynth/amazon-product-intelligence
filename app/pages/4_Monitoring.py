@@ -7,7 +7,19 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))  # find app/common.py
 
-from common import STATUS_ICON, get_modes, load_service_or_stop, mode_picker, page_setup  # noqa: E402
+from common import (  # noqa: E402
+    NAVY,
+    ORANGE,
+    PINK,
+    STATUS_ICON,
+    TEAL,
+    badge,
+    get_modes,
+    html,
+    load_service_or_stop,
+    mode_picker,
+    page_setup,
+)
 
 from src.monitoring.health import PLAYBOOK, daily_volume, mode_health  # noqa: E402
 from src.monitoring.prediction_log import read_log  # noqa: E402
@@ -44,7 +56,7 @@ c4.metric(
     f"{live['latency_ms'].median():.0f} ms" if len(live) else "-",
     help="Time to check and predict one request (a form submit or a whole CSV).",
 )
-st.markdown(f"**What to do:** {health['message']}")
+html(f"<b>Status:</b> {badge(health['status'])} &nbsp;<b>What to do:</b> {health['message']}")
 if (log["source"] == "replay").any():
     st.caption(
         "Includes simulated traffic (source 'replay', from `python -m "
@@ -53,10 +65,9 @@ if (log["source"] == "replay").any():
 
 st.subheader("Predictions per day")
 volume = daily_volume(db, mode)
-st.bar_chart(
-    volume.pivot_table(index="day", columns="source", values="predictions", aggfunc="sum", fill_value=0),
-    height=260,
-)
+per_day = volume.pivot_table(index="day", columns="source", values="predictions", aggfunc="sum", fill_value=0)
+source_colour = {"form": ORANGE, "batch": TEAL, "replay": PINK}
+st.bar_chart(per_day, height=260, color=[source_colour.get(c, NAVY) for c in per_day.columns])
 
 st.subheader("Input drift against the training data")
 if health["drift"] is None:

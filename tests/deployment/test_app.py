@@ -34,7 +34,7 @@ def open_page(page: str, mode: str = "reviewed") -> AppTest:
 def test_entry_point_opens_home():
     at = AppTest.from_file(str(PROJECT / "app/streamlit_app.py"), default_timeout=60).run()
     assert not at.exception
-    assert at.title[0].value.endswith("Amazon Product Rating Predictor")
+    assert any("Amazon Product Rating Predictor" in m.value for m in at.markdown)  # hero banner
 
 
 @pytest.mark.parametrize("mode", MODES)
@@ -47,8 +47,8 @@ def test_page_loads_without_errors(page, mode):
 def test_form_prediction(mode):
     at = open_page(PAGES[1], mode)
     at.button[0].click().run()  # the Predict button
-    labels = [m.label for m in at.metric]
-    assert labels == ["Prediction", "Chance of a high rating", "Confidence"]
+    shown = " ".join(m.value for m in at.markdown)
+    assert "HIGH RATING" in shown or "NOT HIGH" in shown  # the result card
     assert not at.exception
 
 
@@ -78,5 +78,5 @@ def test_batch_with_sample_file(mode, broken):
 @pytest.mark.parametrize("mode", MODES)
 def test_home_shows_the_chosen_model_first(mode):
     at = open_page(PAGES[0], mode)
-    first = at.subheader[0].value
+    first = next(s.value for s in at.subheader if "`" in s.value)  # first model card
     assert "selected" in first and ("New listing" in first) == (mode == "new_listing")
