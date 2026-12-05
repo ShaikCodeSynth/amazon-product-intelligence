@@ -73,3 +73,10 @@ def test_batch_with_sample_file(mode, broken):
     metrics = {m.label: m.value for m in at.metric}
     # reviewed: bad prices + empty titles; new_listing does not need titles
     assert metrics["Rows with problems"] == broken
+
+
+@pytest.mark.parametrize("mode", MODES)
+def test_home_shows_the_chosen_model_first(mode):
+    at = open_page(PAGES[0], mode)
+    first = at.subheader[0].value
+    assert "selected" in first and ("New listing" in first) == (mode == "new_listing")
