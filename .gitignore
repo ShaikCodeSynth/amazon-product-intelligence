@@ -42,3 +42,6 @@ logs/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Personal / old local files - never uploaded
+personal/
