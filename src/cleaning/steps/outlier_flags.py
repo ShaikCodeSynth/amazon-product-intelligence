@@ -36,8 +36,7 @@ def run(df: pd.DataFrame, cfg: dict) -> StepResult:
         flag = ((values < low) | (values > high)).fillna(False)
         out[f"is_{col}_outlier"] = flag.astype(bool)
         any_flag |= flag
-        details[col] = f"{int(flag.sum()):,} flagged ({flag.mean():.1%}) | " \
-                       f"limits {low:,.2f} to {high:,.2f}"
+        details[col] = f"{int(flag.sum()):,} flagged ({flag.mean():.1%}) | limits {low:,.2f} to {high:,.2f}"
 
     details["Rows with any flag"] = f"{int(any_flag.sum()):,} ({any_flag.mean():.1%})"
     details["Columns added"] = f"{len(rule['columns'])} (is_<column>_outlier)"

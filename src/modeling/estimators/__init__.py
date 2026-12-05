@@ -22,7 +22,9 @@ ESTIMATORS: dict[str, Callable] = {
 def make_pipeline(name: str, X: pd.DataFrame, cfg: dict) -> Pipeline:
     if name not in ESTIMATORS:
         raise ValueError(f"Unknown model '{name}'. Available: {', '.join(ESTIMATORS)}")
-    return Pipeline([
-        ("features", make_preprocessor(X, cfg)),
-        ("model", ESTIMATORS[name](cfg["models"][name] or {})),
-    ])
+    return Pipeline(
+        [
+            ("features", make_preprocessor(X, cfg)),
+            ("model", ESTIMATORS[name](cfg["models"][name] or {})),
+        ]
+    )

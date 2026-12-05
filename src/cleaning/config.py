@@ -9,9 +9,17 @@ PROJECT_DIR = Path(__file__).resolve().parents[2]
 DEFAULT_CONFIG = PROJECT_DIR / "config" / "cleaning_config.yaml"
 
 REQUIRED_SECTIONS = (
-    "paths", "pipeline", "text_cleaning", "type_conversion",
-    "duplicates", "missing_values", "category_split", "review_text",
-    "outlier_flags", "validation", "reviews_table",
+    "paths",
+    "pipeline",
+    "text_cleaning",
+    "type_conversion",
+    "duplicates",
+    "missing_values",
+    "category_split",
+    "review_text",
+    "outlier_flags",
+    "validation",
+    "reviews_table",
 )
 
 

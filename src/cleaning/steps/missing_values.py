@@ -45,6 +45,5 @@ def run(df: pd.DataFrame, cfg: dict) -> StepResult:
     out = out[~quarantine_mask].reset_index(drop=True)
 
     details["Rows quarantined"] = f"{len(quarantined):,}"
-    details["Missing after"] = f"{int(out[list(strategy)].isna().sum().sum()):,} cells " \
-                               f"(in handled columns)"
+    details["Missing after"] = f"{int(out[list(strategy)].isna().sum().sum()):,} cells (in handled columns)"
     return StepResult(out, details, quarantined if len(quarantined) else None)

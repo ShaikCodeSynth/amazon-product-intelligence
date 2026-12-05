@@ -30,12 +30,10 @@ def run(data: AnalysisData, cfg: dict) -> AnalysisResult:
         "Discount (median)": f"{kpis['Median discount %']:.0f}%",
         "Rating (average)": f"{kpis['Average rating']:.2f} / 5",
         "Total ratings": f"{kpis['Total ratings']:,}",
-        "Reviews in data": f"{kpis['Reviews in data']:,} by "
-                           f"{kpis['Unique reviewers']:,} reviewers",
+        "Reviews in data": f"{kpis['Reviews in data']:,} by {kpis['Unique reviewers']:,} reviewers",
     }
     findings = [
-        f"The clean dataset has {kpis['Products']:,} products in "
-        f"{kpis['Main categories']} main categories.",
+        f"The clean dataset has {kpis['Products']:,} products in {kpis['Main categories']} main categories.",
         f"The typical (median) product costs {inr(kpis['Median price'])}; the average is "
         f"{inr(kpis['Average price'])}, pulled up by a few expensive products.",
         f"Products are discounted by {kpis['Median discount %']:.0f}% (median) and rated "

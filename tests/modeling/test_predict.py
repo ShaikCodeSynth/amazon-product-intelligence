@@ -1,25 +1,20 @@
-import pytest
-
 from src.modeling import predict
 from src.modeling.estimators import make_pipeline
 from src.modeling.features.build_features import build_feature_table
 
 
-def test_save_load_predict_roundtrip(products, cfg, tmp_path):
+def test_predict_returns_probabilities_and_labels(products, cfg):
     X, y = build_feature_table(products, cfg)
     model = make_pipeline("logistic_regression", X, cfg).fit(X, y)
-    predict.save_model(model, {"model": "logistic_regression"}, tmp_path)
 
-    loaded, meta = predict.load_model(tmp_path)
-    assert meta["model"] == "logistic_regression"
-    assert "scikit_learn" in meta and "saved_at" in meta
-
-    result = predict.predict(loaded, X.head(4))
+    result = predict.predict(model, X.head(4))
     assert list(result.columns) == ["product_id", "prob_high_rating", "predicted_high_rating"]
     assert result["prob_high_rating"].between(0, 1).all()
     assert result["predicted_high_rating"].tolist() == y.head(4).tolist()
 
 
-def test_load_without_model_raises(tmp_path):
-    with pytest.raises(FileNotFoundError):
-        predict.load_model(tmp_path)
+def test_threshold_moves_the_labels(products, cfg):
+    X, y = build_feature_table(products, cfg)
+    model = make_pipeline("logistic_regression", X, cfg).fit(X, y)
+    assert predict.predict(model, X, threshold=0.0)["predicted_high_rating"].all()
+    assert not predict.predict(model, X, threshold=1.01)["predicted_high_rating"].any()

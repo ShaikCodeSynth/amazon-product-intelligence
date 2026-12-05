@@ -7,16 +7,17 @@ import pandas as pd
 
 @dataclass
 class AnalysisData:
-    products: pd.DataFrame      # one row per product (amazon_clean.parquet)
-    reviews: pd.DataFrame       # one row per review  (amazon_reviews.parquet)
+    products: pd.DataFrame  # one row per product (amazon_clean.parquet)
+    reviews: pd.DataFrame  # one row per review  (amazon_reviews.parquet)
 
 
 def load_data(cfg: dict) -> AnalysisData:
     paths = cfg["paths"]
     for key in ("products_file", "reviews_file"):
         if not paths[key].exists():
-            raise FileNotFoundError(f"{paths[key].name} not found - run the cleaning "
-                                    f"pipeline first: python -m src.cleaning.main")
+            raise FileNotFoundError(
+                f"{paths[key].name} not found - run the cleaning pipeline first: python -m src.cleaning.main"
+            )
 
     products = pd.read_parquet(paths["products_file"])
     reviews = pd.read_parquet(paths["reviews_file"])

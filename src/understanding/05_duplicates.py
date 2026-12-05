@@ -61,8 +61,7 @@ def main() -> None:
     kv(log, "Rows after dedup", f"{unique_keys:,} (by {KEY})")
 
     if exact or extra_key_rows:
-        log.warning(f"Duplicates found: {exact} exact rows, "
-                    f"{extra_key_rows} repeated {KEY} rows")
+        log.warning(f"Duplicates found: {exact} exact rows, {extra_key_rows} repeated {KEY} rows")
 
     total_secs = time.perf_counter() - start
     log.info(f"STEP 05: DUPLICATES COMPLETED | Duration: {total_secs:.2f} sec")

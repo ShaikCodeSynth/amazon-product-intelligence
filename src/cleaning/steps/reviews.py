@@ -21,19 +21,23 @@ from . import StepResult
 def split_list(series: pd.Series, separator: str) -> pd.Series:
     """'a, b,c' -> ['a', 'b', 'c']  (missing -> [])."""
     return series.fillna("").map(
-        lambda text: [item.strip() for item in text.split(separator) if item.strip()])
+        lambda text: [item.strip() for item in text.split(separator) if item.strip()]
+    )
 
 
-def build_reviews(df: pd.DataFrame, key: str, split_columns: list[str],
-                  optional_columns: list[str], separator: str = ",") -> tuple[pd.DataFrame, dict]:
+def build_reviews(
+    df: pd.DataFrame, key: str, split_columns: list[str], optional_columns: list[str], separator: str = ","
+) -> tuple[pd.DataFrame, dict]:
     lists = {col: split_list(df[col], separator) for col in split_columns + optional_columns}
     lengths = lists[split_columns[0]].str.len()
 
     for col in split_columns[1:]:
         mismatch = int((lists[col].str.len() != lengths).sum())
         if mismatch:
-            raise ValueError(f"{col} and {split_columns[0]} have different item counts "
-                             f"in {mismatch} rows; they cannot be split together")
+            raise ValueError(
+                f"{col} and {split_columns[0]} have different item counts "
+                f"in {mismatch} rows; they cannot be split together"
+            )
 
     aligned = {}
     for col in optional_columns:
@@ -54,8 +58,9 @@ def build_reviews(df: pd.DataFrame, key: str, split_columns: list[str],
 def run(df: pd.DataFrame, cfg: dict) -> StepResult:
     rule = cfg["reviews_table"]
     key, review_col = rule["key"], rule["split_columns"][0]
-    reviews, info = build_reviews(df, key, rule["split_columns"],
-                                  rule.get("optional_columns", []), rule["separator"])
+    reviews, info = build_reviews(
+        df, key, rule["split_columns"], rule.get("optional_columns", []), rule["separator"]
+    )
 
     shared = reviews.groupby(review_col)[key].nunique()
     details = {

@@ -11,6 +11,7 @@ ds_env/
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.ruff_cache/
 
 # ---- Personal editor settings (contain paths of this computer)
 .vscode/
@@ -22,9 +23,13 @@ data/features/*
 data/quarantine/*
 !data/**/.gitkeep
 
-# ---- Trained model (re-created by: python -m src.modeling.main)
+# ---- Trained models + registry (re-created by: python -m src.modeling.main)
 models/*
 !models/.gitkeep
+
+# ---- Prediction log (written by the app and src.monitoring.replay)
+monitoring/*
+!monitoring/.gitkeep
 
 # ---- Logs (re-created on every run)
 logs/

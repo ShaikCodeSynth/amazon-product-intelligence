@@ -23,22 +23,31 @@ def run(data: AnalysisData, cfg: dict) -> AnalysisResult:
     top_n = cfg["settings"]["top_n"]
     counts = p["rating_count"].astype("float64")
 
-    top = (p.nlargest(top_n, "rating_count")
-           [["product_id", "product_name", "main_category", "discounted_price",
-             "rating", "rating_count"]]
-           .assign(product_name=lambda d: d["product_name"].map(short))
-           .reset_index(drop=True))
+    top = (
+        p.nlargest(top_n, "rating_count")[
+            ["product_id", "product_name", "main_category", "discounted_price", "rating", "rating_count"]
+        ]
+        .assign(product_name=lambda d: d["product_name"].map(short))
+        .reset_index(drop=True)
+    )
     share_10 = top_share(counts, 0.10)
     share_1 = top_share(counts, 0.01)
     # Colour/size variants are separate products but share one rating count
     shared_counts = int(top["rating_count"].duplicated(keep=False).sum())
 
     # ---- chart -----------------------------------------------------------
-    fig, ax = charts.new_figure(f"Top {top_n} most-rated products",
-                                "Number of ratings on Amazon. Variants of one product "
-                                "(colour, size) share the same count", height=5.2)
-    charts.bar(ax, top["product_name"].map(lambda t: short(t, 40)), top["rating_count"],
-               horizontal=True, value_fmt="{:,.0f}")
+    fig, ax = charts.new_figure(
+        f"Top {top_n} most-rated products",
+        "Number of ratings on Amazon. Variants of one product (colour, size) share the same count",
+        height=5.2,
+    )
+    charts.bar(
+        ax,
+        top["product_name"].map(lambda t: short(t, 40)),
+        top["rating_count"],
+        horizontal=True,
+        value_fmt="{:,.0f}",
+    )
     ax.set_xlabel("Ratings")
 
     leader = top.iloc[0]
@@ -53,10 +62,11 @@ def run(data: AnalysisData, cfg: dict) -> AnalysisResult:
     findings = [
         f"Popularity is concentrated: the top 10% of products hold {share_10:.0f}% of all "
         f"ratings, the top 1% alone {share_1:.0f}%.",
-        f"The most-rated product is \"{short(leader['product_name'], 60)}\" with "
+        f'The most-rated product is "{short(leader["product_name"], 60)}" with '
         f"{leader['rating_count']:,} ratings; the median product has {counts.median():,.0f}.",
         f"{shared_counts} of the top {top_n} are colour/size variants that share one rating "
         f"count, so the same ratings are counted on several listings.",
     ]
-    return AnalysisResult("Popularity", metrics, {"top_rated_products": top},
-                          {"top_rated_products": fig}, findings)
+    return AnalysisResult(
+        "Popularity", metrics, {"top_rated_products": top}, {"top_rated_products": fig}, findings
+    )

@@ -16,12 +16,15 @@ from .pipeline import ValidationError, run_pipeline
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Clean the Amazon sales dataset.")
-    parser.add_argument("--config", default=DEFAULT_CONFIG,
-                        help="path to the YAML config (default: config/cleaning_config.yaml)")
-    parser.add_argument("--dry-run", action="store_true",
-                        help="run every step but do not save any files")
-    parser.add_argument("--save-interim", action="store_true",
-                        help="save the result of every step to data/interim/")
+    parser.add_argument(
+        "--config",
+        default=DEFAULT_CONFIG,
+        help="path to the YAML config (default: config/cleaning_config.yaml)",
+    )
+    parser.add_argument("--dry-run", action="store_true", help="run every step but do not save any files")
+    parser.add_argument(
+        "--save-interim", action="store_true", help="save the result of every step to data/interim/"
+    )
     return parser.parse_args(argv)
 
 

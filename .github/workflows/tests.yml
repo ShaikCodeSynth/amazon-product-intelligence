@@ -1,4 +1,7 @@
-# Runs all automatic tests on GitHub for every push and pull request.
+# Runs on GitHub for every push to main and every pull request:
+#   1. lint + format check (ruff)
+#   2. re-create the clean data and train both models (registry + reports)
+#   3. run all tests - including the app pages, which need a live model
 name: tests
 
 on:
@@ -20,9 +23,21 @@ jobs:
           cache: pip
 
       - name: Install packages
-        run: pip install -r requirements.txt
+        run: pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Lint and format check
+        run: |
+          ruff check src app tests
+          ruff format --check src app tests
+
+      - name: Clean the raw data
+        run: python -m src.cleaning.main
+
+      - name: Train and register both models
+        run: python -m src.modeling.main
+
+      - name: Make the sample CSV for the app
+        run: python -m src.deployment.sample_data
 
       - name: Run the tests
-        # The app tests that need the trained model are skipped automatically
-        # (the model is re-created by the pipelines and is not stored in Git).
         run: python -m pytest

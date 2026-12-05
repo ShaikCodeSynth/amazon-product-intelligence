@@ -14,7 +14,6 @@ import re
 import time
 
 import pandas as pd
-
 from logger import blank_line, get_logger, kv
 
 # Reuse load_data() from step 1 (file name starts with a number,
@@ -38,8 +37,7 @@ PATTERNS = [
     ("ID list (comma-separated)", re.compile(r"^[A-Z0-9]{8,}(,[A-Z0-9]{8,})*$")),
 ]
 MIN_MATCH = 0.90
-NUMERIC_TYPES = {"Currency (₹)", "Percentage (%)", "Integer",
-                 "Integer (with commas)", "Decimal"}
+NUMERIC_TYPES = {"Currency (₹)", "Percentage (%)", "Integer", "Integer (with commas)", "Decimal"}
 
 
 def detect_type(values: pd.Series) -> tuple[str, int, int]:

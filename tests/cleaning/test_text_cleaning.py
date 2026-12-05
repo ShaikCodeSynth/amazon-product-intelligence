@@ -16,8 +16,8 @@ def test_replace_placeholders_is_case_insensitive():
 
 def test_run_marks_placeholders_as_missing(raw_df, cfg):
     out = text_cleaning.run(raw_df, cfg).df
-    assert pd.isna(out.loc[3, "rating"])          # '|'
-    assert pd.isna(out.loc[4, "rating_count"])    # ''
+    assert pd.isna(out.loc[3, "rating"])  # '|'
+    assert pd.isna(out.loc[4, "rating_count"])  # ''
     assert out.loc[4, "product_name"] == "Big TV"
 
 

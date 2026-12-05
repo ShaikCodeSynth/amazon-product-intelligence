@@ -11,11 +11,10 @@ def test_strength_labels():
 
 
 def test_strongest_pairs_sorted_by_absolute_value():
-    m = pd.DataFrame([[1, 0.1, -0.8], [0.1, 1, 0.3], [-0.8, 0.3, 1]],
-                     columns=list("abc"), index=list("abc"))
+    m = pd.DataFrame([[1, 0.1, -0.8], [0.1, 1, 0.3], [-0.8, 0.3, 1]], columns=list("abc"), index=list("abc"))
     pairs = correlations.strongest_pairs(m)
     assert (pairs["column_a"].iloc[0], pairs["column_b"].iloc[0]) == ("a", "c")
-    assert len(pairs) == 3                                       # each pair once
+    assert len(pairs) == 3  # each pair once
 
 
 def test_run_outputs(data, cfg):

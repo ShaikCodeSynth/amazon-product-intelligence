@@ -3,8 +3,9 @@ from src.analysis.analyses import inr, overview, short
 
 def test_overview_numbers(data, cfg):
     result = overview.run(data, cfg)
-    kpis = dict(zip(result.tables["overview_kpis"]["metric"],
-                    result.tables["overview_kpis"]["value"]))
+    kpis = dict(
+        zip(result.tables["overview_kpis"]["metric"], result.tables["overview_kpis"]["value"], strict=True)
+    )
     assert kpis["Products"] == 6
     assert kpis["Main categories"] == 3
     assert kpis["Total ratings"] == 2375

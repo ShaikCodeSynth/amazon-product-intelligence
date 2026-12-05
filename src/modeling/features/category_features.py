@@ -9,5 +9,4 @@ from sklearn.preprocessing import OneHotEncoder
 
 
 def category_transformer(min_count: int) -> OneHotEncoder:
-    return OneHotEncoder(min_frequency=min_count, handle_unknown="infrequent_if_exist",
-                         sparse_output=True)
+    return OneHotEncoder(min_frequency=min_count, handle_unknown="infrequent_if_exist", sparse_output=True)

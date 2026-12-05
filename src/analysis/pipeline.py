@@ -5,8 +5,16 @@ from pathlib import Path
 from typing import Callable
 
 from . import charts
-from .analyses import AnalysisResult, categories, correlations, overview, popularity, \
-    pricing_discounts, ratings, reviews_users
+from .analyses import (
+    AnalysisResult,
+    categories,
+    correlations,
+    overview,
+    popularity,
+    pricing_discounts,
+    ratings,
+    reviews_users,
+)
 from .config import PROJECT_DIR
 from .data_loader import AnalysisData, load_data
 from .logger import blank_line, get_logger, kv
@@ -39,8 +47,7 @@ def run_pipeline(cfg: dict, only: list[str] | None = None) -> list[AnalysisResul
     names = only or cfg["analyses"]
     unknown = [n for n in names if n not in ANALYSES]
     if unknown:
-        raise ValueError(f"Unknown analyses: {', '.join(unknown)}. "
-                         f"Available: {', '.join(ANALYSES)}")
+        raise ValueError(f"Unknown analyses: {', '.join(unknown)}. Available: {', '.join(ANALYSES)}")
 
     # ---- Load -----------------------------------------------------------
     log.info("ANALYSIS PIPELINE STARTED")
@@ -67,8 +74,7 @@ def run_pipeline(cfg: dict, only: list[str] | None = None) -> list[AnalysisResul
             kv(log, key, value)
 
         for table_name, table in result.tables.items():
-            table.to_csv(paths["tables_dir"] / f"{table_name}.csv", index=False,
-                         encoding="utf-8-sig")
+            table.to_csv(paths["tables_dir"] / f"{table_name}.csv", index=False, encoding="utf-8-sig")
         saved = []
         for fig_name, fig in result.figures.items():
             fig_path = paths["figures_dir"] / f"{number:02}_{fig_name}.png"

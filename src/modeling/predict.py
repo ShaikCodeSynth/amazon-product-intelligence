@@ -1,70 +1,47 @@
-"""Save, load and use the trained model.
+"""Use a registered model from the command line.
 
-Saved files in models/:
-    high_rating_model.joblib   - the full pipeline (features + model)
-    model_metadata.json        - name, date, threshold, features, scores, versions
+Models are saved and loaded through the registry (src/modeling/registry.py):
+    models/registry.json        - which version is live per mode, with SHA-256 and metadata
+    models/<mode>-vN.joblib     - the full pipeline (features + model)
 
 Demo from the project folder (predicts 5 products from the clean data):
-    python -m src.modeling.predict
+    python -m src.modeling.predict                    # live 'reviewed' model
+    python -m src.modeling.predict --mode new_listing
 """
 
-import json
-import platform
-from datetime import datetime
-from pathlib import Path
+import argparse
 
-import joblib
 import pandas as pd
-import sklearn
-
-MODEL_FILE = "high_rating_model.joblib"
-METADATA_FILE = "model_metadata.json"
 
 
-def save_model(model, metadata: dict, models_dir: Path) -> tuple[Path, Path]:
-    models_dir.mkdir(parents=True, exist_ok=True)
-    model_path = models_dir / MODEL_FILE
-    meta_path = models_dir / METADATA_FILE
-    joblib.dump(model, model_path)
-    metadata = {
-        **metadata,
-        "saved_at": datetime.now().isoformat(timespec="seconds"),
-        "python": platform.python_version(),
-        "scikit_learn": sklearn.__version__,
-        "pandas": pd.__version__,
-    }
-    meta_path.write_text(json.dumps(metadata, indent=2, default=str), encoding="utf-8")
-    return model_path, meta_path
-
-
-def load_model(models_dir: Path):
-    model_path = models_dir / MODEL_FILE
-    if not model_path.exists():
-        raise FileNotFoundError(f"No trained model in {models_dir} - run: python -m src.modeling.main")
-    metadata = json.loads((models_dir / METADATA_FILE).read_text(encoding="utf-8"))
-    return joblib.load(model_path), metadata
-
-
-def predict(model, X: pd.DataFrame) -> pd.DataFrame:
+def predict(model, X: pd.DataFrame, threshold: float = 0.5) -> pd.DataFrame:
     """Probability of a high rating and the yes/no prediction for each product."""
     prob = model.predict_proba(X)[:, 1]
-    return pd.DataFrame({
-        "product_id": X["product_id"].to_numpy(),
-        "prob_high_rating": prob.round(3),
-        "predicted_high_rating": (prob >= 0.5).astype(int),
-    })
+    return pd.DataFrame(
+        {
+            "product_id": X["product_id"].to_numpy(),
+            "prob_high_rating": prob.round(3),
+            "predicted_high_rating": (prob >= threshold).astype(int),
+        }
+    )
 
 
 if __name__ == "__main__":
-    from .config import load_config
+    from . import registry
+    from .config import DEFAULT_MODE, for_mode, load_config
     from .data_loader import load_products
     from .features.build_features import build_feature_table
 
-    cfg = load_config()
-    model, meta = load_model(cfg["paths"]["models_dir"])
+    parser = argparse.ArgumentParser(description="Predict 5 products with the live model.")
+    parser.add_argument("--mode", default=DEFAULT_MODE)
+    args = parser.parse_args()
+
+    cfg = for_mode(load_config(), args.mode)
+    model, entry, _ = registry.load(cfg["paths"]["models_dir"], args.mode)
+    threshold = entry["metadata"]["decision"]["threshold"]
     products = load_products(cfg["paths"]["products_file"]).head(5)
-    X, y = build_feature_table(products, cfg)
-    result = predict(model, X)
+    X, _ = build_feature_table(products, cfg)
+    result = predict(model, X, threshold)
     result["actual_rating"] = products["rating"].to_numpy()
-    print(f"Model: {meta['model']} (trained {meta['saved_at']})")
+    print(f"Model: {entry['version']} ({entry['metadata']['model']}), threshold {threshold:.2f}")
     print(result.to_string(index=False))

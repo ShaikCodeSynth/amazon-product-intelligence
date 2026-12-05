@@ -15,8 +15,7 @@ def deduplicate(df: pd.DataFrame, key: str, keep_by: str | None = None) -> pd.Da
     """Keep one row per key; prefer the highest keep_by value (missing values last)."""
     ordered = df
     if keep_by:
-        ordered = df.sort_values(keep_by, ascending=False, na_position="last",
-                                 kind="stable")
+        ordered = df.sort_values(keep_by, ascending=False, na_position="last", kind="stable")
     return ordered.drop_duplicates(subset=key, keep="first").sort_index()
 
 

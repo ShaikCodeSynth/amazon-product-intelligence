@@ -16,12 +16,21 @@ from .pipeline import ANALYSES, run_pipeline
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Analyse the clean Amazon sales data.")
-    parser.add_argument("--config", default=DEFAULT_CONFIG,
-                        help="path to the YAML config (default: config/analysis_config.yaml)")
-    parser.add_argument("--only", nargs="+", choices=list(ANALYSES), metavar="NAME",
-                        help=f"run only these analyses: {', '.join(ANALYSES)}")
-    parser.add_argument("--exclude-outliers", action="store_true",
-                        help="drop rows flagged as outliers before analysing")
+    parser.add_argument(
+        "--config",
+        default=DEFAULT_CONFIG,
+        help="path to the YAML config (default: config/analysis_config.yaml)",
+    )
+    parser.add_argument(
+        "--only",
+        nargs="+",
+        choices=list(ANALYSES),
+        metavar="NAME",
+        help=f"run only these analyses: {', '.join(ANALYSES)}",
+    )
+    parser.add_argument(
+        "--exclude-outliers", action="store_true", help="drop rows flagged as outliers before analysing"
+    )
     return parser.parse_args(argv)
 
 

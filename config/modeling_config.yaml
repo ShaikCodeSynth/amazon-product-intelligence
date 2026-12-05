@@ -7,11 +7,9 @@
 
 paths:
   products_file: data/processed/amazon_clean.parquet
-  features_file: data/features/features.parquet
-  models_dir: models
-  figures_dir: reports/modeling/figures
-  metrics_dir: reports/modeling/metrics
-  report_file: reports/modeling/model_report.md
+  features_dir: data/features          # features_<mode>.parquet
+  models_dir: models                   # registry.json + one file per model version
+  reports_dir: reports/modeling        # <mode>/metrics, <mode>/figures, <mode>/model_report.md
   log_file: logs/modeling.log
 
 # ---- Target (what the model predicts) ------------------------------
@@ -87,6 +85,40 @@ models:
     random_state: 42
 
 selection_metric: f1             # best model = highest cross-validated F1
+
+# ---- Model modes ---------------------------------------------------------
+# Review texts and rating counts only exist after customers bought and rated
+# the product. 'reviewed' uses them (products already on sale); 'new_listing'
+# drops them, so it can judge a product before its first review.
+modes:
+  reviewed:
+    label: Existing product (has reviews)
+    drop: []
+  new_listing:
+    label: New listing (before any review)
+    drop: [rating_count, reviews_in_data, review_title, review_content]
+
+# ---- Decision threshold ----------------------------------------------------
+# The probability above which a product is called 'high rating' is chosen to
+# give the lowest total cost on out-of-fold predictions of the TRAINING data.
+# Equal costs = treat both mistakes as equally bad; raise one to avoid it more.
+decision:
+  cost_false_positive: 1.0       # calling a product 'high' when it is not
+  cost_false_negative: 1.0       # missing a product that is high
+  grid: [0.20, 0.80, 0.01]       # thresholds tried: from, to, step
+
+# ---- Score uncertainty -----------------------------------------------------
+bootstrap:
+  samples: 1000                  # resamples of the test set
+  confidence: 0.95               # 95% range shown next to every test score
+  random_state: 42
+
+# ---- Release gate and registry -----------------------------------------------
+# A newly trained model becomes live only if it passes both rules;
+# otherwise it is registered as 'rejected' and the live model stays.
+registry:
+  min_f1_gain_over_baseline: 0.05   # test F1 must beat 'always not high' by this much
+  max_cv_f1_loss: 0.01              # CV F1 may be at most this much below the live model's
 
 explain:
   top_n: 15                      # features shown in the importance chart

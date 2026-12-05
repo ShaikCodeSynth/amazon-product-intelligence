@@ -5,11 +5,13 @@ from src.cleaning.steps import missing_values
 
 
 def _df():
-    return pd.DataFrame({
-        "product_id": ["A", "B", "C"],
-        "rating": [4.0, None, 5.0],
-        "rating_count": pd.array([10, 20, pd.NA], dtype="Int64"),
-    })
+    return pd.DataFrame(
+        {
+            "product_id": ["A", "B", "C"],
+            "rating": [4.0, None, 5.0],
+            "rating_count": pd.array([10, 20, pd.NA], dtype="Int64"),
+        }
+    )
 
 
 def _cfg(strategy):
@@ -17,12 +19,10 @@ def _cfg(strategy):
 
 
 def test_quarantine_moves_rows_with_reason():
-    result = missing_values.run(_df(), _cfg({"rating": "quarantine",
-                                             "rating_count": "quarantine"}))
+    result = missing_values.run(_df(), _cfg({"rating": "quarantine", "rating_count": "quarantine"}))
     assert result.df["product_id"].tolist() == ["A"]
     assert len(result.quarantined) == 2
-    assert set(result.quarantined["quarantine_reason"]) == {"missing rating",
-                                                            "missing rating_count"}
+    assert set(result.quarantined["quarantine_reason"]) == {"missing rating", "missing rating_count"}
 
 
 def test_median_and_zero_fill():

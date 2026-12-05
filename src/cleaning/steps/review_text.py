@@ -1,8 +1,8 @@
 """Step: review text.
 
-  - removes image links (https://...) that were pasted inside reviews
-  - tidies the commas left behind ('good,,nice' -> 'good,nice')
-  - adds a column with the number of reviews included per product
+- removes image links (https://...) that were pasted inside reviews
+- tidies the commas left behind ('good,,nice' -> 'good,nice')
+- adds a column with the number of reviews included per product
 """
 
 import pandas as pd
@@ -15,7 +15,7 @@ URL_PATTERN = r"https?://\S+?(?=,|\s|$)"
 def remove_urls(series: pd.Series) -> pd.Series:
     """Remove URLs and the empty list items they leave behind."""
     cleaned = series.str.replace(URL_PATTERN, "", regex=True)
-    cleaned = cleaned.str.replace(r"(,\s*){2,}", ",", regex=True)   # ',,' -> ','
+    cleaned = cleaned.str.replace(r"(,\s*){2,}", ",", regex=True)  # ',,' -> ','
     cleaned = cleaned.str.strip(", ").str.replace(r"\s+", " ", regex=True)
     return cleaned.mask(cleaned == "")
 
@@ -41,7 +41,6 @@ def run(df: pd.DataFrame, cfg: dict) -> StepResult:
     insert_at = out.columns.get_loc(rule["count_from"])
     out.insert(insert_at, count_col, counts)
 
-    details[count_col] = f"min {counts.min()} | max {counts.max()} | " \
-                         f"total {int(counts.sum()):,} reviews"
+    details[count_col] = f"min {counts.min()} | max {counts.max()} | total {int(counts.sum()):,} reviews"
     details["Columns added"] = count_col
     return StepResult(out, details)

@@ -12,10 +12,10 @@ app:
   layout: wide
 
 paths:
-  models_dir: models
+  models_dir: models                        # registry.json + model versions
   modeling_config: config/modeling_config.yaml
-  metrics_dir: reports/modeling/metrics
-  figures_dir: reports/modeling/figures
+  reports_dir: reports/modeling             # <mode>/metrics, <mode>/figures
+  prediction_log: monitoring/predictions.db # every prediction (SQLite, not in Git)
   products_file: data/processed/amazon_clean.parquet
   sample_file: data/samples/sample_products.csv
 
@@ -30,5 +30,15 @@ input_limits:
 batch:
   max_rows: 5000                 # largest CSV accepted on the Batch page
 
-decision_threshold: 0.5          # probability >= 0.5 -> "High rating"
+default_mode: reviewed           # mode shown first: reviewed | new_listing
+
+# Each model version carries its own threshold (chosen from mistake costs in
+# config/modeling_config.yaml). Set a number here only to override it for testing.
+decision_threshold: null
+
+# ---- Monitoring ------------------------------------------------------------
+monitoring:
+  min_rows: 300                  # fewer logged predictions -> INSUFFICIENT (PSI is noisy below)
+  psi_watch: 0.10                # population stability index: moderate shift
+  psi_act: 0.25                  # major shift -> retrain and run the release gate
 sample_rows: 20                  # rows in data/samples/sample_products.csv

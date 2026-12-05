@@ -1,8 +1,8 @@
 """Step: text cleaning.
 
-  - trims spaces at the start and end of every text cell
-  - collapses repeated spaces and line breaks into one space
-  - turns placeholder values ('', '|', 'NA', 'null', ...) into real missing values
+- trims spaces at the start and end of every text cell
+- collapses repeated spaces and line breaks into one space
+- turns placeholder values ('', '|', 'NA', 'null', ...) into real missing values
 """
 
 import pandas as pd

@@ -22,8 +22,17 @@ from . import data_io
 from .config import PROJECT_DIR
 from .logger import blank_line, get_logger, kv
 from .report import CleaningReport, StepRecord
-from .steps import StepResult, category_split, duplicates, missing_values, \
-    outlier_flags, review_text, reviews, text_cleaning, type_conversion
+from .steps import (
+    StepResult,
+    category_split,
+    duplicates,
+    missing_values,
+    outlier_flags,
+    review_text,
+    reviews,
+    text_cleaning,
+    type_conversion,
+)
 from .validation import validate
 
 STEPS: list[tuple[str, Callable[[pd.DataFrame, dict], StepResult]]] = [
@@ -52,10 +61,12 @@ def _rel(path: Path) -> str:
 def run_pipeline(cfg: dict, dry_run: bool = False) -> pd.DataFrame:
     paths = cfg["paths"]
     log = get_logger(paths["log_file"])
-    report = CleaningReport(input_file=_rel(paths["raw_file"]),
-                            output_file=_rel(paths["processed_file"]),
-                            reviews_file=_rel(paths["reviews_file"]),
-                            quarantine_file=_rel(paths["quarantine_file"]))
+    report = CleaningReport(
+        input_file=_rel(paths["raw_file"]),
+        output_file=_rel(paths["processed_file"]),
+        reviews_file=_rel(paths["reviews_file"]),
+        quarantine_file=_rel(paths["quarantine_file"]),
+    )
     start = time.perf_counter()
     quarantine_parts: list[pd.DataFrame] = []
 
@@ -83,11 +94,13 @@ def run_pipeline(cfg: dict, dry_run: bool = False) -> pd.DataFrame:
         for key, value in result.details.items():
             kv(log, key, value)
         secs = time.perf_counter() - t0
-        log.info(f"{tag} COMPLETED | Rows: {rows_before:,} -> {len(df):,} | "
-                 f"Duration: {secs:.2f} sec")
+        log.info(f"{tag} COMPLETED | Rows: {rows_before:,} -> {len(df):,} | Duration: {secs:.2f} sec")
         blank_line(log)
-        report.add_step(StepRecord(name, rows_before, len(df), round(secs, 3),
-                                   {k.strip(): v for k, v in result.details.items()}))
+        report.add_step(
+            StepRecord(
+                name, rows_before, len(df), round(secs, 3), {k.strip(): v for k, v in result.details.items()}
+            )
+        )
 
         if cfg["pipeline"].get("save_interim") and not dry_run:
             slug = name.lower().replace(" ", "_")
@@ -105,18 +118,24 @@ def run_pipeline(cfg: dict, dry_run: bool = False) -> pd.DataFrame:
         kv(log, f"Rule {i:02}", f"{r.rule} | {status}")
         if not r.passed:
             log.warning(f"Rule failed: {r.rule} | {r.failed:,} rows")
-    report.validation = [{"rule": r.rule, "level": r.level, "failed": r.failed,
-                          "passed": r.passed} for r in check.rules]
+    report.validation = [
+        {"rule": r.rule, "level": r.level, "failed": r.failed, "passed": r.passed} for r in check.rules
+    ]
     if len(check.invalid):
         quarantine_parts.append(check.invalid.assign(quarantine_step="VALIDATION"))
     df = check.valid
     secs = time.perf_counter() - t0
-    log.info(f"{tag} COMPLETED | Rows: {rows_before:,} -> {len(df):,} | "
-             f"Duration: {secs:.2f} sec")
+    log.info(f"{tag} COMPLETED | Rows: {rows_before:,} -> {len(df):,} | Duration: {secs:.2f} sec")
     blank_line(log)
-    report.add_step(StepRecord("VALIDATION", rows_before, len(df), round(secs, 3),
-                               {"rules": len(check.rules),
-                                "failed_rules": sum(not r.passed for r in check.rules)}))
+    report.add_step(
+        StepRecord(
+            "VALIDATION",
+            rows_before,
+            len(df),
+            round(secs, 3),
+            {"rules": len(check.rules), "failed_rules": sum(not r.passed for r in check.rules)},
+        )
+    )
 
     if not check.dataset_ok:
         report.finish(df, "FAILED", time.perf_counter() - start)
@@ -135,16 +154,17 @@ def run_pipeline(cfg: dict, dry_run: bool = False) -> pd.DataFrame:
     for key, value in review_result.details.items():
         kv(log, key, value)
     secs = time.perf_counter() - t0
-    log.info(f"{tag} COMPLETED | Products: {len(df):,} -> Reviews: {len(reviews_df):,} | "
-             f"Duration: {secs:.2f} sec")
+    log.info(
+        f"{tag} COMPLETED | Products: {len(df):,} -> Reviews: {len(reviews_df):,} | Duration: {secs:.2f} sec"
+    )
     blank_line(log)
-    report.add_step(StepRecord("REVIEWS TABLE", len(df), len(reviews_df), round(secs, 3),
-                               review_result.details))
+    report.add_step(
+        StepRecord("REVIEWS TABLE", len(df), len(reviews_df), round(secs, 3), review_result.details)
+    )
     report.reviews_rows = len(reviews_df)
 
     # ---- Save -----------------------------------------------------------
-    quarantine = pd.concat(quarantine_parts, ignore_index=True) if quarantine_parts \
-        else pd.DataFrame()
+    quarantine = pd.concat(quarantine_parts, ignore_index=True) if quarantine_parts else pd.DataFrame()
     report.quarantined_rows = len(quarantine)
 
     log.info("SAVE OUTPUTS STARTED")
@@ -152,15 +172,20 @@ def run_pipeline(cfg: dict, dry_run: bool = False) -> pd.DataFrame:
         kv(log, "Saved", "nothing (dry run)")
     else:
         data_io.save_parquet(df, paths["processed_file"])
-        kv(log, "Clean data", f"{_rel(paths['processed_file'])} "
-                              f"({data_io.file_size_mb(paths['processed_file']):.2f} MB)")
+        kv(
+            log,
+            "Clean data",
+            f"{_rel(paths['processed_file'])} ({data_io.file_size_mb(paths['processed_file']):.2f} MB)",
+        )
         data_io.save_parquet(reviews_df, paths["reviews_file"])
-        kv(log, "Reviews table", f"{_rel(paths['reviews_file'])} "
-                                 f"({data_io.file_size_mb(paths['reviews_file']):.2f} MB)")
+        kv(
+            log,
+            "Reviews table",
+            f"{_rel(paths['reviews_file'])} ({data_io.file_size_mb(paths['reviews_file']):.2f} MB)",
+        )
         if len(quarantine):
             data_io.save_csv(quarantine, paths["quarantine_file"])
-            kv(log, "Quarantine", f"{_rel(paths['quarantine_file'])} "
-                                  f"({len(quarantine):,} rows)")
+            kv(log, "Quarantine", f"{_rel(paths['quarantine_file'])} ({len(quarantine):,} rows)")
         else:
             kv(log, "Quarantine", "0 rows")
         kv(log, "Report", _rel(paths["report_file"]))

@@ -7,8 +7,10 @@
 #   Update : conda env update -p ./ds_env -f environment.yml --prune
 
 name: ds_env
+# "defaults" (Anaconda) builds are used because Windows Smart App Control
+# blocks some unsigned conda-forge DLLs (e.g. pandas) on this machine.
 channels:
-  - conda-forge
+  - defaults
 dependencies:
   - python=3.12
   - pandas        # load, inspect and clean the data
@@ -16,6 +18,8 @@ dependencies:
   - pyyaml        # read config/cleaning_config.yaml
   - pytest        # run the automatic tests in tests/
   - matplotlib-base  # charts for the analysis stage
-  - libblas=*=*openblas  # OpenBLAS maths library (more reliable than MKL on some Windows PCs)
+  - nomkl         # OpenBLAS maths library (more reliable than MKL on some Windows PCs)
   - scikit-learn  # machine learning models (modeling stage)
   - streamlit     # web app (deployment stage)
+  - ruff          # lint + format (run by pre-commit and CI)
+  - pre-commit    # runs ruff before every commit: pre-commit install

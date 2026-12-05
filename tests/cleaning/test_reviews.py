@@ -5,17 +5,24 @@ from src.cleaning.steps import reviews
 
 
 def _df():
-    return pd.DataFrame({
-        "product_id": ["P1", "P2"],
-        "review_id": ["R1,R2,R3", "R4"],
-        "user_id": ["U1,U2,U3", "U4"],
-        "user_name": ["Ann,Bob,Cat", "Dan,Extra"],   # P2 count does not match
-    })
+    return pd.DataFrame(
+        {
+            "product_id": ["P1", "P2"],
+            "review_id": ["R1,R2,R3", "R4"],
+            "user_id": ["U1,U2,U3", "U4"],
+            "user_name": ["Ann,Bob,Cat", "Dan,Extra"],  # P2 count does not match
+        }
+    )
 
 
-CFG = {"reviews_table": {"key": "product_id", "separator": ",",
-                         "split_columns": ["review_id", "user_id"],
-                         "optional_columns": ["user_name"]}}
+CFG = {
+    "reviews_table": {
+        "key": "product_id",
+        "separator": ",",
+        "split_columns": ["review_id", "user_id"],
+        "optional_columns": ["user_name"],
+    }
+}
 
 
 def test_one_row_per_review():

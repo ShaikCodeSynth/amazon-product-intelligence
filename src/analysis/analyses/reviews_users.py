@@ -9,23 +9,27 @@ def run(data: AnalysisData, cfg: dict) -> AnalysisResult:
     r = data.reviews
 
     per_product = r.groupby("product_id").size()
-    per_product_dist = (per_product.value_counts().sort_index()
-                        .rename_axis("reviews_in_data").reset_index(name="products"))
+    per_product_dist = (
+        per_product.value_counts().sort_index().rename_axis("reviews_in_data").reset_index(name="products")
+    )
 
     unique_reviews = r.drop_duplicates("review_id")
     per_user = unique_reviews.groupby("user_id").size()
-    per_user_dist = (per_user.value_counts().sort_index()
-                     .rename_axis("reviews_per_user").reset_index(name="users"))
+    per_user_dist = (
+        per_user.value_counts().sort_index().rename_axis("reviews_per_user").reset_index(name="users")
+    )
     repeat_users = (per_user > 1).sum()
 
     shared = r.groupby("review_id")["product_id"].nunique()
     shared_count = int((shared > 1).sum())
 
     # ---- chart -----------------------------------------------------------
-    fig, ax = charts.new_figure("Reviews included per product",
-                                "The dataset keeps up to 8 reviews per product")
-    charts.bar(ax, per_product_dist["reviews_in_data"].astype(str),
-               per_product_dist["products"], value_fmt="{:,.0f}")
+    fig, ax = charts.new_figure(
+        "Reviews included per product", "The dataset keeps up to 8 reviews per product"
+    )
+    charts.bar(
+        ax, per_product_dist["reviews_in_data"].astype(str), per_product_dist["products"], value_fmt="{:,.0f}"
+    )
     ax.set_xlabel("Reviews in data")
     ax.set_ylabel("Products")
 
@@ -43,7 +47,10 @@ def run(data: AnalysisData, cfg: dict) -> AnalysisResult:
         f"Almost every reviewer appears once: only {repeat_users / per_user.size:.1%} of "
         f"{per_user.size:,} reviewers wrote more than one review.",
     ]
-    return AnalysisResult("Reviews & users", metrics,
-                          {"reviews_per_product": per_product_dist,
-                           "reviews_per_user": per_user_dist},
-                          {"reviews_per_product": fig}, findings)
+    return AnalysisResult(
+        "Reviews & users",
+        metrics,
+        {"reviews_per_product": per_product_dist, "reviews_per_user": per_user_dist},
+        {"reviews_per_product": fig},
+        findings,
+    )

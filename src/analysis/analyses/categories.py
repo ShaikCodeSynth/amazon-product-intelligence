@@ -8,14 +8,18 @@ from . import AnalysisResult, inr
 
 
 def category_table(products: pd.DataFrame, column: str) -> pd.DataFrame:
-    table = (products.groupby(column)
-             .agg(products=("product_id", "count"),
-                  median_price=("discounted_price", "median"),
-                  avg_discount_pct=("discount_percentage", "mean"),
-                  avg_rating=("rating", "mean"),
-                  total_ratings=("rating_count", "sum"))
-             .sort_values("products", ascending=False)
-             .reset_index())
+    table = (
+        products.groupby(column)
+        .agg(
+            products=("product_id", "count"),
+            median_price=("discounted_price", "median"),
+            avg_discount_pct=("discount_percentage", "mean"),
+            avg_rating=("rating", "mean"),
+            total_ratings=("rating_count", "sum"),
+        )
+        .sort_values("products", ascending=False)
+        .reset_index()
+    )
     table["share_pct"] = table["products"] / table["products"].sum() * 100
     return table.round(2)
 
@@ -35,19 +39,20 @@ def run(data: AnalysisData, cfg: dict) -> AnalysisResult:
     by_rating = reliable.sort_values("avg_rating", ascending=False)
 
     # ---- charts --------------------------------------------------------
-    fig1, ax1 = charts.new_figure("Products per main category",
-                                  f"{len(p):,} products in {len(main)} main categories",
-                                  height=4.8)
-    charts.bar(ax1, main["main_category"], main["products"], horizontal=True,
-               value_fmt="{:,.0f}")
+    fig1, ax1 = charts.new_figure(
+        "Products per main category", f"{len(p):,} products in {len(main)} main categories", height=4.8
+    )
+    charts.bar(ax1, main["main_category"], main["products"], horizontal=True, value_fmt="{:,.0f}")
     ax1.set_xlabel("Products")
 
-    fig2, ax2 = charts.new_figure("Average discount per main category",
-                                  f"Mean discount %, categories with {min_n}+ products "
-                                  f"({len(small)} smaller categories left out)",
-                                  height=3.6)
-    charts.bar(ax2, by_disc["main_category"], by_disc["avg_discount_pct"], horizontal=True,
-               value_fmt="{:.0f}%")
+    fig2, ax2 = charts.new_figure(
+        "Average discount per main category",
+        f"Mean discount %, categories with {min_n}+ products ({len(small)} smaller categories left out)",
+        height=3.6,
+    )
+    charts.bar(
+        ax2, by_disc["main_category"], by_disc["avg_discount_pct"], horizontal=True, value_fmt="{:.0f}%"
+    )
     ax2.set_xlabel("Average discount %")
 
     best, worst = by_disc.iloc[0], by_disc.iloc[-1]
@@ -56,12 +61,11 @@ def run(data: AnalysisData, cfg: dict) -> AnalysisResult:
         "Top 3 share": f"{top3_share:.1f}% ({', '.join(main['main_category'].head(3))})",
         "Most discounted": f"{best['main_category']} ({best['avg_discount_pct']:.0f}%)",
         "Least discounted": f"{worst['main_category']} ({worst['avg_discount_pct']:.0f}%)",
-        "Best rated": f"{by_rating.iloc[0]['main_category']} "
-                      f"({by_rating.iloc[0]['avg_rating']:.2f})",
+        "Best rated": f"{by_rating.iloc[0]['main_category']} ({by_rating.iloc[0]['avg_rating']:.2f})",
         "Small categories": f"{len(small)} with < {min_n} products "
-                            f"({int(small['products'].sum())} products, left out of averages)",
+        f"({int(small['products'].sum())} products, left out of averages)",
         "Most expensive": f"{reliable.loc[reliable['median_price'].idxmax(), 'main_category']} "
-                          f"(median {inr(reliable['median_price'].max())})",
+        f"(median {inr(reliable['median_price'].max())})",
     }
     findings = [
         f"Three categories make up {top3_share:.0f}% of all products: "
@@ -73,7 +77,10 @@ def run(data: AnalysisData, cfg: dict) -> AnalysisResult:
         f"({by_rating.iloc[0]['avg_rating']:.2f}); {len(small)} small categories "
         f"({int(small['products'].sum())} products) are too small to compare.",
     ]
-    return AnalysisResult("Categories", metrics,
-                          {"main_categories": main, "top_sub_categories": sub},
-                          {"products_per_category": fig1, "discount_per_category": fig2},
-                          findings)
+    return AnalysisResult(
+        "Categories",
+        metrics,
+        {"main_categories": main, "top_sub_categories": sub},
+        {"products_per_category": fig1, "discount_per_category": fig2},
+        findings,
+    )

@@ -36,22 +36,25 @@ def products():
     bad = ["bad quality,waste of money", "poor,stopped working", "bad,not worth it"]
     titles = [good[i % 3] if h else bad[i % 3] for i, h in enumerate(high)]
     review_ids = [f"R{i}a,R{i}b" for i in range(n)]
-    review_ids[1] = "R0a,R1b"                       # P1 shares a review with P0
+    review_ids[1] = "R0a,R1b"  # P1 shares a review with P0
     price = rng.uniform(100, 5000, n).round()
-    return pd.DataFrame({
-        "product_id": [f"P{i}" for i in range(n)],
-        "discounted_price": price,
-        "actual_price": (price * rng.uniform(1.1, 3, n)).round(),
-        "discount_percentage": rng.uniform(5, 80, n).round(),
-        "rating": np.where(high, rng.uniform(4.2, 4.8, n), rng.uniform(3.0, 4.1, n)).round(1),
-        "rating_count": pd.array(rng.integers(10, 50_000, n), dtype="Int64"),
-        "reviews_in_data": pd.array([2] * n, dtype="Int64"),
-        "main_category": np.where(np.arange(n) % 3 == 0, "Electronics", "Home & Kitchen"),
-        "sub_category": np.where(np.arange(n) % 4 == 0, "Cables", "Kitchen"),
-        "review_title": titles,
-        "review_content": [t.replace(",", ". ") + ". Would recommend." if h else
-                           t.replace(",", ". ") + ". Returned it." for t, h in zip(titles, high)],
-        "about_product": ["USB cable|fast charging" if i % 2 else "Kitchen tool|steel"
-                          for i in range(n)],
-        "review_id": review_ids,
-    })
+    return pd.DataFrame(
+        {
+            "product_id": [f"P{i}" for i in range(n)],
+            "discounted_price": price,
+            "actual_price": (price * rng.uniform(1.1, 3, n)).round(),
+            "discount_percentage": rng.uniform(5, 80, n).round(),
+            "rating": np.where(high, rng.uniform(4.2, 4.8, n), rng.uniform(3.0, 4.1, n)).round(1),
+            "rating_count": pd.array(rng.integers(10, 50_000, n), dtype="Int64"),
+            "reviews_in_data": pd.array([2] * n, dtype="Int64"),
+            "main_category": np.where(np.arange(n) % 3 == 0, "Electronics", "Home & Kitchen"),
+            "sub_category": np.where(np.arange(n) % 4 == 0, "Cables", "Kitchen"),
+            "review_title": titles,
+            "review_content": [
+                t.replace(",", ". ") + ". Would recommend." if h else t.replace(",", ". ") + ". Returned it."
+                for t, h in zip(titles, high, strict=True)
+            ],
+            "about_product": ["USB cable|fast charging" if i % 2 else "Kitchen tool|steel" for i in range(n)],
+            "review_id": review_ids,
+        }
+    )

@@ -1,0 +1,4 @@
+# Tools for developing (not needed to run the app)
+#   pip install -r requirements.txt -r requirements-dev.txt
+ruff==0.16.8
+pre-commit==4.6.0

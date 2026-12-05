@@ -14,10 +14,14 @@ import streamlit as st
 
 APP_DIR = Path(__file__).resolve().parent
 
-navigation = st.navigation([
-    st.Page(APP_DIR / "home.py", title="Home", icon="🏠", default=True),
-    st.Page(APP_DIR / "pages" / "1_Predict_Product.py", title="Predict Product", icon="⭐"),
-    st.Page(APP_DIR / "pages" / "2_Batch_Predict.py", title="Batch Predict", icon="📄"),
-    st.Page(APP_DIR / "pages" / "3_Model_Info.py", title="Model Info", icon="📊"),
-])
+navigation = st.navigation(
+    [
+        st.Page(APP_DIR / "home.py", title="Home", icon="🏠", default=True),
+        st.Page(APP_DIR / "pages" / "1_Predict_Product.py", title="Predict Product", icon="⭐"),
+        st.Page(APP_DIR / "pages" / "2_Batch_Predict.py", title="Batch Predict", icon="📄"),
+        st.Page(APP_DIR / "pages" / "3_Model_Info.py", title="Model Info", icon="📊"),
+        st.Page(APP_DIR / "pages" / "4_Monitoring.py", title="Monitoring", icon="📈"),
+        st.Page(APP_DIR / "pages" / "5_Model_Registry.py", title="Model Registry", icon="🗂️"),
+    ]
+)
 navigation.run()

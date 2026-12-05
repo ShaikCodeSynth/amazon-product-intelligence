@@ -13,5 +13,4 @@ def class_balance(y: pd.Series) -> str:
     """'High: 520 (38.6%) | Not high: 828 (61.4%)'."""
     high = int(y.sum())
     total = len(y)
-    return f"High: {high:,} ({high / total:.1%}) | Not high: {total - high:,} " \
-           f"({(total - high) / total:.1%})"
+    return f"High: {high:,} ({high / total:.1%}) | Not high: {total - high:,} ({(total - high) / total:.1%})"

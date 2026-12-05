@@ -48,17 +48,20 @@ def variant_groups(review_ids: pd.Series, separator: str = ",") -> pd.Series:
     return pd.Series([codes[r] for r in roots], index=review_ids.index, name="group")
 
 
-def split_data(X: pd.DataFrame, y: pd.Series, split_cfg: dict,
-               groups: pd.Series | None = None) -> Split:
+def split_data(X: pd.DataFrame, y: pd.Series, split_cfg: dict, groups: pd.Series | None = None) -> Split:
     if groups is not None:
-        n_splits = max(2, round(1 / split_cfg["test_size"]))      # 0.2 -> 5 folds, use one
-        cv = StratifiedGroupKFold(n_splits=n_splits, shuffle=True,
-                                  random_state=split_cfg["random_state"])
+        n_splits = max(2, round(1 / split_cfg["test_size"]))  # 0.2 -> 5 folds, use one
+        cv = StratifiedGroupKFold(n_splits=n_splits, shuffle=True, random_state=split_cfg["random_state"])
         train_idx, test_idx = next(cv.split(X, y, groups))
-        return Split(X.iloc[train_idx], X.iloc[test_idx], y.iloc[train_idx], y.iloc[test_idx],
-                     groups.iloc[train_idx])
+        return Split(
+            X.iloc[train_idx], X.iloc[test_idx], y.iloc[train_idx], y.iloc[test_idx], groups.iloc[train_idx]
+        )
 
     X_train, X_test, y_train, y_test = train_test_split(
-        X, y, test_size=split_cfg["test_size"], random_state=split_cfg["random_state"],
-        stratify=y if split_cfg.get("stratify", True) else None)
+        X,
+        y,
+        test_size=split_cfg["test_size"],
+        random_state=split_cfg["random_state"],
+        stratify=y if split_cfg.get("stratify", True) else None,
+    )
     return Split(X_train, X_test, y_train, y_test)

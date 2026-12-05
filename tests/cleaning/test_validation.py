@@ -2,21 +2,25 @@ import pandas as pd
 
 from src.cleaning.validation import validate
 
-CFG = {"validation": {
-    "unique": ["product_id"],
-    "not_null": ["product_id", "rating"],
-    "ranges": {"rating": [1, 5]},
-    "comparisons": [["discounted_price", "<=", "actual_price"]],
-}}
+CFG = {
+    "validation": {
+        "unique": ["product_id"],
+        "not_null": ["product_id", "rating"],
+        "ranges": {"rating": [1, 5]},
+        "comparisons": [["discounted_price", "<=", "actual_price"]],
+    }
+}
 
 
 def _df(**changes):
-    df = pd.DataFrame({
-        "product_id": ["A", "B", "C"],
-        "rating": [4.0, 3.5, 5.0],
-        "discounted_price": [100.0, 200.0, 300.0],
-        "actual_price": [150.0, 250.0, 350.0],
-    })
+    df = pd.DataFrame(
+        {
+            "product_id": ["A", "B", "C"],
+            "rating": [4.0, 3.5, 5.0],
+            "discounted_price": [100.0, 200.0, 300.0],
+            "actual_price": [150.0, 250.0, 350.0],
+        }
+    )
     for col, values in changes.items():
         df[col] = values
     return df

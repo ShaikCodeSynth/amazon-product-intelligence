@@ -16,8 +16,14 @@ from dataclasses import dataclass
 
 import pandas as pd
 
-OPERATORS = {"<": operator.lt, "<=": operator.le, ">": operator.gt,
-             ">=": operator.ge, "==": operator.eq, "!=": operator.ne}
+OPERATORS = {
+    "<": operator.lt,
+    "<=": operator.le,
+    ">": operator.gt,
+    ">=": operator.ge,
+    "==": operator.eq,
+    "!=": operator.ne,
+}
 
 
 @dataclass
@@ -67,8 +73,7 @@ def validate(df: pd.DataFrame, cfg: dict) -> ValidationResult:
             bad |= df[col] < low
         if high is not None:
             bad |= df[col] > high
-        label = f"{col} in [{low if low is not None else '-inf'}, " \
-                f"{high if high is not None else 'inf'}]"
+        label = f"{col} in [{low if low is not None else '-inf'}, {high if high is not None else 'inf'}]"
         flag(bad, label)
 
     for left, op, right in rules_cfg.get("comparisons", []):

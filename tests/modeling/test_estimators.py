@@ -20,7 +20,7 @@ def test_baseline_predicts_one_class(split, cfg):
 def test_models_learn_the_clear_pattern(split, cfg, name):
     model = make_pipeline(name, split.X_train, cfg).fit(split.X_train, split.y_train)
     accuracy = (model.predict(split.X_test) == split.y_test).mean()
-    assert accuracy >= 0.9                                # titles reveal the answer
+    assert accuracy >= 0.9  # titles reveal the answer
 
 
 def test_unknown_model_raises(split, cfg):

@@ -27,8 +27,9 @@ def markdown_table(df: pd.DataFrame, max_rows: int = MAX_TABLE_ROWS) -> str:
     return "\n".join([head, sep, *rows])
 
 
-def write_summary(results: list[AnalysisResult], figure_files: dict[str, list[Path]],
-                  path: Path, source_rows: int) -> None:
+def write_summary(
+    results: list[AnalysisResult], figure_files: dict[str, list[Path]], path: Path, source_rows: int
+) -> None:
     lines = [
         "# Amazon Sales Dataset - Analysis Summary",
         "",
@@ -48,7 +49,7 @@ def write_summary(results: list[AnalysisResult], figure_files: dict[str, list[Pa
         for fig_path in figure_files.get(result.title, []):
             rel = fig_path.relative_to(path.parent).as_posix()
             lines += [f"![{fig_path.stem}]({rel})", ""]
-        for name, table in list(result.tables.items())[:1]:   # first table per analysis
+        for name, table in list(result.tables.items())[:1]:  # first table per analysis
             lines += [f"**{name.replace('_', ' ').capitalize()}**", "", markdown_table(table), ""]
 
     path.parent.mkdir(parents=True, exist_ok=True)

@@ -13,8 +13,6 @@ Output is shown in the terminal and saved to logs/understanding.log
 import importlib
 import time
 
-import pandas as pd
-
 from logger import blank_line, get_logger, kv
 
 # Reuse load_data() from step 1 (file name starts with a number,

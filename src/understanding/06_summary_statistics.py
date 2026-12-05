@@ -16,7 +16,6 @@ import importlib
 import time
 
 import pandas as pd
-
 from logger import blank_line, get_logger, kv
 
 # Reuse load_data() from step 1 (file name starts with a number,
@@ -61,9 +60,11 @@ def main() -> None:
         nums[col] = s
         v = s.dropna()
         skipped = len(s) - len(v)
-        line = (f"min {fmt(v.min(), pre, post)} | max {fmt(v.max(), pre, post)} | "
-                f"mean {fmt(round(v.mean(), 2), pre, post)} | "
-                f"median {fmt(v.median(), pre, post)}")
+        line = (
+            f"min {fmt(v.min(), pre, post)} | max {fmt(v.max(), pre, post)} | "
+            f"mean {fmt(round(v.mean(), 2), pre, post)} | "
+            f"median {fmt(v.median(), pre, post)}"
+        )
         if skipped:
             line += f" | {skipped} skipped"
         kv(log, col, line)

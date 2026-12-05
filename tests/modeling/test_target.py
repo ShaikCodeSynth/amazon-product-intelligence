@@ -15,5 +15,4 @@ def test_missing_rating_raises():
 
 
 def test_class_balance_text():
-    assert class_balance(pd.Series([1, 0, 0, 1])) == \
-        "High: 2 (50.0%) | Not high: 2 (50.0%)"
+    assert class_balance(pd.Series([1, 0, 0, 1])) == "High: 2 (50.0%) | Not high: 2 (50.0%)"

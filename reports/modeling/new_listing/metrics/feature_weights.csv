@@ -1,0 +1,5027 @@
+feature,weight
+category: General Purpose Batteries & Battery Chargers,1.69357
+description word: mouse,1.58196
+"category: Headphones, Earbuds & Accessories",-1.56912
+category: External Devices & Data Storage,1.21494
+"category: Printers, Inks & Accessories",-1.20112
+description word: use,-1.17615
+description word: remote,-1.17274
+description word: mobile,-1.15456
+description word: gb,-1.13619
+description word: easily,-1.11932
+description word: years,1.11746
+category: Accessories,1.11631
+description word: hardness,1.10805
+description word: eggs,1.09736
+description word: brand,1.06714
+description word: pin,-1.06202
+description word: mah,-1.05602
+description word: inch,-1.0364
+description word: cm cm,-1.03564
+"category: Heating, Cooling & Air Quality",-1.03112
+category: Craft Materials,1.02989
+description word: base,-1.01976
+description word: protection,1.01361
+description word: feel,1.00237
+description word: perfect,0.99093
+description word: measuring,0.98407
+description word: triple,0.9825
+description word: fhd,-0.96941
+description word: lcd,-0.9671
+description word: stable,-0.95197
+description word: kent,-0.94058
+description word: charge,-0.92513
+description word: voltage,0.92328
+description word: long lasting,-0.92243
+description word: excellent,0.9165
+description word: plug play,-0.91491
+description word: sales,-0.90232
+description word: fm,-0.90129
+description word: gamers,0.90002
+description word: battery,-0.8969
+description word: energy,0.89627
+description word: shielding,0.8953
+description word: jar,-0.88955
+description word: display,-0.8882
+description word: slip,0.88234
+description word: good,-0.8822
+description word: heating element,0.88063
+description word: camera,-0.8799
+category: Office Products,0.8762
+description word: gbps,0.87296
+description word: ergonomic design,-0.8704
+description word: protects,0.86413
+description word: scratches,0.86391
+description word: inner tank,0.85878
+description word: cap,-0.84278
+description word: mouse pad,0.83958
+description word: sim,-0.83844
+description word: cartridges,-0.83808
+description word: video,0.83729
+description word: automatic,-0.83644
+category: Wearable Technology,-0.83609
+description word: material stainless,-0.83406
+description word: erase,-0.82897
+description word: crompton,-0.82523
+description word: smart,-0.82051
+description word: included,0.81271
+description word: capacity liters,0.81173
+description word: keypad,-0.80955
+description word: extra,0.80921
+description word: boltt,0.80867
+description word: note,-0.80748
+description word: advanced,0.80736
+description word: body,-0.80697
+description word: steam,-0.80664
+description word: case,0.80568
+description word: upto,-0.80547
+description word: memory,-0.80377
+description word: sales service,-0.80107
+description word: grinder,-0.79883
+description word: pvc,-0.79728
+description word: precise,0.79567
+description word: year,-0.79517
+description word: output,-0.79302
+description word: feet,0.79251
+description word: great,0.79062
+description word: school,-0.7896
+description word: expandable,-0.7841
+description word: proof,0.78161
+description word: khz,-0.77934
+description word: container,0.77902
+description word: sleep,0.76869
+description word: keeping,0.76853
+description word: shock,0.76742
+description word: match,-0.76741
+description word: duty,-0.76739
+description word: order,-0.76704
+description word: led indicator,0.76502
+description word: mah battery,-0.76205
+description word: electric kettle,-0.76034
+description word: months warranty,0.75912
+description word: various,-0.75737
+description word: backed,-0.75709
+description word: zero,0.75276
+description word: size,-0.74863
+description word: ios,-0.74682
+description word: voice,-0.74666
+description word: panel,0.7456
+description word: holder,-0.74538
+description word: compact,-0.74402
+description word: service,-0.73997
+description word: rated,0.73569
+description word: charging speed,-0.73419
+description word: mouth,0.73347
+description word: mini,-0.73328
+description word: types,0.73088
+log_actual_price,0.73078
+description word: practical,-0.72579
+description word: pan,0.72485
+description word: removes,0.72482
+description word: resolution,0.72124
+description word: technical,-0.72007
+description word: stylish design,0.7177
+description word: gizga,0.71455
+description word: automatically,-0.71309
+description word: press,0.7108
+description word: safety,-0.70991
+description word: kettle,-0.70879
+description word: drivers,-0.70755
+description word: keys,0.70406
+description word: small,-0.70096
+category: infrequent_sklearn,0.69912
+description word: blue,0.69605
+description word: improve,0.6948
+description word: precision,0.69449
+description word: energy efficient,0.69226
+description word: universal compatibility,-0.69112
+description word: worldwide,0.68767
+description word: grip,0.68599
+description word: lasting,-0.68532
+description word: bottle,0.68499
+description word: boiler,0.68496
+description word: stage,0.68329
+description word: laptop,-0.6812
+description word: overheat protection,0.67817
+description word: meter,-0.67741
+description word: image,-0.67657
+description word: function,0.67511
+description word: contains,0.67226
+description word: cable compatible,0.67218
+description word: colours,0.67213
+description word: purifiers,-0.67073
+description word: game mode,-0.66762
+description word: food,0.6674
+description word: compatible,0.66581
+description word: stick,-0.66309
+description word: nozzle,-0.66182
+description word: videos,-0.66149
+description word: egg boiler,0.65946
+description word: sd,-0.65875
+description word: desk,0.6546
+description word: head,0.65307
+description word: size inch,-0.65064
+description word: place,0.65043
+description word: kg,0.64976
+description word: room,-0.64884
+description word: element,0.64828
+description word: connect,-0.64796
+description word: quality,-0.64775
+description word: wifi,-0.64599
+description word: added,0.64519
+description word: right,-0.64462
+description word: charger,-0.64332
+description word: coating,-0.6421
+description word: cartridge,-0.6421
+description word: super,0.64161
+description word: heat settings,-0.64123
+description word: oz,0.64043
+description word: matte,-0.63871
+description word: lights,-0.63864
+description word: nm,-0.63777
+description word: casing,-0.63756
+description word: comfortable,0.63576
+description word: ergonomically designed,-0.6355
+description word: mixer grinder,-0.63543
+description word: technology,0.63364
+description word: egg,0.63255
+description word: style,-0.63229
+description word: type port,-0.6319
+description word: works,0.63187
+description word: slot,-0.6316
+description word: key,-0.63089
+description word: hassle free,-0.62995
+description word: card slot,-0.6295
+description word: iphone,0.62742
+description word: models,0.62716
+description word: ensures,-0.62388
+description word: usb type,0.62344
+description word: medium,0.62269
+description word: mounting,-0.62169
+description word: issues,-0.61945
+description word: internal,-0.6177
+description word: normal,-0.61309
+description word: value,0.61227
+description word: test,0.61036
+description word: journey,0.6101
+description word: modern,0.61005
+description word: ram,-0.6097
+description word: making,-0.60711
+description word: oneplus,-0.60601
+description word: port,-0.60513
+description word: rice,-0.60472
+description word: jars,-0.60455
+description word: cover,0.60331
+description word: functional,-0.60243
+description word: clip,-0.60195
+description word: play,-0.60182
+description word: plus,0.60113
+description word: router,-0.60096
+description word: clear,-0.60039
+description word: smooth,0.60027
+description word: ratio,-0.59893
+description word: gliding,0.59859
+description word: tip,-0.59811
+description word: board,-0.59793
+description word: meters,0.59788
+description word: working,0.59561
+description word: data transfer,-0.59446
+description word: aa batteries,-0.59433
+description word: cost,-0.59363
+description word: add,0.5931
+description word: mix,0.59132
+description word: rpm,0.59059
+description word: cord length,0.59018
+description word: duracell,0.58982
+description word: metal,0.58845
+description word: plated connectors,0.5881
+description word: connector,-0.58661
+description word: port charging,0.5862
+description word: home,-0.58504
+description word: ethernet,0.5836
+description word: non,-0.58318
+description word: clarity,-0.57952
+description word: night,0.57928
+description word: mechanism,-0.57907
+description word: speed data,-0.57904
+description word: effects,-0.57895
+description word: quick charge,-0.57871
+description word: track,0.57725
+description word: ml,0.57525
+description word: service center,-0.575
+description word: reliable charging,-0.57428
+description word: music,-0.57302
+description word: features,-0.5729
+description word: gizga essentials,0.57215
+description word: cable usb,0.57132
+description word: mp camera,-0.56899
+description word: colour,0.56744
+description word: filter,-0.56668
+description word: hand,-0.56505
+description word: compatible devices,0.56487
+description word: high,-0.56402
+description word: hisense,-0.5636
+description word: create,-0.56335
+description word: dimensions cm,0.56215
+description word: sticks,-0.56193
+description word: hook,0.5606
+description word: nano receiver,-0.55659
+description word: tv,-0.55606
+description word: centimeters,-0.55604
+description word: confidence,-0.55501
+description word: cord,0.55458
+description word: bass,-0.5543
+description word: iron,0.5536
+description word: cm,-0.55345
+description word: wheels,-0.55311
+description word: brush,-0.55302
+description word: machine,-0.55244
+description word: protect,0.55224
+description word: band,0.55156
+description word: appearance,0.55018
+description word: wpa,-0.5499
+description word: sliding,0.54971
+description word: peripherals,0.54959
+description word: wearable,0.54714
+description word: instruction,-0.5455
+description word: mp,-0.54527
+description word: connectors,0.54513
+description word: transparent,-0.54496
+description word: storage,-0.54399
+description word: hz khz,-0.54243
+description word: list,-0.54206
+description word: usb nano,-0.54123
+description word: foam,0.53967
+description word: available,0.53844
+description word: hours playtime,0.53814
+description word: hassle,-0.5381
+description word: heater,-0.53796
+description word: existing,-0.53778
+description word: cutouts,0.5376
+description word: fm radio,-0.53727
+description word: sd card,-0.53675
+description word: signal,0.53597
+description word: remote control,-0.53578
+description word: hours,-0.53568
+description word: ideal length,-0.5345
+description word: grade stainless,0.53321
+description word: snapdragon,-0.53288
+category: infrequent_sklearn,-0.53127
+description word: response hz,-0.53111
+description word: inlet,0.53077
+description word: prints,0.53066
+description word: dimension,-0.52972
+description word: keyboard,-0.52897
+description word: let,0.52886
+description word: fast charge,0.5285
+description word: navigation,-0.52838
+description word: pan india,0.52833
+description word: pump,0.52782
+description word: cable supports,-0.52781
+description word: chopper,-0.52736
+description word: compatible amazon,-0.52729
+description word: memory storage,-0.52667
+description word: dual band,0.52587
+description word: rubber,0.52522
+description word: shades,0.52466
+description word: cloud,-0.52402
+description word: alexa,0.52383
+description word: laptop stand,0.52262
+description word: grade aluminium,-0.52225
+description word: tray,0.52137
+description word: based,-0.52116
+description word: kit,0.52094
+description word: connected,-0.52054
+description word: fast charger,-0.51995
+description word: protected,-0.51862
+description word: unique,0.51824
+description word: pair,-0.5177
+description word: speed mbps,0.51745
+description word: service warranty,0.517
+description word: edges,0.51657
+description word: immersion,-0.51522
+description word: included box,0.51515
+description word: warranty manufacturer,-0.51425
+description word: watt,-0.51409
+description word: mobile phone,-0.51365
+description word: sleek,-0.51351
+description word: water resistant,0.51303
+description word: optical sensor,-0.51296
+description word: effortless,0.5128
+description word: blade,0.51258
+description word: swift,0.51207
+description word: earlier,0.51203
+description word: provide,0.51201
+description word: chutney,-0.51189
+description word: world,-0.51161
+description word: flexibility,0.51113
+description word: colors,0.51036
+description word: placing,-0.51032
+description word: microphone,-0.50961
+description word: powder,-0.5094
+description word: cloth,0.50932
+description word: enabling,-0.50924
+description word: widely,-0.50902
+description word: think,0.50838
+description word: gaming mouse,0.50805
+description word: nano,-0.50677
+description word: adjustable,0.50592
+description word: smartphones,0.50582
+description word: green,-0.50419
+description word: protects remote,0.50356
+description word: autofocus,-0.50344
+description word: eye autofocus,-0.50344
+description word: pro,0.50175
+description word: chrome os,0.50065
+description word: vibe,0.50026
+description word: powerful motor,-0.49996
+description word: inbuilt,-0.49972
+description word: battery mah,-0.49963
+description word: handy,-0.49962
+description word: eco friendly,0.49941
+description word: warranty years,0.49907
+description word: instant,-0.49907
+description word: make,0.4984
+description word: sized,0.49694
+description word: slide,0.49685
+description word: iso,-0.49638
+description word: dynamic,-0.49562
+description word: impact,0.49549
+description word: chopping,0.49519
+description word: upto gb,-0.4933
+description word: trouble free,0.49327
+description word: ii,-0.49208
+description word: noise health,-0.49192
+description word: remover clothes,0.49164
+description word: years comprehensive,0.49136
+description word: vga,-0.49055
+description word: aesthetics,0.49014
+description word: brings,0.49003
+description word: ideal,-0.48974
+description word: troubleshooting,-0.48933
+description word: ensures long,-0.48899
+description word: strong,0.4886
+description word: touch handle,-0.48854
+description word: smaller,0.48852
+description word: chutney jar,-0.48831
+description word: folding,-0.48754
+description word: versatile,-0.48747
+description word: supports,-0.48691
+description word: angle,0.48662
+description word: heavy duty,-0.4851
+description word: bubble,0.48448
+description word: adapter,-0.48382
+description word: appliances,0.48286
+description word: outer body,0.48209
+description word: glass,0.48179
+description word: rgb,0.48104
+description word: largest,0.48094
+description word: leaving,-0.47939
+description word: size mm,0.47936
+description word: record,0.47912
+description word: placing order,-0.47907
+description word: card,-0.4784
+description word: seconds,-0.4782
+description word: wireless fm,-0.47782
+description word: bluetooth speakers,-0.47663
+description word: mixer,-0.47618
+description word: dry,-0.47542
+description word: sturdy durable,0.47529
+description word: cleaning,-0.47501
+description word: calls,-0.47446
+description word: game,-0.47435
+description word: multipurpose,0.47392
+description word: cut protection,-0.47389
+description word: covered,0.47371
+description word: enjoy,0.4734
+description word: notebook,0.47298
+description word: college,0.47238
+description word: bassheads,0.4723
+description word: measurements,0.47201
+description word: wear tear,-0.47198
+description word: golden,0.47175
+description word: plates,0.47153
+description word: refresh,-0.47129
+description word: troubleshooting guidelines,-0.47079
+description word: oil,0.46981
+description word: ac,0.4694
+description word: indicator,0.4692
+description word: grade panel,0.46873
+description word: makes perfect,0.46849
+description word: optimum,0.46835
+description word: charging input,-0.46768
+description word: additional,0.46756
+description word: energy saving,0.46709
+description word: display fhd,-0.46603
+description word: compact body,-0.4657
+description word: remote placing,-0.46508
+description word: degree,0.46453
+description word: counter,-0.46426
+description word: red,-0.46403
+description word: change,0.46395
+description word: input ac,-0.46388
+description word: sturdy,0.46306
+description word: operation,0.463
+description word: experience,-0.46207
+description word: touch button,-0.46144
+description word: lg,0.46131
+description word: highly,-0.46117
+description word: swivel cord,0.46102
+description word: gold,0.4605
+description word: ergonomically,-0.46
+description word: extended,0.45995
+description word: nylon braided,0.45983
+description word: wet,-0.45904
+description word: charging mbps,-0.45834
+description word: bar,-0.45803
+category: Computers & Accessories,0.4579
+description word: eco,0.45773
+description word: longer,-0.45755
+description word: lines,-0.45755
+description word: important,0.45735
+description word: pencil,0.45734
+description word: purity,0.45466
+description word: smartphones tablets,0.45465
+description word: bed,-0.45459
+description word: heat,-0.45421
+description word: saving,0.45414
+description word: gaming experience,0.45407
+description word: compatible tv,-0.45357
+description word: approx,-0.4534
+category: Home & Kitchen,-0.45305
+description word: inch inch,0.45278
+description word: build,0.45274
+description word: edge,0.45266
+description word: useful,-0.4525
+description word: suite,-0.45156
+description word: chromecast,0.45075
+description word: listening,-0.4507
+description word: range,0.44987
+description word: left,-0.44957
+description word: compatibility compatible,-0.44919
+description word: vu,-0.44918
+description word: buttons,0.44896
+description word: placement,0.44883
+description word: phone holder,-0.44857
+description word: specifications,-0.44851
+description word: non slip,0.44806
+description word: cappuccino,-0.44799
+description word: aux,-0.44725
+description word: paper,0.44713
+description word: ghz,-0.44675
+description word: outer,0.44583
+description word: company,0.44575
+description word: macbook,0.44531
+description word: frequency response,-0.44375
+description word: portability,-0.44368
+description word: supports quick,-0.44342
+description word: gaming,0.44291
+description word: origin,0.4428
+description word: country,0.4428
+description word: country origin,0.4428
+description word: draw,0.44266
+description word: instruction manual,-0.4416
+description word: proudly,-0.44153
+description word: sealer,-0.44125
+description word: lithium,0.441
+description word: easy install,-0.44095
+description word: pc laptop,-0.4409
+description word: ups,-0.43979
+description word: different,0.43931
+description word: sensor,-0.43872
+description word: froth,-0.43792
+description word: rates,0.43739
+description word: transfer rates,0.43739
+description word: going,-0.43691
+description word: ergonomic,-0.43623
+description word: ip,-0.43613
+description word: converts,-0.43593
+description word: retractable,-0.43566
+description word: nokia,-0.43521
+description word: led lcd,-0.43512
+description word: freedom,0.435
+description word: preferred,0.4349
+description word: dishes,0.43451
+description word: electronic,-0.43443
+description word: application,-0.43439
+description word: type devices,-0.43426
+description word: cook,0.43408
+description word: electric,-0.43405
+description word: mbps speed,-0.43371
+description word: problem,-0.43342
+description word: weight,0.43258
+description word: surround sound,0.43143
+description word: isi,-0.43104
+description word: tracker,0.43101
+description word: movement,0.43035
+description word: outdoor,-0.43023
+description word: edge edge,0.4297
+description word: ink cartridge,-0.42931
+description word: heat dissipation,0.42871
+description word: dissipation,0.42871
+description word: polished,0.42862
+description word: modern design,0.4285
+description word: resistant gold,0.42773
+description word: rear,-0.42701
+description word: phones,-0.42675
+description word: dirt,0.42671
+description word: innovative,-0.42667
+description word: hd resolution,0.42649
+description word: portronics,0.42635
+description word: hand blender,0.42554
+description word: drive,0.42514
+description word: separate,0.42494
+description word: current voltage,-0.42494
+description word: cable cable,-0.42372
+description word: case protects,0.42338
+description word: dark,0.42333
+description word: linux,0.42298
+description word: carry,-0.42283
+description word: box,-0.42273
+description word: cut feature,-0.42244
+description word: app,-0.42219
+description word: usb interface,-0.42214
+description word: viewing,-0.42212
+description word: db,-0.42199
+description word: pc,-0.42146
+discount_percentage,-0.42122
+description word: storage sim,-0.42108
+description word: sim gb,-0.42108
+description word: make easy,0.42055
+description word: maker,-0.4202
+description word: free running,0.42001
+description word: fryer,0.41966
+description word: voltage hz,0.41958
+description word: devices usb,-0.41952
+description word: enhance,0.4189
+description word: android ios,-0.41846
+description word: rapid,0.41822
+description word: equipped,-0.41811
+description word: bags,-0.41759
+description word: cards,0.41693
+description word: months,0.41672
+description word: blower,-0.41662
+description word: st,-0.41521
+description word: whatsapp,-0.415
+description word: wear,-0.41493
+description word: tare,0.41492
+description word: shock proof,0.41445
+description word: boil,0.41369
+description word: stick coated,0.41337
+description word: pictures,0.41323
+description word: makes extremely,-0.41289
+description word: india,0.41266
+description word: phone stand,0.41262
+description word: good quality,-0.41212
+description word: easy read,0.41212
+description word: loud,-0.4118
+description word: avoid,0.41159
+description word: length meters,-0.41151
+description word: modem,-0.4115
+description word: xiaomi,-0.41098
+description word: apple,0.41061
+description word: inches,0.41059
+description word: monitoring,0.4104
+description word: contrast,-0.41033
+description word: brand customer,0.41017
+description word: iii,-0.41014
+description word: phone,0.41012
+description word: extremely,-0.41001
+description word: trouble,0.40963
+description word: indoor,-0.40952
+description word: large,-0.40928
+description word: manual,-0.4082
+description word: bt,-0.4078
+description word: standard usb,0.40766
+description word: os linux,0.40708
+description word: abs body,-0.40693
+description word: silicone material,0.40671
+description word: touch body,0.40663
+description word: premium quality,-0.40603
+description word: wrinkle,-0.4059
+description word: overheat,0.40583
+description word: nits brightness,-0.40582
+description word: heating,-0.40544
+description word: product crompton,-0.4054
+description word: use measuring,0.40518
+description word: continuous steam,-0.40483
+description word: compact size,0.4048
+description word: height,0.40465
+description word: display hd,-0.40445
+description word: basic,0.40403
+description word: audio video,0.40353
+description word: ll,-0.40331
+description word: superspeed,-0.40324
+description word: recommended,-0.40271
+description word: shielding provides,0.40232
+description word: non stick,-0.40227
+description word: accommodate,0.40219
+description word: enabled devices,0.40186
+description word: provided brand,0.40146
+description word: resistor,0.40051
+description word: silver,0.40012
+description word: multi port,0.39991
+description word: core,-0.39976
+description word: reminders,0.39961
+description word: fast,0.39956
+description word: comprehensive warranty,0.39918
+description word: running,0.39891
+description word: wave,-0.39874
+description word: control compatible,-0.39866
+description word: supported,0.39858
+description word: beating,0.39845
+description word: led lights,-0.39836
+description word: durable pvc,-0.39828
+description word: coverage,0.39799
+description word: windows,0.39784
+description word: option,0.39773
+description word: access ports,0.39713
+description word: ports buttons,0.39713
+description word: save time,0.39711
+description word: snack,0.39675
+description word: type cable,0.39666
+description word: center,-0.39592
+description word: easier,-0.39581
+description word: direction,-0.39541
+description word: charging,0.39539
+description word: headphone,0.39413
+description word: nylon,0.3941
+description word: zeb,-0.3941
+description word: comes usb,-0.39381
+description word: deep bass,-0.39368
+description word: music movies,-0.39342
+description word: whisking,0.39334
+description word: reduce fraying,0.39315
+description word: great features,-0.39307
+description word: adjust,-0.39281
+description word: hp,0.39245
+description word: foldable easy,0.39214
+description word: action,0.39188
+description word: phone battery,-0.3916
+description word: variable,0.3908
+description word: recording,-0.39025
+description word: charger adapter,-0.39021
+description word: mp main,0.3902
+description word: continuous,-0.39011
+description word: button control,0.39005
+description word: dts,0.39005
+description word: air delivery,0.38989
+description word: charge max,-0.38983
+description word: lid,-0.38981
+description word: vibration,-0.38966
+description word: fresh,0.38942
+description word: noise,-0.38931
+description word: durable,0.38914
+description word: match image,-0.38868
+description word: viewing experience,-0.38864
+description word: transfer,0.38854
+description word: sampling,-0.38837
+description word: sampling rate,-0.38837
+description word: projector,-0.38837
+description word: times charge,-0.38834
+description word: runs,0.38792
+description word: essentials,0.38786
+description word: settings,-0.38775
+description word: constructed,0.38764
+description word: sleep mode,0.38751
+description word: share,0.3875
+description word: av,-0.38744
+description word: easy operation,-0.38716
+description word: polycarbonate,-0.38651
+description word: mess,-0.38605
+description word: ft,-0.38604
+description word: exposed,-0.386
+description word: powerful,0.38595
+description word: transferring,-0.38529
+description word: issue,0.38528
+description word: installation,0.38509
+description word: ceiling,-0.38499
+description word: amazon tv,-0.38498
+description word: recipes,0.38497
+description word: sync data,-0.38439
+description word: work,0.3843
+description word: super easy,0.3843
+description word: gpu performance,-0.38419
+description word: kids,0.3841
+description word: hard reach,-0.38401
+description word: alternative,-0.38383
+description word: ideal charging,0.38366
+description word: visit,-0.38347
+description word: slip rubber,0.38289
+description word: surround,0.38274
+description word: fhd amoled,-0.38242
+description word: nm process,-0.38156
+description word: grinding,-0.38129
+description word: pc peripherals,0.38113
+description word: user friendly,-0.38076
+description word: military,0.38041
+description word: computer,0.38019
+description word: whisk,0.38019
+description word: color,-0.38017
+description word: toaster,0.38015
+description word: stay connected,-0.37982
+description word: kitchen scale,0.37956
+description word: family,-0.37929
+description word: best quality,-0.37928
+description word: fur,0.37926
+description word: ear tips,-0.37902
+description word: functioning,0.37889
+description word: doesn,-0.37853
+description word: productivity,0.37821
+description word: consumes,-0.37791
+description word: ce,-0.37788
+description word: volts,0.37578
+description word: voltage volts,0.37578
+description word: use small,-0.37569
+description word: wireless connection,0.3755
+description word: color black,-0.37461
+description word: sure,0.37456
+description word: spring,0.37455
+description word: toys,-0.37448
+description word: feet meters,0.37414
+description word: desks,-0.37396
+description word: dc,0.37376
+description word: upto hours,-0.37354
+description word: perfectly,0.37326
+description word: multifunctional,-0.37273
+description word: health suite,-0.37272
+description word: turbo,-0.37268
+description word: length,-0.37225
+description word: crisp,-0.37201
+description word: inch hd,-0.37191
+description word: voice control,-0.37174
+description word: ram gb,-0.3716
+description word: max,-0.37143
+description word: black,-0.37134
+description word: distance,-0.37116
+description word: adhesive,0.37108
+description word: mixed,0.37095
+description word: charged hours,-0.37081
+description word: rapid speed,0.3707
+description word: falls,-0.36978
+description word: advance,-0.36967
+description word: mini usb,-0.36945
+description word: hdr hlg,-0.36944
+description word: hlg,-0.36944
+description word: suitable high,0.36846
+description word: india service,0.36837
+description word: swivel base,-0.36822
+description word: easy clean,0.36811
+description word: notes,-0.36786
+description word: areas,-0.3673
+description word: auto,0.367
+description word: hdmi cable,0.36697
+description word: dimension cm,-0.36696
+description word: ni,-0.36674
+description word: vibrant,0.36646
+description word: aluminium,-0.36624
+description word: reliable wireless,0.36617
+description word: pixel xl,0.36583
+description word: drop,0.36575
+description word: creamy froth,-0.36563
+description word: creamy,-0.36563
+description word: xz,0.36554
+description word: strong durable,-0.36535
+description word: technician,0.36488
+description word: mice,0.36466
+description word: daily rough,-0.36458
+description word: peel,0.36439
+description word: bending test,0.36403
+description word: effectively,0.36385
+description word: optimal signal,0.3635
+description word: connectors optimal,0.3635
+description word: woven,-0.36338
+description word: non woven,-0.36338
+description word: ends,0.36331
+description word: multiple watch,0.36249
+description word: rest,0.36243
+description word: slim,0.36214
+description word: comprehensive,0.36189
+description word: thermal cut,-0.36186
+description word: liter,0.36177
+description word: bacterial,-0.36166
+description word: ultra wide,-0.36141
+description word: bandwidth,0.36136
+description word: operating noise,-0.36133
+description word: organizer,-0.36106
+description word: octa core,-0.36096
+description word: octa,-0.36096
+description word: items,-0.36082
+description word: options,-0.36015
+description word: books,-0.35989
+description word: micro usb,-0.35987
+description word: added protection,0.3597
+description word: notifications,0.35933
+description word: scroll,-0.35915
+description word: output charge,-0.35895
+description word: market,-0.35888
+description word: layer,0.35882
+description word: jar ml,-0.35879
+description word: best battery,0.35839
+description word: accidental,0.35811
+description word: hd,-0.35772
+description word: best performance,0.35755
+description word: pure,0.35744
+description word: milk foam,0.35715
+description word: proudly india,-0.35704
+description word: tested,0.35687
+description word: pro max,-0.35649
+description word: keypad mobile,-0.3562
+description word: metal body,0.3561
+description word: powder coated,-0.35603
+description word: high purity,0.35591
+description word: air ipad,-0.35591
+description word: common,-0.35572
+description word: note plus,0.35545
+description word: button,0.35544
+description word: taken,-0.3547
+description word: folds,-0.35451
+description word: meter usb,-0.3545
+description word: sensitivity,0.35431
+description word: purification,-0.35365
+description word: mouse long,0.35358
+description word: manual warranty,-0.35335
+description word: capture,-0.3532
+description word: controlled,0.35277
+description word: phase,-0.35275
+description word: band color,0.3527
+description word: maintain,-0.3521
+description word: laptop tablet,0.35182
+description word: logitech,0.35147
+description word: android smartphones,0.35145
+description word: uses,0.35119
+description word: mobility,-0.35117
+description word: mbps ghz,0.35089
+description word: bending,0.35075
+description word: hidden,-0.35067
+description word: like,-0.35028
+description word: sofa,-0.3497
+description word: cms,-0.34967
+description word: modes choose,-0.34954
+description word: pressure sensitive,-0.34918
+description word: redesigned,-0.34914
+description word: heated,-0.34898
+description word: gaming video,-0.34895
+description word: friendly,-0.34882
+description word: hotstar,0.34851
+description word: cast,0.34849
+description word: tds,0.34804
+description word: web,0.34792
+description word: storage gb,-0.34761
+description word: eye,-0.34747
+description word: durable metal,0.34709
+description word: alarm,-0.34704
+description word: moments,-0.34699
+description word: devices including,-0.34677
+description word: cables,0.34665
+description word: mi,-0.34649
+description word: handle easy,-0.34641
+description word: bank laptop,-0.34636
+description word: dry boiling,-0.34592
+description word: stronger,-0.34579
+description word: languages,0.34576
+description word: lids,-0.34553
+description word: clothes fabrics,0.34533
+description word: inch led,-0.34515
+description word: combo,-0.34492
+description word: absorber,0.34484
+description word: max iphone,-0.34469
+description word: remover,0.34463
+description word: marked,0.34462
+description word: means,0.34442
+description word: shock resistant,0.34431
+description word: device,0.34415
+description word: description year,-0.34408
+description word: reliable,-0.34391
+description word: speeds,0.34381
+description word: sealing,-0.34381
+description word: higher,0.34366
+description word: mp triple,0.3436
+description word: natural,-0.3435
+description word: ptc,0.34333
+description word: connect devices,-0.34327
+description word: easy installation,-0.34292
+description word: feature,-0.34277
+description word: supporting,-0.34263
+description word: landscape,0.34256
+description word: vesa,0.34255
+description word: yield,0.34251
+description word: old remote,-0.34241
+description word: floor brush,-0.34212
+description word: tips,-0.34187
+description word: turns,-0.34153
+description word: tpu,0.34142
+description word: purity copper,0.34127
+description word: sandisk,0.34114
+description word: screen display,-0.34112
+description word: arc,0.34079
+description word: enabled,0.34019
+description word: fluff,0.34017
+description word: raw,-0.34006
+description word: anti slip,0.34003
+description word: double ball,0.33999
+description word: extension,0.3399
+description word: social,0.33972
+description word: special,-0.33933
+description word: spaces,0.3393
+description word: hz touch,-0.3393
+description word: frequency hz,0.3392
+description word: usb micro,-0.33875
+description word: email,-0.33806
+description word: chips,0.33774
+description word: display comes,0.33772
+description word: led smart,-0.33765
+description word: fried,0.33756
+description word: band wifi,0.3374
+description word: backlight,0.33707
+description word: leakage,0.33655
+description word: reaches,-0.3364
+description word: optical,0.33635
+description word: daily,0.33611
+description word: french,0.3361
+description word: rapidly,-0.33609
+description word: frother,0.33594
+description word: nits,-0.33589
+description word: jars jar,-0.33587
+description word: jar size,-0.33587
+description word: heaters,-0.33526
+description word: iphone pro,0.33516
+description word: accuracy,-0.33513
+description word: voice command,-0.33502
+description word: lightweight,-0.33463
+description word: hour,-0.33452
+description word: unit product,-0.33428
+description word: dedicated,-0.33425
+description word: comes,-0.33425
+description word: bearings,0.33347
+description word: ball bearings,0.33347
+description word: jacket,0.33336
+description word: processor,-0.33333
+description word: gopro,0.33306
+description word: extender,0.33305
+description word: usb cables,0.33301
+description word: mb,0.33299
+description word: temperatures,-0.33293
+description word: bathroom,-0.33261
+description word: need worry,0.33249
+description word: memc,-0.33224
+description word: saver,-0.33209
+description word: needed,-0.33201
+description word: vivid picture,0.33196
+description word: devices,0.33171
+description word: chip,-0.33169
+description word: resolution pixels,0.33156
+description word: kept,-0.33155
+description word: detachable water,-0.33135
+description word: hard,0.33112
+description word: sharing,0.33107
+description word: apple tv,0.33032
+description word: makes ideal,0.3301
+description word: entertainment,-0.33
+description word: sealing machine,-0.32986
+description word: dual usb,-0.32979
+description word: usage,-0.3295
+description word: existing remote,-0.32943
+description word: image existing,-0.32943
+description word: kpa,-0.32924
+description word: versions,0.329
+description word: tracking,0.32884
+description word: ultimate,-0.32881
+description word: water heating,-0.32873
+description word: carry convenient,0.3286
+description word: fruit,-0.32837
+description word: client,-0.32787
+description word: lcd display,-0.32768
+description word: eggs time,0.32766
+description word: type connector,-0.32754
+description word: crevice nozzle,-0.32753
+description word: crevice,-0.32753
+description word: coffee,-0.32742
+description word: durable cable,-0.32721
+description word: bowl,0.32698
+description word: micro,-0.32677
+description word: package contents,-0.32635
+description word: specifications wattage,-0.32635
+description word: liters,0.32602
+description word: year warranty,-0.326
+description word: launch,-0.3258
+description word: fiber,0.32568
+description word: channel arc,0.32548
+description word: return channel,0.32548
+description word: audio return,0.32548
+description word: download,-0.32547
+description word: moments ease,-0.32535
+description word: rate gaming,-0.32535
+description word: comes variety,-0.32535
+description word: sessions enhanced,-0.32535
+description word: aspect,-0.32503
+description word: water boiled,-0.32502
+description word: content,-0.32481
+description word: adaptive,-0.32468
+description word: input,-0.32408
+description word: wet dry,-0.32403
+description word: desktop,0.32393
+description word: ion battery,0.32388
+description word: longevity,0.32353
+description word: ms,-0.32351
+description word: free experience,-0.32329
+description word: conveniently,0.32327
+description word: intelligent chip,-0.32326
+description word: wearable watch,0.32315
+description word: brand idc,0.32315
+description word: boltt india,0.32315
+description word: quarterly wearable,0.32315
+description word: worldwide quarterly,0.32315
+description word: quarterly,0.32315
+description word: india wearable,0.32315
+description word: idc,0.32315
+description word: idc worldwide,0.32315
+description word: watch brand,0.32315
+description word: wearable device,0.32315
+description word: device tracker,0.32315
+description word: warranty manufacturing,0.32307
+description word: boltt ninja,0.32271
+description word: ninja,0.32271
+description word: high brightness,-0.32238
+description word: exterior,-0.32228
+description word: stereo,-0.3218
+description word: design makes,-0.32174
+description word: space,-0.32174
+description word: transfer mbps,-0.32154
+description word: free usage,0.32125
+description word: headphones,-0.32124
+description word: laundry bag,-0.32122
+description word: replacement remote,-0.32089
+description word: ghz band,0.32088
+description word: washable,0.32055
+description word: delivery,0.32048
+description word: thermal,0.32043
+description word: shell,0.32043
+description word: grade,0.32023
+description word: dimensions,0.32016
+description word: quick,0.31983
+description word: laptop desk,-0.31973
+description word: connection,0.31969
+description word: longer life,-0.31968
+description word: speed rpm,0.31952
+description word: latte,-0.31886
+description word: refresh rate,-0.31856
+description word: durable long,-0.31839
+description word: headphones jack,-0.31832
+description word: type lcd,-0.31832
+description word: choice,0.31821
+description word: pads,0.31815
+description word: installation provided,0.31808
+description word: type plastic,-0.31793
+description word: click right,-0.31772
+description word: warranty electrical,0.31772
+description word: source type,0.31749
+description word: oxygen levels,0.31702
+description word: elegant,0.31637
+description word: tool,0.31636
+description word: touch,-0.31615
+description word: sources,-0.31613
+description word: wrap,0.31609
+description word: battery life,0.31565
+description word: watts motor,0.31531
+description word: units,0.31528
+description word: battery times,-0.31501
+description word: mah phone,-0.31501
+description word: charge mah,-0.31501
+description word: dth,0.31499
+description word: tablet,-0.31475
+description word: years product,0.31465
+description word: questions,0.31462
+description word: ptron,-0.31455
+description word: gold plated,0.31433
+description word: wire,0.31428
+description word: flexi,-0.31391
+description word: display high,0.3136
+description word: mp wide,0.31356
+description word: gpu,-0.31344
+description word: unwanted,0.31293
+description word: tested withstand,0.31285
+description word: save contacts,-0.31253
+description word: corners,-0.3123
+description word: weighs grams,-0.31229
+description word: oppo,-0.31228
+description word: vivo,-0.31228
+description word: wired,0.31218
+description word: weight kg,0.31176
+description word: click,-0.31167
+description word: gm,-0.31159
+description word: grill,-0.31155
+description word: liquidizing,-0.31139
+description word: rear camera,-0.31099
+description word: tests,-0.31094
+description word: batteries,-0.31091
+description word: pigeon,-0.31042
+description word: juice,-0.31031
+description word: retain,0.30997
+description word: rod,-0.30961
+description word: finest,0.30961
+description word: memo,-0.30952
+description word: boat,0.30945
+description word: remotes checked,-0.30926
+description word: unit,-0.30898
+description word: lcd screen,-0.30873
+description word: mount included,0.30839
+description word: vista,-0.30827
+description word: width,-0.308
+description word: fabric,0.30797
+description word: standards,0.30767
+description word: times,-0.3074
+description word: enc,0.3072
+description word: rating,-0.30713
+description word: day battery,-0.3066
+description word: times faster,0.30651
+description word: sata,-0.30643
+description word: service easy,-0.30631
+description word: assistance visit,-0.30631
+description word: corrosion resistant,0.30597
+description word: curved,-0.30589
+description word: wifi router,-0.3058
+description word: digital plus,0.30574
+description word: transmission,-0.30566
+description word: light,-0.30562
+description word: silicone case,0.30556
+description word: rubber keypad,-0.30498
+description word: designed,0.30481
+description word: material,-0.3048
+description word: usb pd,0.30477
+description word: cable,0.30465
+description word: gauge,0.30457
+description word: protection short,-0.3045
+description word: cable need,0.30449
+description word: pills,0.30448
+description word: max mini,-0.30448
+description word: ultra durable,-0.30443
+description word: anti skid,-0.30428
+category: Mobiles & Accessories,-0.3042
+description word: speed usb,0.30411
+description word: mp ai,-0.30409
+description word: frame,0.30409
+description word: uv,-0.30397
+description word: level,0.30393
+description word: case material,0.30375
+description word: sand,0.30345
+description word: sensors,0.30336
+description word: mixing,0.30326
+description word: galaxy plus,0.30307
+description word: aspect ratio,-0.303
+description word: usb connectivity,-0.30285
+description word: mbps data,-0.3027
+description word: resilient,0.30258
+description word: litres,-0.30243
+description word: updated,0.30206
+description word: carrying case,0.302
+description word: dual sim,-0.30199
+description word: cpu,-0.30198
+description word: room size,-0.30175
+description word: backwards,0.30175
+description word: supports ethernet,0.30175
+description word: compatible earlier,0.30175
+description word: bandwidth gbps,0.30175
+description word: supports bandwidth,0.30175
+description word: gbps backwards,0.30175
+description word: ethernet video,0.30175
+description word: earlier versions,0.30175
+description word: backwards compatible,0.30175
+description word: message,-0.30158
+description word: worry,0.30158
+description word: dash,-0.30157
+description word: bucket,0.3015
+description word: vacuum cleaner,-0.30144
+description word: getting,0.30136
+description word: qualcomm snapdragon,-0.30072
+description word: massive mah,-0.3006
+description word: minute,0.30052
+description word: boosts,0.30031
+description word: type type,-0.29989
+description word: level indicator,-0.2997
+description word: earbud,-0.29969
+description word: leave,0.29967
+description word: maximum,-0.29961
+description word: codes,-0.29956
+description word: playing games,0.29953
+description word: bpa free,0.29947
+description word: mind,0.29902
+description word: previous,-0.29901
+description word: applications,0.2989
+description word: cuts,-0.29879
+description word: mic,-0.29873
+description word: ltr,-0.29861
+description word: guidance,-0.2986
+description word: plug,-0.29858
+description word: disney,0.29836
+description word: disney hotstar,0.29836
+description word: rd,0.29827
+description word: help,-0.29807
+description word: multi functional,-0.29799
+description word: maintenance,0.29759
+description word: signals,0.29741
+description word: magnetic,-0.29738
+description word: bobbles,0.29736
+description word: fast eye,-0.29734
+description word: battery keeps,-0.29734
+description word: efficient nm,-0.29734
+description word: level performance,-0.29734
+description word: stable clear,-0.29734
+description word: feature performs,-0.29734
+description word: focus subjects,-0.29734
+description word: performs fast,-0.29734
+description word: camera maintain,-0.29734
+description word: enjoyable gaming,-0.29734
+description word: maintain stable,-0.29734
+description word: camera designed,-0.29734
+description word: enjoyable,-0.29734
+description word: autofocus high,-0.29734
+description word: autofocus main,-0.29734
+description word: clear focus,-0.29734
+description word: allowing camera,-0.29734
+description word: subjects movement,-0.29734
+description word: mp eye,-0.29734
+description word: rate allowing,-0.29734
+description word: allows level,-0.29734
+description word: braided,-0.29703
+description word: bezel,-0.29678
+description word: sounds,-0.29678
+description word: bold,-0.29662
+description word: charger warranty,0.29644
+description word: smartwatch manual,0.29644
+description word: manual magnetic,0.29644
+description word: large battery,-0.2962
+description word: dedicated sd,-0.2962
+description word: charger box,-0.2962
+description word: mah large,-0.2962
+description word: display centimeters,-0.2962
+description word: worry free,-0.29606
+description word: live,0.29594
+description word: strain,0.29577
+description word: neoprene,0.29575
+description word: avoids,-0.29574
+description word: safety protection,0.29564
+description word: simultaneously mbps,-0.29562
+description word: provided crompton,-0.29552
+description word: crompton date,-0.29552
+description word: motorola,-0.29545
+description word: max xs,-0.29539
+description word: sweep,-0.29531
+description word: mp ultra,-0.29512
+description word: connector usb,-0.29509
+description word: multi,-0.29477
+description word: days,0.29461
+description word: meters length,0.2944
+description word: smart remote,0.29436
+description word: usb receiver,0.29396
+description word: corrosion,0.29371
+description word: consistent,-0.29285
+description word: speakers,-0.29263
+description word: capacity allows,-0.29239
+description word: sweater,-0.29217
+description word: wires,-0.29216
+description word: form factor,-0.29192
+description word: factor,-0.29192
+description word: buy,-0.29187
+description word: preventing,0.29178
+description word: sq ft,-0.29173
+description word: assist,-0.29165
+description word: page yield,0.29164
+description word: air,0.29145
+description word: double,0.29143
+description word: baking,0.29127
+description word: trusted,0.29111
+description word: alloy,0.29103
+description word: way like,0.29094
+description word: long,-0.29075
+description word: punchy,-0.2906
+description word: input output,-0.29043
+description word: nm processor,-0.29032
+description word: signal transfer,0.29024
+description word: expandable tb,-0.29019
+description word: ui operating,-0.29019
+description word: fhd resolution,-0.29019
+description word: quad camera,-0.29019
+description word: battery memory,-0.29019
+description word: indian,0.29014
+description word: lightning usb,0.2901
+description word: quality plastic,-0.2901
+description word: display hz,-0.29003
+description word: gb ufs,-0.29003
+description word: tank,0.28989
+description word: density,0.28974
+description word: usb lightning,0.28944
+description word: windows xp,0.28943
+description word: computers,0.289
+description word: charging devices,-0.28838
+description word: pick,-0.28817
+description word: applicable,0.28791
+description word: cut,-0.28777
+description word: set,0.28774
+description word: devices time,-0.28772
+description word: milk frother,0.28756
+description word: sharp stainless,-0.28737
+log_discounted_price,-0.28718
+description word: resolution ppi,0.28716
+description word: rate mbps,0.28715
+description word: stabilization,0.28711
+description word: shipment,-0.28703
+description word: disc,-0.28702
+description word: fries,0.28674
+description word: heat setting,-0.28658
+description word: open,-0.28651
+description word: excessive,0.28645
+description word: channel,0.28645
+description word: transmission speed,0.28644
+description word: fast stable,0.28644
+description word: bit,0.28642
+description word: safety tip,-0.28629
+description word: dolby digital,0.28624
+description word: relieve,0.28617
+description word: ensuring,-0.28579
+description word: environmentally,-0.28543
+description word: environmentally friendly,-0.28543
+description word: quality components,-0.28534
+description word: student,-0.28493
+description word: immersive,-0.28493
+description word: protect device,0.28482
+description word: fuzz,0.28477
+description word: os,0.28477
+description word: molded,-0.28455
+description word: speed control,-0.28432
+description word: vision hdr,-0.28425
+description word: kitchen,-0.28378
+description word: carpet,0.28359
+description word: custom,0.28357
+description word: widely compatible,-0.28357
+description word: mfi certified,-0.28355
+description word: rate,-0.28355
+description word: internet connection,0.28337
+description word: touch sampling,-0.28329
+description word: finish,-0.28307
+description word: stunning,-0.28305
+description word: contain,-0.28286
+description word: package contain,-0.28286
+description word: speaker microphone,0.28265
+description word: water temperature,0.28259
+description word: os earlier,0.28209
+description word: design premium,0.28209
+description word: ideal use,-0.28205
+description word: clothing,0.28187
+description word: reduced,-0.28183
+description word: ip waterproof,-0.28175
+description word: pen,-0.28173
+description word: length feet,0.28172
+description word: cup,0.28167
+description word: suitable wet,-0.28164
+description word: faster,-0.28139
+description word: qc fast,0.28132
+description word: withstand,0.28126
+description word: day,-0.28118
+description word: takes minutes,0.28116
+description word: geyser,-0.28082
+description word: silent,0.2806
+description word: charging smart,-0.28057
+description word: clear voice,-0.28046
+description word: mbps wireless,-0.28032
+description word: usb powered,-0.28025
+description word: equipped built,-0.27968
+description word: waterproof,0.27946
+description word: stainless,-0.27942
+description word: stainless steel,-0.27942
+description word: rd gen,0.27937
+description word: meant,-0.27911
+description word: meant spot,-0.27911
+description word: spot heating,-0.27911
+description word: sharp,-0.27906
+description word: syncing,0.27897
+description word: chromecast built,0.27862
+description word: customizable,0.27861
+description word: grill safety,-0.27858
+description word: controls,-0.27854
+description word: sms,-0.27847
+description word: mouse designed,0.27847
+description word: friends family,-0.27846
+description word: flavor,0.27806
+description word: hot water,-0.27797
+description word: limited,0.27789
+description word: nice,0.27781
+description word: cable length,-0.27774
+description word: usb hub,-0.27772
+description word: cold washing,0.27743
+description word: kinds,-0.27728
+description word: million,0.27708
+description word: screw,0.27698
+description word: windows later,0.27682
+description word: high refresh,-0.27661
+description word: subject,-0.2765
+description word: dry iron,0.27644
+description word: spray,0.27626
+description word: levels db,-0.27618
+description word: telescopic,-0.27596
+description word: dual,-0.27578
+description word: built voice,0.27578
+description word: android phones,0.27541
+description word: sports modes,-0.27536
+description word: year product,0.2753
+description word: games,-0.27526
+description word: chargers,-0.27492
+description word: configuration,-0.27472
+description word: various items,-0.27464
+description word: jar material,-0.27459
+description word: ingredients,0.27432
+description word: inches inches,-0.27414
+description word: smoothly,0.27405
+description word: pro ipad,-0.27341
+description word: aa battery,0.27337
+description word: note case,0.27328
+description word: inside mouse,0.27328
+description word: case wireless,0.27328
+description word: things,-0.27323
+description word: free numbers,-0.273
+description word: simple,-0.27299
+description word: tip switch,-0.27291
+description word: lb,0.27284
+description word: ppm,-0.2728
+description word: post,0.27263
+description word: floor,-0.2724
+description word: lifetime,-0.27221
+description word: shaped,0.27214
+description word: installation installation,0.27211
+description word: time installation,0.27188
+description word: true,0.27133
+description word: changing,0.27128
+description word: ois,0.27115
+description word: frequently,0.27115
+description word: mobile stand,-0.27107
+description word: press button,0.27103
+description word: voice assistance,0.27103
+description word: wind,0.27101
+description word: warmth,0.27093
+description word: locking,-0.27063
+description word: bracket,-0.27056
+description word: processor ghz,-0.27038
+description word: devices type,-0.27036
+description word: lint,0.27033
+description word: desk space,0.27008
+description word: sound,-0.27008
+description word: connected world,-0.26982
+description word: bee,0.26958
+description word: immerse,0.26947
+description word: usb usb,0.26915
+description word: degree swivel,0.26882
+description word: hz,0.2687
+description word: banks,-0.26818
+description word: power banks,-0.26818
+description word: segment,-0.26816
+description word: mics,-0.26803
+description word: printers,0.26784
+description word: rubber base,0.26766
+description word: mini pro,-0.26748
+description word: setup,-0.26744
+category: Cameras & Photography,-0.26735
+description word: usb compatible,0.26732
+description word: technical specifications,-0.26718
+description word: handle,-0.26679
+description word: fluff fuzz,0.26587
+description word: watt powerful,-0.26584
+description word: nokia mobile,-0.26578
+description word: headset,-0.2657
+description word: cinema,-0.26555
+description word: dpi optical,-0.26535
+description word: boiling,-0.26513
+description word: hd display,-0.26512
+description word: chutneys,-0.26509
+description word: indicate,0.26499
+description word: laptop sleeve,0.2646
+description word: greater,0.26434
+description word: just tap,0.26429
+description word: manual use,-0.26424
+description word: hrs,0.26419
+description word: tail,-0.26412
+description word: expandable upto,-0.264
+description word: delivers,0.26388
+description word: writing tablet,-0.26383
+description word: short circuit,-0.26374
+description word: control,-0.26361
+description word: watts,-0.26346
+description word: burr,0.26342
+description word: oppo vivo,-0.26334
+description word: guidelines,-0.26333
+description word: mount,0.26325
+description word: braided outer,-0.26299
+description word: rugged interior,-0.26299
+description word: length ideal,-0.26299
+description word: rough usage,-0.26299
+description word: won affected,-0.26299
+description word: special braided,-0.26299
+description word: affected,-0.26299
+description word: unbreakable special,-0.26299
+description word: bindings,-0.26299
+description word: bindings ultra,-0.26299
+description word: affected daily,-0.26299
+description word: cable won,-0.26299
+description word: outer rugged,-0.26299
+description word: interior bindings,-0.26299
+description word: horizontal,-0.26291
+description word: long life,0.26267
+description word: water healthy,-0.26264
+description word: rooms,0.26252
+description word: led tv,-0.26242
+description word: stop,0.26241
+description word: peace mind,-0.26237
+description word: peace,-0.26237
+description word: drops,0.26214
+description word: deliver,0.26185
+description word: capacity ml,0.26184
+description word: color depth,0.26183
+description word: calling stay,-0.2615
+description word: streaming,-0.26136
+description word: steel speed,-0.26126
+description word: wrist rest,0.26116
+description word: pressure bar,-0.26115
+description word: touch screen,0.26115
+description word: quantity,-0.26083
+description word: internet,0.26055
+description word: mm drivers,-0.26053
+description word: smartwatch magnetic,-0.2605
+description word: thermostat,-0.26037
+description word: achieving,-0.26008
+description word: related queries,-0.25995
+description word: dynamic contrast,-0.25989
+description word: consists,0.25984
+description word: step,-0.25981
+description word: apple devices,0.25967
+description word: tracks,-0.25959
+description word: watts power,-0.25956
+description word: hdmi standards,0.25914
+description word: ground,0.25912
+description word: reach,0.25907
+description word: manufacturing defects,-0.25886
+description word: mi smart,-0.25886
+description word: multi use,0.2588
+description word: reduces,-0.2588
+description word: activated carbon,-0.25877
+description word: copper heating,-0.2586
+description word: dolby vision,-0.25845
+description word: lithium ion,0.25824
+description word: ion,0.25824
+description word: scanner,-0.25813
+description word: gen ipad,0.25813
+description word: number,0.25797
+description word: color white,-0.25784
+description word: tech,-0.25781
+description word: turn,0.25756
+description word: contacts,-0.25753
+description word: added lightning,0.25738
+description word: usb ends,0.25738
+description word: usb data,0.25738
+description word: emergency,-0.25731
+description word: info,-0.2573
+description word: pure copper,0.25716
+description word: galaxy note,0.25704
+description word: attractive,0.257
+description word: ask reach,0.25671
+description word: support seek,0.25671
+description word: replacement request,0.25671
+description word: seek,0.25671
+description word: seek resolution,0.25671
+description word: quality related,0.25671
+description word: related issue,0.25671
+description word: unlikely,0.25671
+description word: brand proof,0.25671
+description word: unlikely case,0.25671
+description word: request,0.25671
+description word: require brand,0.25671
+description word: issue process,0.25671
+description word: process replacement,0.25671
+description word: proof issue,0.25671
+description word: issue ask,0.25671
+description word: reach brand,0.25671
+description word: resolution require,0.25671
+description word: xa,0.25663
+description word: easy cleaning,0.25599
+description word: reset,0.25597
+description word: nearby,-0.25596
+description word: mini ipad,-0.25583
+description word: connectivity hdmi,-0.25574
+description word: meeting,0.25573
+description word: answer,-0.25572
+description word: playback,-0.25571
+description word: stubborn,0.25571
+description word: type usb,-0.25557
+description word: ultra high,-0.25533
+description word: offers perfect,0.2551
+description word: bar operating,-0.25496
+description word: viruses,0.25437
+description word: printer,-0.25432
+description word: parts,0.25417
+description word: mm aux,-0.25416
+description word: hardware,0.25415
+description word: accessory,0.25403
+description word: glossy,-0.25388
+description word: neat,-0.25367
+description word: angled,0.25355
+description word: nexus,0.25354
+description word: pm,0.25332
+description word: women,0.25332
+description word: make sure,0.25278
+description word: smart phone,0.25277
+description word: binding,0.25277
+description word: compatibility,-0.25272
+description word: notification,-0.25254
+description word: hz refresh,-0.25254
+description word: photos,0.25232
+description word: laser,0.25202
+description word: insert,-0.252
+description word: boil eggs,0.25188
+description word: communication,0.25173
+description word: food grade,0.25126
+description word: titanium,0.25124
+description word: feel free,0.2512
+description word: spo monitor,-0.25106
+description word: tws,-0.25083
+description word: product provided,-0.2504
+description word: wpa wpa,-0.25036
+description word: cable charging,0.25025
+description word: espresso,0.25009
+description word: provides instant,-0.24999
+description word: shipment imported,-0.24991
+description word: converter,-0.24986
+description word: faster standard,-0.24982
+description word: power cord,0.24962
+description word: life convenient,0.24947
+description word: high pressure,0.24937
+description word: compatible charging,0.24923
+description word: adaptor multi,0.24923
+description word: station power,0.24923
+description word: simultaneously rapid,0.24923
+description word: charging station,0.24923
+description word: home office,-0.24915
+description word: provides protection,0.24913
+description word: signature,-0.24906
+description word: speeds mb,0.24904
+description word: certified usb,0.24903
+description word: charge minutes,0.2489
+description word: excessive current,0.24886
+description word: hard disk,-0.24885
+description word: tear,-0.24881
+description word: replace,-0.24878
+description word: size medium,0.2487
+description word: carafe,-0.24859
+description word: multi angle,0.24856
+description word: angle adjustable,0.24856
+description word: shut,-0.24851
+description word: class hd,0.24832
+description word: pieces,0.24821
+description word: weighs,-0.2481
+description word: easy portability,-0.24795
+description word: assistant,-0.24778
+description word: pairing,-0.24776
+description word: soup,-0.2477
+description word: cable meter,-0.2475
+description word: fps,0.24741
+description word: powerful suction,0.24727
+description word: breaking,-0.24711
+description word: electricity,-0.24699
+description word: adding,0.24683
+description word: use home,0.2468
+description word: output power,0.24673
+description word: factor bar,-0.24659
+description word: station,0.24657
+description word: meter long,-0.24619
+description word: baby,-0.24616
+description word: transfer speed,0.24614
+description word: colorfit,-0.24609
+description word: loose,-0.2458
+description word: wound tightly,0.24548
+description word: wound,0.24548
+description word: braided design,0.24548
+description word: nylon fiber,0.24548
+description word: fiber wound,0.24548
+description word: toughened nylon,0.24548
+description word: section,0.2454
+description word: band wi,0.24537
+category: Home Storage & Organization,0.24498
+description word: splash,0.24494
+description word: aware,-0.2446
+description word: microsd,-0.24454
+description word: latest bluetooth,-0.24439
+description word: hold phone,0.24437
+description word: balanced,-0.24434
+description word: specially designed,-0.24417
+description word: forward,0.24414
+description word: ceiling fan,-0.24413
+description word: windows mac,0.24396
+description word: decorative,0.24381
+description word: book,0.24355
+description word: pa,-0.2434
+description word: plug forget,0.24337
+description word: bag,-0.24308
+description word: classic keypad,-0.24304
+description word: loaded games,-0.24304
+description word: pre loaded,-0.24304
+description word: enjoy new,-0.24304
+description word: including classic,-0.24304
+description word: new wireless,-0.24304
+description word: games including,-0.24304
+description word: game snake,-0.24304
+description word: snake enjoy,-0.24304
+description word: snake,-0.24304
+description word: phone game,-0.24304
+description word: classic,-0.24299
+description word: forget,0.24298
+description word: tv remote,-0.24296
+description word: mtds,-0.24289
+description word: slipping,0.24283
+description word: earbud tips,-0.24279
+description word: ip water,0.24273
+description word: complete,-0.24257
+description word: ai voice,0.24247
+description word: sony,0.24244
+description word: blanket,0.24207
+description word: membrane,-0.24192
+description word: product warranty,-0.24166
+description word: qualified,-0.24157
+description word: accessories,0.24155
+description word: appliance,-0.2413
+description word: xl,0.24118
+description word: laptops tablets,-0.24094
+description word: compare,0.2407
+description word: shoes,-0.24054
+description word: compatible samsung,0.24036
+description word: weighing,0.2403
+description word: battery charging,0.24022
+description word: glass lined,0.24014
+description word: smartphone,-0.24013
+description word: ghz clock,-0.23991
+description word: latency,-0.23983
+description word: lb oz,0.23981
+description word: watts pd,-0.2395
+description word: multiple times,-0.2395
+description word: memory card,-0.23937
+description word: th th,0.23937
+description word: based android,-0.23922
+description word: dough,0.23921
+description word: bpa,0.2392
+description word: flexible connectivity,0.23899
+description word: scratch,0.23895
+description word: fashionable,-0.2389
+description word: tight,0.23881
+description word: grinds,-0.23881
+description word: plus ipad,-0.2386
+description word: vertically,0.23832
+description word: wireless remote,-0.23828
+description word: plus ultra,0.23811
+description word: charging high,0.23794
+description word: mb read,0.23794
+description word: air inch,-0.23768
+description word: universal,-0.23768
+description word: piece laundry,-0.2376
+description word: basket material,-0.2376
+description word: kindle,-0.2375
+description word: wrist,0.23747
+description word: graphics,-0.23741
+description word: weigh,0.23712
+description word: need,0.23667
+description word: operating voltage,0.23646
+description word: warranty date,-0.23641
+description word: devices tvs,0.2364
+description word: hz bit,0.2364
+description word: video hz,0.2364
+description word: displays receivers,0.2364
+description word: male male,0.2364
+description word: tvs displays,0.2364
+description word: px color,0.2364
+description word: depth supports,0.2364
+description word: hdmi enabled,0.2364
+description word: bit px,0.2364
+description word: comes equipped,0.2364
+description word: images,0.23639
+description word: performance,0.23634
+description word: housing makes,0.23626
+description word: refer,0.23624
+description word: shakes,-0.2362
+description word: xp,0.23608
+description word: picture engine,0.23591
+description word: dolby,0.23576
+description word: assemble,0.23563
+description word: business,0.23561
+description word: office desk,0.23547
+description word: lints,0.23543
+description word: sandwich,-0.23532
+description word: holes,-0.23526
+description word: steaming,-0.23526
+description word: allowing,-0.2352
+description word: sweet,-0.23495
+description word: old,-0.23482
+description word: anti dust,0.23473
+description word: music playback,-0.23469
+description word: job,0.23464
+description word: new nm,-0.23459
+description word: ray,0.23441
+description word: hygienic,-0.2344
+description word: based customisable,-0.23434
+description word: customisable watch,-0.23434
+description word: geysers,-0.23433
+description word: mu,0.23424
+description word: mu mimo,0.23424
+description word: pull,0.23389
+description word: standby,-0.23388
+description word: material plastic,0.23377
+description word: rate camera,-0.23343
+description word: wayona,-0.23296
+description word: responsive,-0.23294
+description word: power requirement,-0.2329
+description word: peak,0.23284
+description word: compact lightweight,-0.23284
+description word: gb lpddr,-0.23274
+description word: exercise,0.23271
+description word: loss,-0.23264
+description word: macro,0.23261
+description word: plumbing,-0.23257
+description word: horizontally,0.23239
+description word: stitching,-0.23218
+description word: flow,0.23216
+description word: frequency range,0.23197
+description word: rate hz,0.23196
+description word: companion,0.23193
+description word: does contact,-0.23182
+description word: battery pro,-0.2318
+description word: camera battery,-0.2318
+description word: mac os,0.2317
+description word: mixing grinding,0.23164
+description word: veggies,-0.2315
+description word: access,0.23143
+description word: writing,-0.23134
+description word: cd,-0.23133
+description word: billion colors,-0.23129
+description word: colors gamma,-0.23129
+description word: crystal clear,-0.23124
+description word: hd sound,-0.23112
+description word: wave comes,-0.23093
+description word: light weight,-0.23089
+description word: multifunction,-0.23083
+description word: resolution nits,-0.23078
+description word: dishwasher,0.23065
+description word: led panel,0.23061
+description word: lens,0.23057
+description word: heater fast,-0.23048
+description word: cellphone,0.23048
+description word: brand date,0.23048
+description word: palm,0.23034
+description word: inner,0.23025
+description word: data charging,-0.23025
+description word: safe,0.2302
+description word: layout,0.23015
+description word: band material,0.23014
+description word: type silicone,0.23014
+description word: wonderful,-0.22998
+description word: pair device,-0.22996
+description word: wheel,-0.22982
+description word: hepa,-0.2298
+description word: glass versatile,-0.22978
+description word: ppi,0.22977
+description word: beauty,-0.22972
+description word: sweat,-0.22962
+description word: combined,-0.22962
+description word: mp dual,0.2295
+description word: design warranty,0.22949
+description word: resistant smartwatch,0.22934
+description word: cord easy,-0.22922
+description word: service support,0.22916
+description word: operating miui,-0.22903
+description word: miui,-0.22903
+description word: instructions manual,-0.22896
+description word: completely,0.22889
+description word: waffle,-0.22873
+description word: juice blender,-0.22866
+description word: latest android,-0.22861
+description word: count,0.2286
+description word: computer laptop,0.22845
+description word: takes,0.22843
+description word: picture,0.22841
+description word: cable protector,0.22821
+description word: noise levels,-0.2281
+description word: processor mediatek,-0.22804
+description word: favourite,-0.22796
+description word: processing,0.22794
+description word: shows,0.22788
+description word: instant heating,-0.22785
+description word: tube,-0.2278
+description word: integrated controls,0.22753
+description word: faces,-0.22752
+description word: watch faces,-0.22752
+description word: display pixels,-0.22747
+description word: numbers provide,-0.22713
+description word: mp quad,-0.22705
+description word: ease use,-0.22702
+description word: peak brightness,0.22699
+description word: mm length,-0.22684
+description word: box charged,0.22683
+description word: solero,-0.22674
+description word: fully,0.2267
+description word: device type,0.22648
+description word: intelligent,-0.22645
+description word: family colleagues,-0.22629
+description word: varnish,-0.22628
+description word: worries,0.22589
+description word: devices simultaneously,-0.22585
+description word: medical,0.22581
+description word: safety features,0.22579
+description word: fitted,0.22569
+description word: prepare,0.22562
+description word: morning,0.22552
+description word: materials,-0.22542
+description word: changes,0.22542
+description word: color mode,0.22535
+description word: food chopper,-0.22532
+description word: original,-0.2253
+description word: design,0.22522
+description word: watts operating,0.22515
+description word: usb wifi,-0.225
+description word: reading,0.22491
+description word: supports earc,-0.2248
+description word: earc connect,-0.2248
+description word: force increased,0.22467
+description word: bear bending,0.22467
+description word: military fiber,0.22467
+description word: fiber flexible,0.22467
+description word: strong military,0.22467
+description word: makes tensile,0.22467
+description word: increased special,0.22467
+description word: material strong,0.22467
+description word: flexible powerful,0.22467
+description word: tensile force,0.22467
+description word: test premium,0.22467
+description word: military grade,0.22467
+description word: grinder blender,-0.22466
+description word: power watts,0.22458
+description word: ultra slim,-0.22447
+description word: high resolution,-0.22447
+description word: blower function,-0.22391
+description word: ghz nm,-0.2239
+description word: come,-0.22389
+description word: annoying,0.22374
+description word: tracker bluetooth,0.2237
+description word: stylish,0.2236
+description word: control speed,-0.2234
+description word: don worry,0.22337
+description word: ensure safety,-0.22333
+description word: powerful watt,-0.22323
+description word: use original,-0.22311
+description word: android smartphone,-0.22308
+description word: cable fast,0.22279
+description word: beautiful,0.22272
+description word: lifespan,0.22264
+description word: punchy bass,-0.22263
+description word: traveling,0.22255
+description word: tpe,-0.22253
+description word: adjuster,-0.22252
+description word: taste adjuster,-0.22252
+description word: universal remote,-0.22246
+description word: assistant chromecast,0.22246
+description word: cakes,0.22225
+description word: chicken,0.22225
+description word: stand,-0.22217
+description word: relief,0.22216
+description word: dpi,0.22203
+description word: syncing data,0.22176
+description word: warranty year,-0.22165
+description word: ironing,-0.22163
+description word: circuit protection,-0.22155
+description word: dial recent,-0.22133
+description word: control method,-0.22125
+description word: convenient use,-0.22124
+description word: switches,0.22091
+description word: charging type,-0.22088
+description word: design large,-0.22079
+description word: mid,-0.22076
+description word: cable comes,-0.22061
+description word: jack mm,0.2205
+description word: nylon material,-0.22038
+description word: premium nylon,0.2202
+description word: series,-0.22009
+description word: surface,0.22007
+description word: skid,-0.22001
+description word: easily cleaning,-0.21986
+description word: purchase,0.21982
+description word: approved,-0.21959
+description word: short,-0.21952
+description word: upto sq,-0.21941
+description word: size upto,-0.21941
+description word: safe charging,0.21935
+description word: position,-0.21913
+description word: spillage,-0.21906
+description word: yes,0.21869
+description word: hd large,0.2185
+description word: enhances,-0.21844
+description word: wattage,-0.21841
+description word: tvs,-0.21839
+description word: especially,0.21831
+description word: prime video,0.21823
+description word: prime,0.21823
+description word: rough,-0.21817
+description word: nickel,-0.21816
+description word: fraying,0.21808
+description word: se ipad,0.21807
+description word: alexa voice,0.21803
+description word: sweat splash,-0.21785
+description word: moto,0.21768
+description word: diameter,0.21721
+description word: tightly,0.21717
+description word: provide best,0.21715
+description word: fit healthy,0.21712
+description word: dts virtual,0.21708
+description word: warranty description,-0.21701
+description word: canopy,0.21695
+description word: stream,-0.21693
+description word: lightning,0.21689
+description word: compatible type,-0.21681
+description word: clear vision,0.2166
+description word: pro fast,-0.21636
+description word: apps,0.21612
+description word: devices need,0.21591
+description word: ring light,-0.2158
+description word: table stand,0.21573
+description word: adds,0.21553
+description word: capacity,-0.21537
+description word: varnish getting,-0.2152
+description word: motor varnish,-0.2152
+description word: recur,-0.2152
+description word: subsequent,-0.2152
+description word: getting heated,-0.2152
+description word: recur subsequent,-0.2152
+description word: heated st,-0.2152
+description word: time motor,-0.2152
+description word: problem recur,-0.2152
+description word: arm,-0.21512
+description word: grinding jar,-0.21501
+description word: small portable,-0.215
+description word: frequency,-0.21495
+description word: contents,0.21492
+description word: people,-0.21484
+description word: ultrawide,0.21469
+description word: pcs,-0.21469
+description word: charging usb,0.21467
+description word: tea,0.21465
+description word: newest,-0.21464
+description word: vision,-0.21454
+description word: blender just,0.21446
+description word: meter cable,-0.21445
+description word: meters short,-0.21445
+description word: meters cable,-0.21445
+description word: mode gb,0.21433
+description word: smoother,-0.2143
+description word: laptop table,0.21429
+description word: cell phones,0.21382
+description word: horizontally kindly,0.21364
+description word: refer images,0.21364
+description word: speakers power,-0.21358
+description word: withstand bends,0.21348
+description word: overheating,0.21348
+description word: handheld vacuum,-0.21346
+description word: customisable,-0.21333
+description word: integrated,0.21323
+description word: don need,-0.21311
+description word: case compatible,0.21306
+description word: dynamic drivers,-0.21301
+description word: lightweight easy,-0.21286
+category: Accessories & Peripherals,-0.21282
+description word: simultaneously,-0.21276
+description word: watch built,0.21268
+description word: vertical,-0.21239
+description word: massive,-0.21221
+description word: cleaner,-0.21217
+description word: transfer usb,0.21213
+description word: flawlessly,0.21209
+description word: adjuster mtds,-0.21197
+description word: mp rear,-0.21164
+description word: cable equipped,-0.21161
+description word: certified android,0.21157
+description word: defects,-0.21147
+description word: ultra,-0.21145
+description word: core ghz,-0.21139
+description word: drinks,0.21117
+description word: easy handling,0.21106
+description word: coin,0.21097
+description word: video recording,0.21091
+description word: color silver,0.21085
+description word: clock,-0.21075
+description word: service pin,-0.21075
+description word: best sales,-0.21075
+description word: codes india,-0.21075
+description word: service reliable,-0.21075
+description word: mobile holder,-0.21066
+description word: unlimited,0.21058
+description word: weather,-0.21055
+description word: left right,-0.21048
+description word: auditory,0.21037
+description word: extra bass,0.21022
+description word: steel tank,-0.21009
+description word: known,-0.21006
+description word: features like,-0.20991
+description word: fold,-0.20982
+description word: just,-0.20982
+description word: patchwall,0.20945
+description word: mechanical,0.20944
+description word: exterior pvc,-0.20931
+description word: helps overcome,-0.20931
+description word: overcome,-0.20931
+description word: meter length,-0.20931
+description word: flexible good,-0.20931
+description word: good conductors,-0.20931
+description word: overcome distance,-0.20931
+description word: pvc cables,-0.20931
+description word: outer exterior,-0.20931
+description word: cables versatile,-0.20931
+description word: strength flexible,-0.20931
+description word: office helps,-0.20931
+description word: distance restrictions,-0.20931
+description word: tensile strength,-0.20931
+description word: versatile high,-0.20931
+description word: high tensile,-0.20931
+description word: restrictions,-0.20931
+description word: sony imx,0.20928
+description word: imx,0.20928
+description word: camera sony,0.20928
+description word: watts powerful,-0.20897
+description word: mm display,-0.20892
+description word: charging adaptor,0.20866
+description word: offer,-0.20862
+description word: receiver,0.20857
+description word: response,-0.20855
+description word: operating systems,0.20847
+description word: storage expandable,-0.2083
+description word: gb dedicated,-0.2083
+description word: slot dual,-0.2083
+description word: typical,-0.20824
+description word: external,-0.20786
+description word: efficient,-0.20783
+description word: support wall,0.20772
+description word: transfer speeds,0.20769
+description word: hd ready,-0.20762
+description word: pre,0.20761
+description word: children,0.20756
+description word: ip dust,-0.2075
+description word: calories burnt,-0.2075
+description word: enhanced,0.20737
+description word: arranged amazon,-0.20737
+description word: amazon home,-0.20737
+description word: home services,-0.20737
+description word: clear sound,-0.20708
+description word: tare function,0.20679
+description word: usb devices,-0.20632
+description word: features ai,0.20621
+description word: strokes,0.20612
+description word: cable extra,0.2061
+description word: cable support,-0.20599
+description word: ip rating,-0.20576
+description word: faster rated,0.20574
+description word: load apps,0.20574
+description word: recording playback,0.20574
+description word: apps faster,0.20574
+description word: rated performance,0.20574
+description word: mb transfer,0.20574
+description word: photos minute,0.20574
+description word: rate stress,-0.20573
+description word: design watch,-0.20562
+description word: resolution brightens,-0.20562
+description word: sharper color,-0.20562
+description word: ideal surfing,-0.20562
+description word: surfing,-0.20562
+description word: exponentially,-0.20562
+description word: color resolution,-0.20562
+description word: wave day,-0.20562
+description word: surfing wave,-0.20562
+description word: watch ideal,-0.20562
+description word: world exponentially,-0.20562
+description word: design ultra,-0.20562
+description word: brightens,-0.20562
+description word: virtual world,-0.20562
+description word: brightens virtual,-0.20562
+description word: problems,0.20551
+description word: layer protection,0.20544
+description word: mm jack,-0.20507
+description word: workout modes,0.2047
+description word: ease,-0.20468
+description word: battery powered,0.2044
+description word: internal components,-0.20439
+description word: tangle,-0.20436
+description word: robust,0.20431
+description word: pp,-0.2043
+description word: metallic,-0.20423
+description word: consumption,-0.20406
+description word: current,-0.20399
+description word: cold hot,-0.2039
+description word: nature,0.20386
+description word: laptop set,0.20377
+description word: life months,0.20376
+description word: players tv,0.2037
+description word: tv ps,0.2037
+description word: tv apple,0.2037
+description word: ps ps,0.2037
+description word: xbox computers,0.2037
+description word: monitor,-0.20346
+description word: tempered,0.20342
+description word: online,-0.20337
+description word: commonly,0.20324
+description word: anytime,-0.20324
+description word: year limited,0.2032
+description word: directly watch,0.2031
+description word: airdopes,-0.20294
+description word: separately,0.20287
+description word: hdmi port,-0.20278
+description word: home use,-0.20276
+description word: enjoy music,0.20269
+description word: tasty,-0.20244
+description word: plastic,-0.20233
+description word: retains,0.20221
+description word: life,0.20218
+description word: miss,0.20218
+description word: drives,0.20204
+description word: supports upto,-0.20192
+description word: unbreakable,-0.20186
+description word: superior quality,-0.20185
+description word: variety,0.20184
+description word: type smart,0.2017
+description word: packaging,0.20147
+description word: playing,0.20125
+description word: medium hard,0.20116
+description word: strong sturdy,0.20106
+description word: purchase easy,0.20103
+description word: consists papers,0.20098
+description word: just plug,0.20086
+description word: gb ram,-0.2008
+description word: crafted,0.2007
+description word: measuring cup,0.20058
+description word: pixel,0.20056
+description word: stay fit,0.20055
+description word: breathing exercise,0.20055
+description word: usb enabled,-0.20038
+description word: durable material,0.20038
+description word: toughened,0.20013
+description word: climbing,-0.19986
+description word: free paper,0.19983
+description word: dependable,-0.19946
+description word: vegetable,-0.19942
+description word: size laptop,-0.19931
+description word: usb,-0.19928
+description word: safe use,-0.19913
+description word: automatically pair,-0.19908
+description word: cutting,0.1989
+description word: display grade,0.1989
+description word: highest,-0.19878
+description word: body rust,0.19869
+description word: apps play,0.19868
+description word: use clean,-0.1985
+description word: amazon,-0.19847
+description word: google play,0.19847
+description word: disk,-0.19843
+description word: type stainless,0.19838
+description word: low noise,-0.19825
+description word: nano nano,-0.19812
+description word: sim nano,-0.19812
+description word: speaker bluetooth,-0.19811
+description word: lightweight design,-0.19805
+description word: signature sound,-0.19789
+description word: mp selfie,0.19781
+description word: free contact,0.19768
+description word: band wireless,0.19748
+description word: support video,0.19747
+description word: electrical parts,0.19719
+description word: backpack,0.19713
+description word: charge power,-0.19708
+description word: body cord,-0.19705
+description word: samsung galaxy,-0.19686
+description word: walk,0.19681
+description word: sweaters,-0.19667
+description word: volume,0.19666
+description word: chrome,-0.19663
+description word: steel blades,-0.19657
+description word: free durable,0.19654
+description word: optimal,0.19652
+description word: milk seconds,-0.19651
+description word: price,0.19646
+description word: meets,0.19634
+description word: super clean,0.19624
+description word: charger user,-0.19611
+description word: connectivity dual,0.19579
+description word: coffee frother,0.19567
+description word: operates,0.19564
+description word: heart,0.19555
+description word: heart rate,0.19555
+description word: efficient motor,-0.19542
+description word: copper motor,-0.19541
+description word: smart tv,-0.19538
+description word: rise buildings,0.19536
+description word: lets,0.19521
+description word: portable,-0.19509
+description word: battery type,0.19498
+description word: battery backup,0.19485
+description word: ptc ceramic,0.19479
+description word: hdmi supports,-0.19438
+description word: ports hdmi,-0.19438
+description word: tv inch,-0.19431
+description word: tv mi,-0.19431
+description word: hours power,-0.19415
+description word: mobile phones,-0.19401
+description word: tang buckle,0.1939
+description word: clasp,0.1939
+description word: type tang,0.1939
+description word: tang,0.1939
+description word: clasp type,0.1939
+description word: buckle,0.1939
+description word: easy,0.19387
+description word: cable input,0.19377
+description word: prevent,0.1936
+description word: vacuum,-0.19343
+description word: achieve,-0.19321
+description word: micro sd,-0.19318
+description word: blades,-0.19314
+description word: ensure perfect,-0.19287
+description word: jar litres,0.19285
+description word: resist,0.19281
+description word: time enjoyment,0.19275
+description word: services ensures,0.19275
+description word: enjoyment,0.19275
+description word: operated,-0.19265
+description word: powerful mm,-0.19263
+description word: coats,-0.19262
+description word: low,-0.19259
+description word: office home,-0.19245
+description word: product year,0.19235
+description word: graphic,0.19229
+description word: alerts,-0.19216
+description word: amoled,-0.19213
+description word: grand,-0.19208
+description word: installed,-0.19207
+description word: angles,0.19207
+description word: type,-0.192
+description word: brand warranty,-0.19187
+description word: usb ports,-0.19182
+description word: connection multiple,0.19175
+description word: standards video,0.19175
+description word: ethernet cable,0.19175
+description word: need separate,0.19175
+description word: separate ethernet,0.19175
+description word: built mic,0.19143
+description word: transparency,-0.19141
+description word: bends lifespan,-0.19137
+description word: shoot,0.19093
+description word: documents,0.19092
+description word: washing,0.19045
+description word: mobile familiar,-0.1904
+description word: use island,-0.1904
+description word: style keypad,-0.1904
+description word: screen pre,-0.1904
+description word: connectivity,-0.19027
+description word: healthy,-0.19012
+description word: usb connectors,-0.19003
+description word: month,0.18994
+description word: single touch,-0.18991
+description word: significantly,0.18984
+description word: burnt,-0.18977
+description word: dish,0.18964
+description word: gaming sessions,-0.18961
+description word: sports,0.18956
+description word: size ear,-0.18953
+description word: lower,-0.1894
+description word: continuously,-0.18936
+description word: coach,0.18928
+description word: coach track,0.18928
+description word: hardware platform,0.18917
+description word: polymer,-0.18914
+description word: bit quad,0.18895
+description word: micro dimming,0.18895
+description word: handheld,-0.18893
+description word: start,-0.1889
+description word: warranty product,-0.18886
+description word: lcd tv,-0.1888
+description word: depending,-0.18872
+description word: xr plus,-0.18871
+description word: days battery,0.18853
+description word: music reversible,0.18852
+description word: liquid,0.18843
+description word: water saving,-0.18843
+description word: centre,0.18835
+description word: lot,0.18796
+description word: volume control,0.18796
+description word: helps,0.18781
+description word: harmful,0.1878
+description word: ptron fit,-0.18771
+description word: fit app,-0.18771
+description word: ready,-0.1876
+description word: card reader,0.18759
+description word: dishwasher safe,0.18749
+description word: half,0.18736
+description word: gift,0.1873
+description word: minimal,0.18723
+description word: wireless speed,0.18719
+description word: charging case,0.18713
+description word: built safety,-0.18707
+description word: core tinned,-0.18698
+description word: port core,-0.18698
+description word: tinned copper,-0.18698
+description word: tinned,-0.18698
+description word: moves,0.18692
+description word: increases,-0.1869
+description word: page,0.18688
+description word: battery year,0.18677
+description word: human interface,0.18674
+description word: interface input,0.18674
+description word: ro,0.18671
+description word: measures,0.18665
+description word: warm,0.18663
+description word: customers,-0.18658
+description word: clicks,0.18639
+description word: prevents,-0.18637
+description word: slim design,-0.18636
+description word: worn,-0.18636
+description word: ghz display,-0.1863
+description word: usb male,0.18604
+description word: bt calling,-0.18597
+description word: design easy,-0.18594
+description word: tangling,-0.18593
+description word: assurance,-0.1859
+description word: ap,-0.18579
+description word: st gen,-0.18579
+description word: protectors,0.18578
+description word: version,0.18569
+description word: oxygen sleep,-0.18568
+description word: drink,-0.18563
+description word: fuzz bobbles,0.18558
+description word: garments fabrics,0.18558
+description word: bobbles pills,0.18558
+description word: pills burr,0.18558
+description word: burr roye,0.18558
+description word: fabric fluff,0.18558
+description word: roye,0.18558
+description word: roye types,0.18558
+description word: including,-0.18551
+description word: levels,0.18545
+description word: flix,-0.18543
+description word: large capacity,0.18524
+description word: projectors,-0.1852
+description word: display type,-0.18513
+description word: white,0.18513
+description word: year manufacturing,0.18506
+description word: ipad air,-0.18504
+description word: boost,0.18502
+description word: usb needs,0.18501
+description word: true color,-0.18491
+description word: braiding,-0.1849
+description word: return,0.18485
+description word: audio sound,-0.1844
+description word: body soft,-0.18427
+description word: antenna,-0.18384
+description word: aaa,0.1838
+description word: additional panel,0.18377
+description word: customize,-0.18376
+description word: pause music,-0.18375
+description word: activated,-0.18365
+description word: room heaters,-0.18356
+description word: dust sweat,-0.18329
+description word: basketball,-0.18329
+description word: football,-0.18329
+description word: install,-0.18328
+description word: fuse overheat,-0.18321
+description word: music experience,0.18314
+description word: power packed,-0.1831
+description word: plugged,0.18309
+description word: making life,0.18301
+description word: little,-0.18291
+description word: jack,0.1829
+description word: possible,0.18226
+description word: assure,0.18215
+description word: classmate,0.18213
+description word: click feel,0.18208
+description word: heater provides,-0.182
+description word: watts heater,-0.182
+description word: heating winters,-0.182
+description word: hours charge,-0.18192
+description word: blue light,0.18189
+description word: input voltage,0.18187
+description word: calibration,0.18185
+description word: signal calibration,0.18185
+description word: manage,-0.18185
+description word: cable included,0.18183
+description word: hotkeys,-0.18161
+description word: mins continuous,0.18139
+description word: access point,-0.18137
+description word: point mode,-0.18137
+category: Office Paper Products,0.18132
+description word: watts voltage,-0.18122
+description word: brand contact,0.18079
+description word: speed mb,-0.18077
+description word: storage display,0.18044
+description word: guide,0.1804
+description word: dimensions cms,-0.18038
+description word: extends,0.18031
+description word: sole plate,0.18019
+description word: sole,0.18019
+description word: cm height,0.18015
+description word: dashboard,0.1801
+description word: google,0.17993
+description word: automatic thermal,-0.17987
+description word: sports mode,0.17984
+description word: uv uf,0.17978
+description word: tv monitor,-0.17961
+description word: comfort performance,0.17953
+description word: performance using,0.17953
+description word: best comfort,0.17953
+description word: positioned provide,0.17953
+description word: use positioned,0.17953
+description word: cable unique,0.17953
+description word: design multi,0.17953
+description word: windows vista,-0.17936
+description word: steel jars,-0.17928
+description word: ic,0.17928
+description word: superior durability,0.17919
+description word: antennas,0.17912
+description word: devices fast,0.17891
+description word: media,-0.17872
+description word: hands free,-0.17869
+description word: portable convenient,-0.1785
+description word: google pixel,0.17849
+description word: case product,0.17846
+description word: mm dynamic,-0.17831
+description word: litre,-0.17824
+description word: playback time,-0.17807
+description word: need install,0.178
+description word: friendly design,-0.17785
+description word: compatible usb,-0.17782
+description word: center allot,-0.17765
+description word: allot convenient,-0.17765
+description word: invoice service,-0.17765
+description word: slot service,-0.17765
+description word: convenient slot,-0.17765
+description word: allot,-0.17765
+description word: powerful stereo,0.17755
+description word: wall mounted,-0.17744
+description word: product quality,0.17733
+description word: essential minerals,0.17724
+description word: fitness tracker,0.17692
+description word: square,0.17688
+description word: mi led,-0.17669
+description word: interference protective,0.17668
+description word: multilayer shielding,0.17668
+description word: damaging excessive,0.17668
+description word: fully protect,0.17668
+description word: device damaging,0.17668
+description word: protective circuit,0.17668
+description word: circuit equipment,0.17668
+description word: designed fully,0.17668
+description word: shielding anti,0.17668
+description word: current copper,0.17668
+description word: multilayer,0.17668
+description word: core multilayer,0.17668
+description word: load,-0.17656
+description word: international,-0.17649
+description word: manually,-0.17647
+description word: products,0.17644
+description word: security,0.17615
+description word: ask,0.1761
+description word: instructions,-0.17603
+description word: wash,-0.17536
+description word: coffee tea,0.17527
+description word: environment,-0.17516
+description word: mbps note,0.17511
+description word: clothes,-0.17509
+description word: preparation,0.17508
+description word: internal memory,-0.17508
+description word: memory expandable,-0.17508
+description word: gb internal,-0.17508
+description word: wd,0.175
+description word: slip pad,0.17491
+description word: cords,-0.17487
+description word: workmanship,-0.17482
+description word: talk,-0.17476
+description word: hair,0.17466
+description word: depends,0.17455
+description word: suite featuring,-0.17448
+description word: pick wide,-0.17448
+description word: screen pixel,0.17426
+description word: mesh,0.17425
+description word: ray players,0.17413
+description word: ensured high,0.17411
+description word: hdr certified,-0.17402
+description word: greatly,0.17388
+description word: ps xbox,0.17378
+description word: iphone mini,-0.17375
+description word: able,-0.1736
+description word: hotstar zee,0.17346
+description word: year manufacturer,-0.17342
+description word: soft,-0.17337
+description word: temperature proof,0.17314
+description word: warranty,0.17314
+description word: adapters,0.17312
+description word: borosilicate,0.17311
+description word: navigate,-0.17301
+description word: new look,0.17293
+description word: sediment,-0.17261
+description word: type smartwatch,-0.17249
+description word: sq,-0.17239
+description word: listen music,-0.17239
+description word: cooker,-0.17228
+description word: consoles,-0.17222
+description word: support easy,0.17218
+description word: interface,0.17204
+description word: cleaning brush,-0.17188
+description word: power output,0.17175
+description word: kind,0.17164
+description word: gadget,-0.17148
+description word: micron,0.17133
+description word: extra time,0.17132
+description word: charged extra,0.17132
+description word: imported,0.17121
+description word: operate,-0.17119
+description word: imdb integration,0.17109
+description word: patchwall imdb,0.17109
+description word: imdb,0.17109
+description word: wireless,-0.17104
+description word: latest gaming,0.171
+description word: consoles set,0.171
+description word: connect latest,0.171
+description word: customer support,0.17092
+description word: camera features,-0.17084
+description word: button seconds,-0.17079
+description word: water,0.17067
+description word: speed charging,-0.17053
+description word: spl,-0.17047
+description word: equipment,0.17044
+description word: properly,0.16998
+description word: hands,-0.16996
+description word: smooth surface,0.16994
+description word: matter,-0.16981
+description word: use device,-0.16968
+description word: enabled device,0.16949
+description word: stove,-0.16945
+description word: protective,0.16929
+description word: lightweight comfortable,-0.16903
+description word: material abs,-0.16879
+description word: menstrual,-0.16879
+description word: camera display,-0.16875
+description word: workout,0.16865
+description word: pd,0.16863
+description word: charged,-0.16857
+description word: module,0.16854
+description word: watch boltt,0.16842
+description word: calls sync,0.16842
+description word: colour gamut,0.16833
+description word: gamut,0.16833
+description word: connect usb,-0.16832
+description word: long time,0.16827
+description word: television,0.16818
+description word: provide product,0.16805
+description word: point,-0.16803
+description word: convenient charge,-0.16794
+description word: degree wide,0.16791
+description word: indicator light,0.16783
+description word: charging cable,-0.16776
+description word: ott,-0.16759
+description word: results,0.16742
+description word: manufacturing,-0.16689
+description word: charging syncing,0.16685
+description word: stains,0.16677
+description word: dell,0.16673
+description word: meet,0.16671
+description word: rust,0.16665
+description word: corded electric,0.16647
+description word: type corded,0.16647
+description word: neckband,-0.16644
+description word: product related,-0.1664
+description word: mbps,0.16637
+description word: arc bluetooth,0.16628
+description word: allow,0.16628
+description word: conditions,0.16627
+description word: supreme,-0.16618
+description word: grade material,0.16598
+description word: gain,-0.16596
+description word: high gain,-0.16596
+description word: smart chip,-0.16581
+description word: creates,0.16576
+description word: attach,-0.16572
+description word: lenovo,0.16571
+description word: additional durability,0.16568
+description word: adds additional,0.16568
+description word: daily life,0.16552
+description word: android tv,0.16549
+description word: suction power,0.16529
+description word: universal search,0.16525
+description word: fully charged,-0.16525
+description word: wide angle,0.16514
+description word: suit,-0.16508
+description word: bezel design,-0.16504
+description word: laundry basket,-0.16491
+description word: firmness,0.16486
+description word: crown,-0.16467
+description word: makes easy,0.16446
+description word: premium aluminum,0.16413
+description word: optical tracking,0.16376
+description word: scroll wheel,-0.16355
+description word: glide,-0.16354
+description word: meets hdmi,0.16341
+description word: share internet,0.16341
+description word: handles,-0.16335
+description word: selection,0.16331
+description word: technology usb,-0.1631
+description word: body makes,-0.16303
+description word: tv google,0.16294
+description word: laptop bed,-0.16293
+description word: stages,-0.16286
+description word: quality material,-0.16284
+description word: thermal fuse,0.16277
+description word: fuse,0.16277
+description word: port allows,-0.16262
+description word: extra long,0.16255
+description word: temperature control,0.16254
+description word: freely,0.16252
+description word: convenient,0.16231
+description word: select,-0.16229
+description word: play display,0.16227
+description word: result,0.16222
+description word: rust free,-0.16222
+description word: ratio camera,-0.16205
+description word: box type,-0.16205
+description word: ufs storage,-0.16205
+description word: hz fhd,-0.16205
+description word: watts watts,-0.16201
+description word: ss,0.162
+description word: strength,0.162
+description word: movies,-0.16167
+description word: input power,-0.16155
+description word: flawless,0.16141
+description word: cable offers,0.16137
+description word: subjects,-0.16137
+description word: premium built,-0.16135
+description word: mm size,0.16131
+description word: styling,-0.16118
+description word: arranged,-0.16061
+description word: textured,-0.1605
+description word: glare,-0.16029
+description word: durable nylon,0.16024
+description word: far,0.1602
+description word: nightscape,0.1601
+description word: effect,-0.15999
+description word: years manufacturer,0.15998
+description word: convenient save,-0.15995
+description word: keyboard mouse,0.15992
+description word: team,-0.15979
+description word: windows windows,-0.15975
+description word: spills raindrops,0.15956
+description word: smartwatch withstand,0.15956
+description word: raindrops sweatproof,0.15956
+description word: dust spills,0.15956
+description word: withstand dust,0.15956
+description word: raindrops,0.15956
+description word: numebrs,0.15955
+description word: free numebrs,0.15955
+description word: store,-0.15945
+description word: moving,-0.15945
+description word: coated sole,0.15922
+description word: display billion,-0.1592
+description word: output powering,-0.15917
+description word: smart device,-0.15917
+description word: powering fast,-0.15917
+description word: medium sized,0.15905
+description word: video experience,-0.15899
+description word: data sync,-0.15895
+description word: rich,0.1589
+description word: deep,-0.15884
+description word: fat,0.15872
+description word: friendly elemental,0.15866
+description word: partner,0.15849
+description word: car,-0.15839
+description word: recommend,-0.15824
+description word: facility,0.15817
+description word: uhd,0.15806
+description word: question problem,0.15788
+description word: enjoyment purchase,0.15788
+description word: meet question,0.15788
+description word: equipment warranty,0.15788
+description word: problem don,0.15788
+description word: customer services,0.15788
+description word: purchase meet,0.15788
+description word: multi purpose,-0.15784
+description word: displays,-0.15766
+description word: quality materials,-0.15762
+description word: bacteria,-0.15756
+description word: ability,0.1575
+description word: cool touch,-0.1575
+description word: mfi,-0.15748
+description word: pad,-0.15746
+description word: direct,-0.15743
+description word: pages,-0.15738
+description word: additional year,0.15736
+description word: warranty additional,0.15736
+description word: fit,0.15727
+description word: integration,-0.15724
+description word: tempered glass,0.15712
+description word: ipod touch,-0.15704
+description word: gives,-0.15693
+description word: input buttonstouch,0.15683
+description word: buttonstouch screen,0.15683
+description word: buttonstouch,0.15683
+description word: fi,0.1568
+description word: sleeve,0.15662
+description word: applied,0.15652
+description word: wireless technology,0.15633
+description word: max pro,-0.15632
+description word: password,0.15615
+description word: components,-0.15607
+description word: note product,0.156
+description word: remove,-0.15583
+description word: replies,-0.15581
+description word: quick replies,-0.15581
+description word: store quad,0.15579
+description word: play store,0.15572
+description word: xp mac,0.15571
+description word: px,0.15561
+description word: th generation,0.15557
+description word: essential,0.15555
+description word: comfort grip,0.15507
+description word: skin,0.15503
+description word: battery just,0.15494
+description word: effort,0.1546
+description word: allows,-0.15452
+description word: silicone,0.15451
+description word: ai,-0.15444
+description word: com,-0.15441
+description word: mac chrome,0.15439
+description word: gsm,0.15413
+description word: guard,0.15398
+description word: st time,-0.15366
+description word: solution,0.15365
+description word: ready refresh,0.15354
+description word: lost,0.15353
+description word: layered,-0.15351
+description word: minutes charge,-0.15344
+description word: quickly,-0.1531
+description word: siri,-0.15309
+description word: color grey,-0.15299
+description word: stored,-0.15297
+description word: legs,0.15295
+description word: power supply,-0.15274
+description word: rack,0.15271
+description word: happen,0.15259
+description word: indicators,0.15256
+description word: cancelling,0.15255
+description word: noise cancelling,0.15255
+description word: item,-0.15254
+description word: dvd,-0.15242
+description word: daily activity,-0.15233
+description word: xs,-0.15222
+description word: steel blade,0.15211
+description word: fry,0.15187
+description word: powerful watts,0.15184
+description word: breeze,-0.15181
+description word: shake,-0.15179
+description word: specification,0.15169
+description word: services,0.15159
+description word: guidance highly,-0.15137
+description word: note note,0.1513
+description word: ohm,0.15121
+description word: socket,-0.15114
+description word: protector,-0.15107
+description word: ssd,-0.15105
+description word: clothes daily,-0.15096
+description word: use multi,-0.15096
+description word: used keeping,-0.15096
+description word: daily essentials,-0.15096
+description word: use quickly,-0.15096
+description word: cm easily,-0.15096
+description word: folds flat,-0.15096
+description word: flat home,-0.15096
+description word: folds open,-0.15096
+description word: storage use,-0.15096
+description word: set bags,-0.15096
+description word: foldable built,-0.15096
+description word: storage water,-0.1509
+description word: xsmax xr,0.1509
+description word: xsmax,0.1509
+description word: cup holder,-0.15082
+description word: better,-0.15079
+description word: tv oneplus,0.15065
+description word: batteries date,0.15047
+description word: box accessories,0.15047
+description word: warranty box,0.15047
+description word: accessories including,0.15047
+description word: including batteries,0.15047
+description word: device months,0.15047
+description word: filtration,0.1504
+description word: shockproof,0.15035
+description word: calling function,-0.15021
+description word: fine,-0.15018
+description word: dock,-0.15016
+description word: improved,-0.15013
+description word: time problem,-0.14992
+description word: serving,-0.14974
+description word: dust dirt,0.14968
+description word: offering,0.14956
+description word: carbon,-0.14955
+description word: ambidextrous,-0.14945
+description word: compatibility windows,0.14943
+description word: temperature degrees,0.14927
+description word: class,0.14918
+description word: pilling,0.14907
+description word: yoga,0.14897
+description word: water level,-0.14875
+description word: upto mbps,0.14865
+description word: coated,-0.14839
+description word: rom,-0.14837
+description word: powerful durable,0.14812
+description word: breathing,0.14794
+description word: aluminum alloy,0.14787
+description word: want,-0.14766
+description word: asap charge,-0.14758
+description word: asap,-0.14758
+description word: high speed,-0.14758
+description word: dog,0.14721
+description word: fidelity,0.14716
+category: Kitchen & Home Appliances,-0.14708
+description word: plated,0.147
+description word: inch aspect,-0.14686
+description word: transmission mbps,-0.1468
+description word: mm audio,-0.14664
+description word: webcam,0.14662
+description word: invoice easy,0.14657
+description word: connect set,-0.14654
+description word: multi function,-0.14637
+description word: warranty months,-0.14618
+description word: term,0.14613
+description word: long term,0.14613
+description word: spo blood,0.14593
+description word: prolong,0.14583
+description word: activate,0.14565
+description word: mp player,-0.14564
+description word: resolution hd,0.14564
+description word: switch,0.14533
+description word: pressure,0.14526
+description word: generic,-0.14526
+description word: smartwatch comes,0.14519
+description word: plus note,0.14496
+description word: cable charge,-0.14495
+description word: flexible,-0.1449
+description word: lcd hd,0.14486
+description word: brighter,-0.14484
+description word: iphone android,-0.14454
+description word: suitcase,-0.1445
+description word: minutes,0.1445
+description word: long cable,0.14417
+description word: watt motor,-0.14416
+description word: hd smart,0.14406
+description word: universe,0.14391
+description word: language universe,0.14391
+description word: language,0.14391
+description word: elastic,0.14389
+description word: use high,-0.14386
+description word: soleplate,-0.14376
+description word: offers,0.14372
+description word: material type,-0.14361
+description word: perfect meters,0.14356
+description word: includes unit,-0.14324
+description word: lap,-0.14322
+description word: high security,0.1432
+description word: high compatibility,0.1432
+description word: level designed,0.1432
+description word: security level,0.1432
+description word: screens,-0.14317
+description word: actual,0.14308
+description word: acrylonitrile,-0.14306
+description word: styrene,-0.14306
+description word: butadiene styrene,-0.14306
+description word: butadiene,-0.14306
+description word: acrylonitrile butadiene,-0.14306
+description word: stops,0.14288
+description word: history,0.14283
+description word: cool,0.14262
+description word: human,0.14259
+description word: mark,-0.14242
+description word: modes pick,-0.14235
+description word: money,0.14229
+description word: ro uv,-0.14224
+description word: push,-0.14209
+description word: core processor,0.1419
+description word: short circuits,0.14157
+description word: circuits,0.14157
+description word: truly,-0.14145
+description word: opening,0.14122
+description word: braided cable,0.14114
+description word: standby time,0.14113
+description word: maximum protection,0.14087
+description word: gone,-0.14077
+description word: tws earbuds,-0.14062
+description word: iphones,0.14062
+description word: tv box,-0.14062
+description word: auto cut,-0.14057
+description word: ring,0.14037
+description word: heater home,-0.14033
+description word: multifunction button,-0.14022
+description word: lined,0.13998
+description word: devices sound,0.13976
+description word: charge iphone,-0.13969
+description word: month battery,0.13953
+description word: overall,0.13952
+description word: assistant siri,-0.13952
+description word: mtrs,-0.13942
+description word: close,-0.1393
+description word: optimized,0.1392
+description word: mm mm,0.13919
+description word: checked,-0.13918
+description word: testing machine,-0.13918
+description word: testing,-0.13918
+description word: motion,0.13912
+description word: numebrs provide,0.1391
+description word: brightness,-0.13893
+description word: sediment filter,0.13887
+description word: line controls,-0.13877
+description word: milkshake,-0.1387
+description word: assembly,-0.13862
+description word: camping,-0.13862
+description word: mouse keyboard,0.13859
+description word: statement,-0.13856
+description word: inch th,0.13849
+description word: safer,-0.13834
+description word: blending,0.13823
+description word: comes table,-0.13803
+description word: groove holding,-0.13803
+description word: seamless,-0.13803
+description word: week,-0.13796
+description word: grams,-0.13796
+description word: microsoft,0.13789
+description word: rockerz,-0.13785
+description word: authentic,0.13778
+description word: high temperature,-0.13774
+description word: minerals water,0.13769
+description word: plugging,-0.1376
+description word: miracast supported,0.13759
+description word: tv apps,0.13759
+description word: youtube apple,0.13759
+description word: tangles,-0.1375
+description word: asus,0.13747
+description word: rate spo,0.1374
+description word: package,-0.13739
+description word: mac,-0.13722
+description word: smart controls,-0.1372
+description word: comes months,-0.13716
+description word: mp ultrawide,0.13715
+description word: dark mode,0.13715
+description word: mode operating,0.13715
+description word: glass resolution,0.13715
+description word: juicer cup,-0.13713
+description word: connecting,0.13707
+description word: instantly,-0.13699
+description word: receiver provided,0.13697
+description word: provided inside,0.13697
+description word: advantage,0.13678
+description word: operations,0.13667
+description word: video output,0.13645
+description word: superb,0.1364
+description word: percent,0.1364
+description word: hd video,0.13621
+description word: sync,-0.13606
+description word: video calls,-0.13589
+description word: hotkeys quick,0.13586
+description word: controlled smart,0.13586
+description word: picture mode,0.13586
+description word: dimming blue,0.13586
+description word: quick access,0.13586
+description word: storage bit,0.13586
+description word: light reduction,0.13586
+description word: youtube disney,0.13586
+description word: access netflix,0.13586
+description word: super brightness,0.13586
+description word: brightness micro,0.13586
+description word: hotstar picture,0.13586
+description word: processor display,0.13586
+description word: voice controlled,0.13586
+description word: eye protection,-0.13582
+description word: iphone ipad,0.13575
+description word: pairing required,0.13574
+description word: got,-0.13572
+description word: boltt ring,-0.13555
+description word: phone bluetooth,0.13553
+description word: suits,0.13552
+description word: canvas,0.13544
+description word: purse,-0.13537
+description word: cell,0.13533
+description word: focus,-0.13529
+description word: fun,-0.13518
+description word: walking,0.13514
+description word: systems,0.13509
+description word: detection,-0.13495
+description word: hepa filter,-0.13482
+description word: dirty,0.13464
+description word: sd hd,-0.13453
+description word: specially,0.13448
+description word: details,-0.13448
+description word: sizes ear,-0.13403
+description word: comfortable sizes,-0.13403
+description word: dust particles,-0.13399
+description word: battery fast,-0.13385
+description word: cms cms,-0.13374
+description word: classes,-0.13365
+description word: condition,-0.13337
+description word: external hard,-0.13329
+description word: correct,0.13311
+description word: movie,-0.13299
+description word: information contact,-0.13295
+description word: support,-0.13277
+description word: sync simultaneously,-0.13251
+description word: long hours,0.13231
+description word: sensitive,-0.13219
+description word: run,-0.13212
+description word: elegant design,-0.13203
+description word: balls,0.13188
+description word: shaving,-0.13184
+description word: catcher,-0.13184
+description word: shaving head,-0.13184
+description word: lint catcher,-0.13184
+description word: calling enable,-0.13178
+description word: foldable laptop,-0.13178
+description word: personal computer,0.13162
+description word: players,-0.13155
+description word: drawing,0.13155
+description word: juicer,-0.1312
+description word: ipad pro,0.13099
+description word: lint roller,-0.13095
+description word: slim lightweight,-0.13076
+description word: superior,0.13072
+description word: shape,0.1307
+description word: positioned,0.13068
+description word: accurate,0.13045
+description word: devices like,-0.13044
+description word: universe languages,0.13038
+description word: free live,0.13038
+description word: live channels,0.13038
+description word: max output,-0.13017
+description word: module date,0.13016
+description word: year lg,0.13016
+description word: concealed heating,-0.13013
+description word: wide colour,0.13
+description word: sewing machine,-0.12996
+description word: foldable,-0.12993
+description word: comes fast,-0.12992
+description word: black color,0.12986
+description word: innovative design,-0.12986
+description word: makes,-0.12986
+description word: video audio,0.12984
+description word: away,-0.12984
+description word: industry,-0.12974
+description word: smartphonetablet,0.12971
+description word: devices smartphonetablet,0.12971
+description word: burning,0.12968
+description word: hd refresh,-0.12961
+description word: smoothie,-0.1296
+description word: selfie stick,-0.12951
+description word: heat source,0.12934
+description word: ball,0.12917
+description word: usb adapter,-0.12913
+description word: strain relief,0.12871
+description word: manufacturer date,0.12864
+description word: customer care,-0.12862
+description word: don hesitate,0.12855
+description word: allows easy,0.12844
+description word: nd,-0.12842
+description word: water water,-0.12834
+description word: sewing,-0.12831
+description word: voice assistant,-0.12825
+description word: spill,0.12821
+description word: wpa psk,0.12819
+description word: flaunt,0.12818
+description word: frozen,0.12815
+description word: dial,0.12812
+description word: aa,-0.12807
+description word: recent calls,0.12803
+description word: calls directly,0.12803
+description word: calling watch,0.12803
+description word: smartwatch features,0.12803
+description word: phone contacts,0.12803
+description word: features dial,0.12803
+description word: access recent,0.12803
+description word: option access,0.12803
+description word: enables make,0.12803
+description word: pad option,0.12803
+description word: enable,-0.12796
+description word: devices smartphone,-0.12794
+description word: wall mount,0.12789
+description word: mi inch,-0.12779
+description word: led,-0.12767
+description word: quad,-0.1275
+description word: female,0.12742
+description word: hdr hdr,0.12722
+description word: iqoo,-0.12714
+description word: warranty friendly,0.12711
+description word: flat,-0.12705
+description word: warranty provided,0.12699
+description word: supply ac,0.12698
+description word: interference,0.12697
+description word: level safety,-0.12695
+description word: thermostat automatic,-0.12695
+description word: resolution refresh,0.12682
+description word: photos music,-0.12679
+description word: chocolate,0.12678
+description word: fan,0.12673
+description word: seven,0.12655
+description word: iphone xs,-0.12644
+description word: ethernet sound,0.12641
+description word: metres colour,0.1261
+description word: juices,0.12565
+description word: cooling,-0.12557
+description word: life cable,0.12548
+description word: bedroom,0.12545
+description word: battery operated,-0.12542
+description word: compliant usb,-0.12539
+description word: uhs,0.1251
+description word: comfortable grip,0.12508
+description word: compatible smartphones,0.12504
+description word: scrolling,-0.12496
+description word: file,0.12489
+description word: quick charging,-0.1247
+description word: ultra light,0.12454
+description word: hdr,0.12445
+description word: situation,-0.12441
+description word: removing,0.12434
+description word: cable meets,0.12421
+description word: waterproof rating,-0.12413
+description word: usb connector,-0.1241
+description word: men,-0.12399
+description word: ipod,-0.12394
+description word: games wrist,0.12391
+description word: track heart,0.12391
+description word: aesthetic,-0.12389
+description word: management,-0.12386
+description word: temperature,0.12383
+description word: multiple,0.12382
+description word: rugged,-0.12375
+description word: boosted,-0.12365
+description word: description,-0.12359
+description word: interior,-0.12357
+description word: blend,0.12353
+description word: alkaline,-0.12343
+description word: mah lithium,-0.12343
+description word: glove,0.12339
+description word: netflix,0.12334
+description word: dry grinding,-0.12333
+description word: gc,0.12318
+description word: includes,0.1231
+description word: process,0.12308
+description word: monitor blood,0.12305
+description word: cookware,-0.12301
+description word: use laptop,0.123
+description word: low latency,-0.12293
+description word: supported apps,0.1229
+description word: bar pressure,-0.12287
+description word: main,0.12284
+description word: mode parental,0.12275
+description word: parental lock,0.12275
+description word: love,-0.12274
+description word: high rise,0.12261
+description word: adaptor,-0.12247
+description word: hertz,-0.12236
+description word: shuts,0.12222
+description word: copper core,0.12207
+description word: voice search,0.12203
+description word: lithium polymer,-0.12201
+description word: bigger,0.12162
+description word: wecool,-0.12151
+description word: isi marked,0.12143
+description word: supports fast,0.12123
+description word: mediatek,-0.12121
+description word: look day,0.12116
+description word: pain,0.12113
+description word: periods,0.12111
+description word: copper,0.1211
+description word: gorilla,0.12104
+description word: health tracking,0.12101
+description word: stability,-0.12091
+description word: inside,-0.12091
+description word: durability adding,0.12086
+description word: adding bit,0.12086
+description word: tightly cord,0.12086
+description word: housing toughened,0.12086
+description word: bit flexibility,0.12086
+description word: lending,0.12086
+description word: cord lending,0.12086
+description word: cutter,-0.12073
+description word: laptop pc,-0.12049
+description word: intelligent frame,0.12021
+description word: frame stabilization,0.12021
+description word: stabilization engine,0.12021
+description word: intuitive,-0.12005
+description word: places,-0.11991
+description word: suited,0.11991
+description word: mouse usb,0.1199
+description word: smart health,0.11989
+description word: earphones,0.11989
+description word: sync usb,-0.11981
+description word: way want,-0.11981
+description word: battery wired,-0.11956
+description word: nano dedicated,-0.11956
+description word: box memory,-0.11956
+description word: storage dual,-0.11956
+description word: depth,0.11941
+description word: sheet,0.1194
+description word: pockets,0.1193
+description word: release,-0.11925
+description word: term use,0.11923
+description word: power,0.1192
+description word: bearing,0.11916
+description word: charge watch,-0.119
+description word: house,-0.11884
+description word: adjustable height,0.11877
+description word: port usb,0.11873
+description word: selfie,-0.11869
+description word: services information,-0.11866
+description word: year panel,-0.11866
+description word: gamma engine,-0.11866
+description word: oneplus connect,-0.11866
+description word: gamma,-0.11866
+description word: cable perfect,0.11857
+description word: tp,0.1185
+description word: tp link,0.1185
+description word: perfect travel,-0.11838
+description word: audio dts,0.11836
+description word: dual pairing,-0.11832
+description word: enhancement,-0.11814
+description word: grind,-0.11794
+description word: pixel resolution,-0.11785
+description word: interface usb,0.11781
+description word: debris,-0.11779
+description word: performance high,0.11774
+description word: neck,0.11755
+description word: type aluminium,-0.11749
+description word: mm connect,0.11748
+description word: sound quality,0.11741
+description word: try,-0.11715
+description word: insulation,0.11678
+description word: tv patchwall,0.11667
+description word: measure,0.11654
+description word: machine shipment,-0.11651
+description word: checked testing,-0.11651
+description word: operating windows,-0.11648
+description word: ready use,-0.11637
+description word: blade material,-0.11601
+description word: wipe,0.11596
+description word: switch button,0.1159
+description word: lint remover,0.11587
+description word: origin china,0.11574
+description word: needs,-0.11569
+description word: power input,-0.11539
+description word: tv stick,-0.11524
+description word: tablet laptop,-0.11524
+description word: pet,0.11499
+description word: risk,-0.11498
+description word: gel,-0.11484
+description word: sedentary,0.11484
+category: Networking Devices,-0.11484
+description word: bluetooth version,-0.11463
+description word: exactly,-0.11461
+description word: digital,0.11447
+description word: original charger,-0.11442
+description word: ips,-0.11437
+description word: gen,0.11429
+description word: tablet stand,0.11411
+description word: dynamic signal,0.11411
+description word: reduction degree,0.11411
+description word: sealed,-0.11393
+description word: platform,0.1139
+description word: dimensity,-0.11388
+description word: mediatek dimensity,-0.11388
+description word: stretch,-0.11374
+description word: anymore,0.11359
+description word: gas,-0.11356
+description word: bluetooth hdmi,0.11354
+description word: news,0.11353
+description word: website,0.11347
+description word: compatible windows,-0.11327
+description word: advanced optical,0.11322
+description word: cameras,0.1132
+description word: bank,-0.11295
+description word: wireless mouse,0.11293
+description word: efficiently,0.11284
+description word: wireless keyboard,-0.11282
+description word: iphones ipad,-0.11281
+description word: protection high,0.11274
+description word: kindly refer,0.11269
+description word: main unit,-0.11261
+description word: mp depth,-0.11258
+description word: cmm,0.11253
+description word: free operation,-0.11229
+description word: disclaimer,0.11229
+description word: twice,-0.11217
+description word: mimo technology,0.11215
+description word: kindly,-0.11185
+description word: iphone plus,-0.11182
+description word: delivery technology,-0.11171
+description word: vegetables,-0.1115
+description word: suction kpa,-0.11134
+description word: stylus pen,-0.11121
+description word: mode supported,0.1112
+description word: protocol,0.11119
+description word: heat protection,-0.11108
+description word: magic,0.11097
+description word: healthier,0.11094
+description word: miracast,0.11083
+description word: settings pair,-0.11072
+description word: function connect,-0.11072
+description word: bluetooth settings,-0.11072
+description word: spills,0.11072
+description word: google assistant,-0.11057
+description word: devices earc,0.11057
+description word: radio,-0.1105
+description word: touching,0.11049
+description word: tiny,0.11044
+description word: homes,-0.11039
+description word: portable design,0.1103
+description word: playtime,-0.11021
+description word: mp mp,0.11013
+description word: free metal,0.11012
+description word: stand inch,-0.11004
+description word: guided,-0.11004
+description word: monitor comes,-0.11004
+description word: cloud watchfaces,-0.11004
+description word: mindfulness,-0.11004
+description word: super responsive,-0.11004
+description word: mood outfit,-0.11004
+description word: guided breathing,-0.11004
+description word: comes premium,-0.11004
+description word: bold bright,-0.11004
+description word: rate blood,-0.11004
+description word: comes cloud,-0.11004
+description word: colleagues dial,-0.11004
+description word: comes guided,-0.11004
+description word: menu,-0.10976
+description word: patented,0.10962
+description word: material makes,0.10927
+description word: limited warranty,0.10918
+description word: watts includes,0.10907
+description word: main camera,0.10902
+description word: compatibility laptop,0.10895
+description word: child,0.10894
+description word: anti rust,-0.10894
+description word: cold,0.1089
+description word: pad air,-0.10884
+description word: pad pro,-0.10884
+description word: pad mini,-0.10884
+description word: ecosystem,0.1088
+description word: low power,-0.10879
+description word: mw,-0.10874
+description word: apps prime,0.10873
+description word: netflix disney,0.10873
+description word: send,0.10872
+description word: tf,-0.10867
+description word: monitors,0.10851
+description word: pocket,0.10829
+description word: technology supports,-0.10813
+description word: power saving,-0.1081
+description word: hose,-0.10805
+description word: power consumption,-0.10801
+description word: reduce,0.10785
+description word: contamination,0.10782
+description word: players usb,0.10779
+description word: buildings,0.10774
+description word: stick coating,-0.10764
+description word: strong suction,0.1075
+description word: original remote,0.10742
+description word: earphones extremely,-0.10729
+description word: extremely user,-0.10729
+description word: smoothies,0.10705
+description word: hard water,-0.10701
+description word: aroma,-0.1069
+description word: subsequent usage,-0.10676
+description word: usb charging,0.10648
+description word: search,0.10647
+description word: extend,0.1064
+description word: clock speed,-0.10636
+description word: screen size,-0.10621
+description word: broken,-0.10621
+description word: ro membrane,0.10598
+description word: length cm,0.10596
+description word: optional,0.1058
+description word: xbox xbox,0.10554
+description word: features google,0.10552
+description word: comfort long,0.10543
+description word: allm,-0.10538
+description word: personal,-0.10534
+description word: mouse built,0.10531
+description word: multiple sports,-0.10519
+description word: slow,-0.10511
+description word: dual standby,-0.105
+description word: nano dual,-0.105
+description word: chlorine,0.10495
+description word: microfiber,0.10493
+description word: tripod,-0.1049
+description word: integration universal,0.10487
+description word: setting note,0.1048
+description word: protection adjustable,0.1048
+description word: strap,-0.10476
+description word: bright,-0.10473
+description word: deal,0.10464
+description word: laptops,-0.1046
+description word: pro mini,-0.10444
+description word: earphone,-0.10427
+description word: modes track,0.1041
+description word: fi hdmi,0.10404
+description word: plastic body,-0.10385
+description word: clean surface,-0.10372
+description word: reducing,0.10371
+description word: fatigue,0.10364
+description word: rotating,-0.10363
+description word: centimeters inch,-0.1036
+description word: oled,-0.10359
+description word: video netflix,-0.10359
+description word: zone,0.10348
+description word: xp vista,-0.10341
+description word: milk,-0.1034
+description word: website tollfree,-0.10335
+description word: tollfree,-0.10335
+description word: tollfree numbers,-0.10335
+description word: tablets pc,0.10329
+description word: wattage voltage,-0.10312
+description word: area,-0.10308
+description word: cycle,-0.10306
+description word: plus iphone,0.10303
+description word: software,-0.10297
+description word: stand metal,-0.10296
+description word: visit brand,-0.10294
+description word: year additional,0.10284
+description word: inalsa,0.10281
+description word: surfaces,-0.1028
+description word: siri google,-0.10235
+description word: twin,0.10235
+description word: dual camera,0.10233
+description word: charging output,-0.10233
+description word: connects,0.10219
+description word: foods,-0.10213
+description word: stick nd,-0.1021
+description word: garments,-0.10181
+description word: replacement,-0.10174
+description word: peripherals bluetooth,-0.10169
+description word: winters,-0.10142
+description word: change depends,0.10138
+description word: chlorine free,0.10138
+description word: subject change,0.10138
+description word: elemental,0.10138
+description word: design notebook,0.10138
+description word: depends stock,0.10138
+description word: cover design,0.10138
+description word: elemental chlorine,0.10138
+description word: notebook consists,0.10138
+description word: classmate uses,0.10138
+description word: stock availability,0.10138
+description word: notebook subject,0.10138
+description word: folded,0.10134
+description word: hard drive,0.10108
+description word: need change,0.10108
+description word: led light,-0.10101
+description word: amps,-0.101
+description word: customer service,0.10092
+description word: clear audio,0.10082
+description word: body ratio,-0.1008
+description word: screen body,-0.1008
+description word: compatible remote,-0.10069
+description word: camera setup,0.10067
+description word: ear,0.1006
+description word: step count,-0.1005
+description word: scientific,-0.10046
+description word: receive,0.10029
+description word: comes large,-0.10028
+description word: screen protector,0.10021
+description word: db db,0.1002
+description word: reliable safe,-0.10013
+description word: supports mbps,-0.10013
+description word: mobiles,-0.09997
+description word: speed,0.09995
+description word: taking,0.09984
+description word: colour black,0.09977
+description word: favorite,-0.09969
+description word: gently remove,-0.09965
+description word: life easier,-0.09961
+description word: ve,-0.09957
+description word: moto plus,0.09949
+description word: choose,-0.09945
+description word: max current,0.09938
+description word: cable enhanced,0.09933
+description word: cord cable,0.09933
+description word: sure life,0.09933
+description word: enhanced significantly,0.09933
+description word: material make,0.09933
+description word: dts hd,0.09928
+description word: capacity litres,-0.09924
+description word: tasting,-0.09921
+description word: steamer,-0.09917
+description word: round,0.09916
+description word: padded,0.09908
+description word: impurities,0.09894
+description word: clean,-0.0988
+description word: high precision,0.09868
+description word: capacity litre,0.09857
+description word: easy setup,0.09852
+description word: cell phone,0.09852
+description word: wet grinding,-0.09843
+description word: based watch,0.09837
+description word: real,-0.09831
+description word: rate tracking,0.09829
+description word: status,0.09796
+description word: secure,0.09794
+description word: dust,0.09782
+description word: engine dynamic,0.09782
+description word: philips,0.09774
+description word: flash,-0.09749
+description word: usb fast,0.09737
+description word: usb power,0.09735
+description word: pro pro,-0.09732
+description word: display led,0.09728
+description word: website toll,-0.09726
+description word: rechargeable battery,-0.09726
+description word: wi fi,0.09725
+description word: wi,0.09725
+description word: handed,0.09713
+description word: replacement warranty,-0.09707
+description word: set box,-0.09693
+description word: fidelity speakers,0.09685
+description word: heavy,-0.09685
+description word: capable,-0.09683
+description word: length cable,0.09635
+description word: bring,0.09635
+description word: auto switch,-0.09622
+description word: suporting,0.09618
+description word: google chromecast,0.09618
+description word: chromecast suporting,0.09618
+description word: lock smart,0.09618
+description word: suporting apps,0.09618
+description word: okay google,0.09618
+description word: water tank,-0.09602
+description word: information years,0.09592
+description word: rapid charging,-0.09578
+description word: lite,-0.09575
+description word: space saving,0.09574
+description word: months manufacturer,-0.09574
+description word: ideal small,-0.09562
+description word: ceramic,-0.09562
+description word: compact design,0.09555
+description word: attachments,-0.09554
+description word: easy operate,0.0954
+description word: speed ghz,-0.09539
+description word: date,0.09538
+description word: music answer,-0.09526
+description word: tape,0.09522
+description word: sync function,0.09516
+description word: pets,0.09516
+description word: charging powering,0.09504
+description word: data photos,0.09504
+description word: devices syncing,0.09504
+description word: blue ray,0.09499
+description word: box blue,0.09499
+description word: mm,-0.0947
+description word: using,-0.09467
+description word: design bear,0.09448
+description word: bear,0.09448
+description word: relief design,0.09448
+description word: special strain,0.09448
+description word: htc,0.09437
+description word: plus se,0.09424
+description word: power delivery,-0.09419
+description word: watt power,-0.09416
+description word: offers playback,0.09413
+description word: packing,0.0941
+description word: heating needs,0.09403
+description word: filled,-0.09394
+description word: impedance sensitivity,0.09379
+description word: delivered contact,-0.09375
+description word: suitable gifting,0.09373
+description word: gifting diwali,0.09373
+description word: diwali special,0.09373
+description word: special occasions,0.09373
+description word: diwali,0.09373
+description word: gifting,0.09373
+description word: bed table,-0.09362
+description word: sync phone,0.09356
+description word: multiple devices,0.09344
+description word: cable connects,0.09342
+description word: warranty device,0.0934
+description word: phone mount,0.09321
+description word: bluetooth sound,-0.09302
+description word: robot,0.093
+description word: inch ipad,0.093
+description word: output current,-0.09292
+description word: functions,0.0928
+description word: picture quality,0.09271
+description word: galaxy,-0.09254
+description word: demo arranged,-0.09252
+description word: watch,-0.09248
+description word: boult,0.09243
+description word: star,-0.0924
+description word: damaged,0.09234
+description word: nutri,-0.09233
+description word: charging build,0.09232
+description word: output monitor,0.09232
+description word: monitor connection,0.09232
+description word: original wall,0.09232
+description word: bends,-0.09224
+description word: lock,-0.09219
+description word: min,-0.09211
+description word: tangle free,0.0921
+description word: monitor heart,-0.09198
+description word: particles,0.09196
+description word: cushion,0.09192
+description word: note support,0.0919
+description word: convenience,-0.0918
+description word: best class,0.09175
+description word: earbuds,-0.09167
+description word: motor overload,-0.09164
+description word: certified,-0.0915
+description word: steel body,0.0915
+description word: takes hours,-0.0915
+description word: xr xs,0.0914
+description word: included components,0.09133
+description word: traditional,0.09133
+description word: installation wall,-0.09123
+description word: larger,-0.09119
+description word: wall,0.09113
+description word: fabrics,0.09108
+description word: information,-0.09105
+description word: portrait mode,0.09102
+description word: data transmission,0.09091
+description word: usb connection,-0.09091
+description word: queries,-0.09088
+description word: line,0.09082
+description word: demo,-0.09081
+description word: sweatproof,0.0907
+description word: don,0.09047
+description word: origin india,0.09032
+description word: bend,0.0903
+description word: small size,-0.09024
+description word: ipx,0.09012
+description word: hotstar youtube,0.09
+description word: include,0.08997
+description word: pro inch,0.08992
+description word: mouse comes,0.08991
+description word: player,-0.08973
+description word: sonyliv,0.08972
+description word: nano ipod,0.08965
+description word: carried,0.08953
+description word: pouring,-0.08945
+description word: dimming,0.08943
+description word: blu ray,0.08935
+description word: tx,-0.0891
+description word: jar litre,-0.08903
+description word: usb charger,-0.08903
+description word: winter,-0.08892
+description word: supports amps,-0.08889
+description word: brand new,0.08871
+description word: water purifier,0.08868
+description word: snapdragon comes,-0.0886
+description word: comes octa,-0.0886
+description word: color contrast,-0.0886
+description word: display provides,-0.0886
+description word: touch response,-0.0886
+description word: usb port,-0.08853
+description word: scene,0.08853
+description word: certification,0.08838
+description word: fitness,0.08835
+description word: subject notebook,-0.08834
+description word: construction,-0.08773
+description word: heat resistant,-0.0876
+description word: pixel galaxy,0.08756
+description word: connector slightly,0.08756
+description word: lightning micro,0.08756
+description word: does matter,0.08756
+description word: height standard,0.08756
+description word: half width,0.08756
+description word: port half,0.08756
+description word: usb compliant,0.08756
+description word: compared lightning,0.08756
+description word: width height,0.08756
+description word: slightly,0.08756
+description word: reversible design,0.08756
+description word: larger compared,0.08756
+description word: speed power,0.08756
+description word: slightly larger,0.08756
+description word: macos,0.08731
+description word: purpose,-0.08707
+description word: leak,0.08691
+description word: amoled display,0.0869
+description word: tilt,-0.08688
+description word: user,-0.08686
+description word: upholstery,0.08683
+description word: xs max,-0.08682
+description word: automatic shut,-0.08681
+description word: hdmi compatible,-0.08677
+description word: study,-0.08676
+description word: contact brand,0.08656
+description word: easy use,-0.08654
+description word: water sweat,-0.08648
+description word: results time,0.08646
+description word: pipe,0.08645
+description word: used tds,0.08628
+description word: millimeters,0.08622
+description word: millimeters water,0.08622
+description word: vivid,0.08618
+description word: bank durability,0.08592
+description word: flexibility high,0.08592
+description word: durability durable,0.08592
+description word: lending superior,0.08592
+description word: wake,-0.08586
+description word: gaming consoles,0.08584
+description word: video hotstar,0.08579
+description word: desired,0.08578
+description word: cord material,-0.08543
+description word: mb mbps,0.08536
+description word: reach mb,0.08536
+description word: speed reach,0.08536
+description word: usb supports,0.08536
+description word: power ensured,0.08536
+description word: speed safe,0.08536
+description word: force,0.08534
+description word: cordless,0.08533
+description word: microphone smartwatch,0.08532
+description word: selfie camera,0.0853
+description word: mic speaker,0.08522
+description word: ultra note,0.0852
+description word: mini mini,0.08519
+description word: protection device,-0.08514
+description word: standard,-0.08499
+description word: push button,0.08481
+description word: dot,0.08477
+description word: boils water,-0.08477
+description word: fan speed,0.08453
+description word: hdmi male,-0.08434
+description word: dolby audio,0.0843
+description word: stylus,-0.08424
+description word: google auto,0.08422
+description word: gorilla glass,-0.08409
+description word: aluminum housing,0.08409
+description word: features built,-0.08396
+description word: mah rechargeable,-0.08394
+description word: professional,0.08391
+description word: youtube prime,0.08386
+description word: tf card,-0.08376
+description word: date purchase,-0.08355
+description word: silicon,-0.08348
+description word: qualcomm,-0.08321
+description word: balance,0.083
+description word: channels,0.08284
+description word: aaa batteries,-0.08282
+description word: usb plug,-0.08281
+description word: acoustics,-0.08273
+description word: rooms plastic,0.0824
+description word: portability rooms,0.0824
+description word: eliminates,-0.08234
+description word: anti interference,0.08233
+description word: flexible design,-0.08233
+description word: display bezel,-0.08229
+description word: experience true,0.08227
+description word: scores,-0.08226
+description word: baby food,-0.08214
+description word: ends aware,0.08207
+description word: aware usb,0.08207
+description word: galaxy ultra,0.08207
+description word: charger view,0.08207
+description word: view product,0.08207
+description word: description details,0.08207
+description word: gb rom,-0.08201
+description word: plating,0.08189
+description word: songs,-0.08181
+description word: assistance,0.08173
+description word: save,0.08164
+description word: search free,0.08128
+description word: bluetooth ethernet,0.08128
+description word: minimum,0.08128
+description word: contact customer,0.08113
+description word: background,0.0811
+description word: long cord,0.08107
+description word: thread,0.08107
+description word: later,0.08097
+description word: oils,0.08078
+description word: curtains,0.08047
+description word: command,0.08046
+description word: blender,0.08045
+description word: boat signature,-0.08042
+description word: look,-0.0802
+description word: face,0.08017
+description word: engine warranty,0.08005
+description word: upgraded,0.07995
+description word: ensure,0.07975
+description word: control ip,0.07966
+description word: audio smart,-0.07956
+description word: buying,0.07938
+description word: inch laptop,-0.07904
+description word: cycles,0.07899
+description word: ufs,-0.07892
+description word: rate hertz,-0.07879
+description word: max xr,-0.07869
+description word: type enabled,0.07861
+description word: th gen,-0.07859
+description word: plus plus,0.07846
+description word: wide compatibility,0.07845
+description word: sharper,-0.07834
+description word: tackle,-0.07825
+description word: ones,-0.07821
+description word: music control,0.07814
+description word: ears,-0.07814
+description word: movie music,0.07798
+description word: music standard,0.07798
+description word: modes movie,0.07798
+description word: gamut intelligent,0.07798
+description word: google certified,0.07798
+description word: charger cable,0.07773
+description word: compact portable,0.07765
+description word: youtube,-0.07759
+description word: charge sync,0.07753
+description word: users,0.0775
+description word: led display,0.07746
+description word: foot,0.07745
+description word: setup mp,-0.07742
+description word: portrait,0.07741
+description word: vertically horizontally,0.07718
+description word: glass screen,0.07715
+description word: sides,0.07707
+description word: blender jar,0.07694
+description word: fast heating,-0.07681
+description word: storage capacity,-0.07676
+description word: noise level,0.0767
+description word: membrane choking,0.07668
+description word: long power,0.07658
+description word: purifier,0.07638
+description word: bluetooth usb,-0.07628
+description word: jar liters,-0.07604
+description word: product power,0.07603
+description word: flip,-0.07601
+description word: assured,-0.07596
+description word: calling experience,0.07591
+description word: psk wpa,0.07571
+description word: wep wpa,0.07571
+description word: wep,0.07571
+description word: driver,0.07564
+description word: os later,-0.07552
+description word: timer,-0.07548
+description word: lamp,0.07541
+description word: easy storage,-0.0753
+description word: valve,0.07527
+description word: active,0.07524
+description word: features android,-0.07512
+description word: output powerful,0.07503
+description word: starts,0.07503
+description word: drives usb,0.07484
+description word: outlet,-0.07481
+description word: battery gives,0.07475
+description word: best,-0.07468
+description word: colours memc,-0.0746
+description word: passive,-0.07441
+description word: high grade,0.07424
+description word: pd cable,-0.07415
+description word: definition,-0.07407
+description word: high definition,-0.07407
+description word: steps,-0.07385
+description word: charge data,0.07384
+description word: mood,0.07382
+description word: numbers,-0.07353
+description word: cradle,0.07328
+description word: play pause,-0.07322
+description word: easy grip,0.07302
+description word: virtually,-0.07293
+description word: audio,0.07291
+description word: overload protection,-0.07288
+description word: db frequency,0.07275
+description word: net,-0.07269
+description word: warranty information,0.07265
+description word: detailed,0.07243
+description word: charger charge,0.07226
+description word: addition,-0.07226
+description word: perform,0.07225
+description word: extreme,-0.07218
+description word: roast,0.07215
+description word: use just,0.072
+description word: notebooks,-0.07194
+description word: furniture,-0.07192
+description word: leds,0.0719
+description word: metal grill,0.07176
+description word: zoom,0.07161
+description word: carries,0.07161
+description word: profile,-0.07154
+description word: plugs,-0.07141
+description word: read,0.07131
+description word: fe,0.07129
+description word: resolution ultra,-0.07102
+description word: wireless earbuds,-0.07067
+description word: stays,0.0705
+description word: indicates,0.07049
+description word: performing,-0.07043
+description word: beater,0.07039
+description word: seamlessly,-0.07037
+description word: groove,-0.07037
+description word: sizes,-0.07023
+description word: lap desk,-0.07015
+description word: fast data,0.07006
+description word: button controls,-0.07006
+description word: easily remove,-0.07005
+description word: filters,0.07004
+description word: usb wall,-0.06993
+description word: cursor,-0.06989
+description word: dimensions mm,-0.0698
+description word: internal storage,-0.06973
+description word: matching,0.06958
+description word: drinking,-0.06956
+description word: description provided,-0.06934
+description word: ahs team,0.06929
+description word: ahs,0.06929
+description word: arranged ahs,0.06929
+description word: comes year,0.06922
+description word: accurately,-0.06903
+description word: android,-0.06894
+description word: comfortably hand,-0.0689
+description word: supervooc,0.06886
+description word: requirement,0.06883
+description word: signal loss,-0.06882
+description word: breakfast,0.06869
+description word: second,-0.06862
+description word: looks,0.06855
+description word: crystal,-0.06844
+description word: tough,0.0684
+description word: dual ports,0.06835
+description word: major,0.06825
+description word: new batteries,0.06802
+description word: days standby,-0.06801
+description word: motor double,0.06796
+description word: video disney,0.06791
+description word: charging time,0.0679
+description word: contact,0.06778
+description word: rechargeable,-0.06768
+description word: home car,-0.06757
+description word: queries contact,0.06722
+description word: just like,-0.06717
+description word: ghz mbps,0.06713
+description word: required,-0.06679
+description word: phone notifications,0.06673
+description word: tones,-0.06654
+description word: current power,-0.06646
+description word: product dimensions,-0.06642
+description word: engine,0.0664
+description word: fixed,0.06631
+description word: pack,0.06629
+description word: manufacturer warranty,-0.06621
+description word: swipes,0.06616
+description word: comfortable experience,0.06602
+description word: element copper,0.06599
+description word: outfit,-0.06577
+description word: tap,0.06563
+description word: screen,-0.06563
+description word: premium,0.06551
+description word: dth set,0.06545
+description word: connector type,-0.06536
+description word: party,0.06533
+description word: attachment,-0.06532
+description word: user experience,-0.06526
+description word: colleagues,-0.06519
+description word: watts output,0.0651
+description word: phone charger,0.0651
+description word: overload,-0.06499
+description word: length optimized,-0.06485
+description word: warm hot,0.06478
+description word: hertz connectivity,0.06471
+description word: requirements,0.06449
+description word: hdmi ports,-0.06446
+description word: year standard,0.0643
+description word: auto shut,-0.06428
+description word: smell,-0.06425
+description word: support fast,-0.06423
+description word: search google,0.06415
+description word: borewell,-0.06411
+description word: ui,0.06409
+description word: seal,0.06408
+description word: grey,0.06388
+description word: scratch resistant,0.06384
+description word: seconds durable,0.06374
+description word: does,-0.06369
+description word: amazing,-0.06368
+description word: new,-0.06363
+description word: beans,-0.06362
+description word: roller,-0.06361
+description word: host device,0.06356
+description word: hesitate contact,-0.06349
+description word: save upto,-0.0634
+description word: view,0.06333
+description word: bending tests,0.06333
+description word: encryption,-0.06325
+description word: panel provided,0.0631
+description word: attached,0.06304
+description word: chromebook,-0.06299
+description word: mobile platform,-0.06291
+description word: wood,0.0629
+description word: flexible silicone,0.06285
+description word: output dolby,0.06258
+description word: delivery cmm,-0.06241
+description word: comfortably,0.062
+description word: metal casing,-0.06199
+description word: easily foldable,-0.06186
+description word: connectivity technology,0.06184
+description word: mat,0.06172
+description word: indication,0.06154
+description word: macbook chromebook,-0.06149
+description word: milkshakes,-0.06133
+description word: giving good,0.06128
+description word: connections,0.0612
+description word: power source,0.06117
+description word: increased,-0.06115
+description word: cursor control,0.06113
+description word: wide variety,-0.061
+description word: hot chocolate,-0.06097
+description word: know,-0.06095
+description word: formation,0.06092
+description word: anti,0.06085
+description word: everyday,0.06082
+description word: quad core,0.06074
+description word: impedance,0.06065
+description word: data,-0.06065
+description word: clothes home,-0.06052
+description word: wait,0.06051
+description word: comes real,0.06049
+description word: health,-0.0604
+description word: port charge,-0.06038
+description word: visio world,0.06034
+description word: visio,0.06034
+description word: flexibly,-0.06028
+description word: degrees,0.06022
+description word: hooks,-0.06015
+description word: decoding,0.06014
+description word: enables,0.06001
+description word: tubes,0.05967
+description word: ordinary,0.05962
+description word: ink,0.0596
+description word: long battery,-0.05954
+description word: friends,-0.05945
+description word: spun,0.05944
+description word: sound watts,0.0594
+description word: upgrade,-0.05936
+description word: travel,0.05924
+description word: built wi,0.05919
+description word: compatible compatible,-0.05903
+description word: electrical,-0.05902
+description word: supply,-0.05897
+description word: receive calls,0.05896
+description word: amps power,-0.05886
+description word: speakers gaming,0.05872
+description word: ray speakers,0.05872
+description word: faster speed,-0.05871
+description word: capacitive,-0.05855
+description word: capacitive touch,-0.05855
+description word: switching,-0.05844
+description word: use product,0.05839
+description word: design offers,0.05835
+description word: mind featuring,-0.05829
+description word: instant water,-0.05811
+description word: wall charger,0.05804
+description word: ipad,0.05802
+description word: serve,-0.05796
+description word: million colours,0.05786
+description word: powering,-0.05784
+description word: lcd writing,-0.05768
+description word: tabletop,0.05754
+category: Electronics,0.05733
+description word: stay ahead,-0.05733
+description word: waste,-0.05704
+description word: suitable sweaters,0.0569
+description word: tb,0.05686
+description word: invoice,0.05684
+description word: powered,-0.05673
+description word: screenbuttons,0.05666
+description word: provided manufacturer,0.05664
+description word: device scratches,0.05662
+description word: smell run,-0.05655
+description word: experience burning,-0.05655
+description word: worry experience,-0.05655
+description word: circuit,-0.05648
+description word: soft cover,-0.05635
+description word: cover mm,-0.05635
+description word: binding soft,-0.05635
+description word: spiral binding,-0.05635
+description word: pages spiral,-0.05635
+description word: latest,-0.05633
+description word: adapter supports,-0.05625
+description word: video streaming,-0.05614
+description word: supports data,-0.05613
+description word: time hours,0.05609
+description word: camera degree,0.05609
+description word: comfort home,-0.05572
+description word: optimized easy,-0.05572
+description word: use comfort,-0.05572
+description word: billion,-0.05571
+description word: pixels,0.05569
+description word: acer,0.05546
+description word: charging data,-0.05529
+description word: blu,0.05518
+description word: clearly,-0.055
+description word: se,-0.05499
+description word: ghz wireless,0.05499
+description word: closed,-0.0549
+description word: keeps,0.05489
+description word: alert,-0.05475
+description word: spot,-0.05462
+description word: product description,0.05445
+description word: mode smart,0.05444
+description word: gently,-0.05433
+description word: airtel,-0.05416
+description word: comfort customized,0.05413
+description word: wide,-0.05405
+description word: depth meters,-0.05403
+description word: resistance depth,-0.05403
+description word: link,0.05403
+description word: additional features,-0.05402
+description word: charger comes,-0.054
+description word: sturdy metal,0.054
+description word: sticky,-0.05399
+description word: sensing,0.05392
+description word: induction,-0.05388
+description word: travel friendly,-0.05382
+description word: compatibility usb,-0.0536
+description word: hours year,-0.05353
+description word: coffee maker,-0.05346
+description word: vary,0.05343
+description word: wattage watts,-0.05336
+description word: expandable gb,-0.05297
+description word: seller,-0.05295
+description word: plug usb,-0.05294
+description word: storing,-0.0527
+description word: engineering,0.05248
+description word: cups,0.05246
+description word: function multiple,0.05239
+description word: need usb,0.05232
+description word: mute,-0.05228
+description word: kids mode,-0.052
+description word: handling,0.05183
+description word: grips,0.05176
+description word: adjustable thermostat,0.05169
+description word: type downrod,0.05158
+description word: downrod mount,0.05158
+description word: downrod,0.05158
+description word: netflix prime,-0.05153
+description word: housing,0.05145
+description word: sync charge,-0.05144
+description word: bis,-0.05144
+description word: charging support,0.0514
+description word: burning smell,0.05134
+description word: netflix youtube,-0.05127
+description word: workouts,0.05117
+description word: safe easy,0.0511
+description word: charges,-0.05103
+description word: reduction,0.05096
+description word: box blu,0.05086
+description word: terms,-0.05051
+description word: laptop macbook,-0.05042
+description word: speakers dolby,-0.05029
+description word: emark smart,-0.05029
+description word: controller type,0.05023
+description word: time,-0.05014
+description word: performs,-0.05012
+description word: length meter,-0.05005
+description word: fitness sports,0.04996
+description word: kodak,0.04996
+description word: device date,0.04987
+description word: adjustment,-0.04968
+description word: wireless range,0.04966
+description word: power cable,0.04961
+description word: thickness,-0.04957
+description word: cable means,0.04949
+description word: note purchase,0.04949
+description word: means usb,0.04949
+description word: purchase usb,0.04949
+description word: pdif,0.04947
+description word: controller,-0.0494
+description word: accidentally,-0.04899
+description word: regular,0.04899
+description word: looking,-0.04893
+description word: giving,0.04886
+description word: cricket,-0.04845
+description word: abs material,-0.04842
+description word: tabs,0.04838
+description word: team information,0.04833
+description word: music camera,0.04829
+description word: holding,-0.04824
+description word: braided type,0.04818
+description word: gen tv,-0.04812
+description word: tv cube,-0.04812
+description word: cube,-0.04812
+description word: parental,0.04798
+description word: paper notebook,0.04782
+description word: modes,0.0478
+description word: provides,-0.04756
+description word: pd qc,-0.04748
+description word: china,0.04725
+description word: macbook pro,-0.0472
+description word: absolutely,-0.04713
+description word: swivel,-0.04706
+description word: lightning cable,-0.04706
+description word: subject hassle,-0.04698
+description word: free note,-0.04698
+description word: uses elemental,-0.04698
+description word: chipset,0.04697
+description word: speed transfer,-0.04686
+description word: reversible,-0.04683
+description word: screws,-0.04681
+description word: case cover,0.04672
+description word: time days,0.04671
+description word: water source,-0.04668
+description word: straight,-0.04663
+description word: remote hotkeys,-0.04657
+description word: distribution,-0.04653
+description word: outside,-0.04641
+description word: ambient,0.04631
+description word: extra tough,-0.0463
+description word: texture,-0.04587
+description word: fast charging,-0.04585
+description word: big,0.04577
+description word: simply,-0.04574
+description word: nd gen,-0.0456
+description word: magnetic charger,0.04559
+"category: Home Theater, TV & Video",-0.04549
+description word: connected devices,-0.04547
+description word: cool phone,0.04545
+description word: cooling solution,0.04545
+description word: effectively cool,0.04545
+description word: optimal cooling,0.04545
+description word: equipped mp,0.04545
+description word: adapt optimal,0.04545
+description word: solution effectively,0.04545
+description word: liquid cooling,0.04545
+description word: sense heat,0.04545
+description word: sweat resistance,0.04541
+description word: corded,-0.0454
+description word: chop,0.04527
+description word: minimalist,0.04509
+description word: effective,0.0449
+description word: covers,0.04489
+description word: lighting,-0.04486
+description word: papers,0.04485
+description word: write,-0.04483
+description word: rotation,-0.04481
+description word: max plus,0.04468
+description word: fruits,-0.04452
+description word: grinder st,0.04447
+description word: cooktop,-0.04444
+description word: customized,0.04444
+description word: maximum charging,0.04442
+description word: guarantee card,0.04441
+description word: ipx water,-0.0443
+description word: home screen,-0.04427
+description word: mobile devices,0.04424
+description word: tv features,0.04412
+description word: type connectivity,-0.0441
+description word: scale,-0.04398
+description word: highly durable,0.04387
+description word: foil,-0.04379
+category: Home Audio,-0.04376
+description word: cable allows,-0.04367
+description word: male cable,-0.04367
+description word: design allows,-0.04365
+description word: rated power,0.04364
+description word: bluetooth calling,0.04363
+description word: real time,-0.04361
+description word: ipod nano,0.0436
+description word: read speed,0.04352
+description word: compatibility list,0.0434
+description word: safely,-0.04319
+description word: xr iphone,0.04318
+description word: goes,-0.04316
+description word: bend plugging,0.04313
+description word: directly,0.04312
+description word: water tap,-0.043
+description word: quick heating,0.04296
+description word: wattage capacity,0.04292
+description word: mp macro,0.04276
+description word: manufactured,-0.04273
+description word: toll,0.04272
+description word: having,-0.04271
+description word: loop,-0.0427
+description word: lift,0.04246
+description word: calling smartwatch,0.04244
+description word: ports connect,0.04236
+description word: transfer rate,0.0423
+description word: fly,0.04214
+description word: year comprehensive,-0.04211
+description word: adopts,-0.04204
+description word: hub,-0.04173
+description word: sponge,-0.04166
+description word: components smartwatch,-0.04158
+description word: pro gen,-0.04148
+description word: imported generic,0.04137
+description word: guarantees,-0.04133
+description word: macbook air,0.0412
+description word: reliability,-0.04114
+description word: emark,-0.041
+description word: right wrist,-0.04094
+description word: usage ideal,0.04093
+description word: xl samsung,0.0407
+description word: display nits,-0.04063
+description word: fitness tracking,-0.04051
+description word: longer usage,0.04049
+description word: male,-0.04047
+description word: user manual,0.04029
+description word: print,0.04028
+description word: self,0.04019
+description word: meet different,0.04015
+description word: touch display,0.04015
+description word: tab,0.04014
+description word: environmental noise,0.04011
+description word: helio,-0.04001
+description word: way,-0.03986
+description word: ultra hd,-0.03972
+description word: printing,-0.0395
+description word: pins,-0.03946
+description word: metals,-0.03927
+description word: heavy metals,-0.03927
+description word: evenly,0.03912
+description word: pressure release,-0.03909
+description word: release valve,-0.03909
+description word: fully compatible,0.0389
+description word: camera mp,-0.03887
+description word: posture,0.03868
+description word: monitor sedentary,0.03868
+description word: drinking water,-0.03856
+description word: bluetooth,-0.03856
+description word: sleek stylish,0.03855
+description word: okay,0.03823
+description word: super speed,0.03821
+description word: shaft,0.03819
+description word: mins,-0.03814
+description word: compatible iphone,0.03812
+description word: rooms warranty,0.03799
+description word: screen flawless,0.03799
+description word: flawless picture,0.03799
+description word: bright rooms,0.03799
+description word: quality bright,0.03799
+description word: seen,-0.03797
+description word: backup,0.03795
+description word: bubble free,-0.03788
+description word: magnesium,-0.03787
+description word: typing,0.03771
+description word: finish body,0.03759
+description word: revolution,0.03747
+description word: high fidelity,0.03721
+description word: gaming console,-0.03719
+description word: console usb,-0.03719
+description word: console,-0.03719
+description word: noise cancellation,0.03707
+description word: cancellation,0.03707
+description word: taste,-0.03706
+description word: blood,0.03703
+description word: charging technology,-0.03696
+description word: improves,0.03693
+description word: efficiency,0.03689
+description word: years warranty,0.03688
+description word: cycling,0.03672
+description word: feels,0.03671
+description word: functionality,-0.03659
+description word: ports,0.03659
+description word: high quality,-0.03651
+description word: support visit,0.0365
+description word: smart features,-0.03639
+description word: heating power,-0.03636
+description word: protecting,0.03635
+description word: hdmi,-0.03632
+description word: hr spo,-0.03619
+description word: featuring,-0.03606
+description word: insert new,-0.03575
+description word: toll free,-0.03567
+description word: amber,0.03566
+description word: spo,-0.03556
+description word: non toxic,-0.0355
+description word: toxic,-0.0355
+description word: psk,0.0354
+description word: easy access,-0.03532
+description word: operating,0.03528
+description word: listen,-0.03528
+description word: sound modes,0.03519
+description word: angle connectivity,0.03518
+description word: fluff remover,0.03504
+description word: use new,-0.03476
+description word: flipping,-0.03471
+description word: cable quick,-0.03465
+description word: installation easy,-0.03456
+description word: laptop computer,0.03452
+description word: amp,-0.03446
+description word: motor quick,0.03441
+description word: wand,0.03423
+description word: friendly durable,-0.03419
+description word: noise reduction,-0.0341
+description word: handles easy,-0.03398
+description word: recent,-0.03394
+description word: super fast,0.03379
+description word: android ui,-0.03371
+description word: crush,-0.03355
+description word: mimo,0.03352
+description word: familiar,-0.0333
+description word: total,-0.03329
+description word: speed compatible,-0.03315
+description word: faces choose,0.03314
+description word: hertz degree,-0.03311
+description word: spun filter,0.03296
+description word: viewing angle,0.03289
+description word: rise,0.0327
+description word: make receive,0.03269
+description word: devices dual,0.03268
+description word: engineered,0.03266
+description word: mild,0.03252
+description word: sleek design,-0.03251
+description word: rca,-0.03248
+description word: pattern,-0.03244
+description word: usb cable,0.03221
+description word: helio octa,0.03215
+description word: mdf,-0.03199
+description word: loaded,-0.03193
+description word: protect cables,0.03161
+description word: mounting demo,-0.03158
+description word: ipad mini,-0.03158
+description word: reader,0.03158
+description word: qc output,-0.03153
+description word: abs plastic,-0.03146
+description word: carry handle,-0.03146
+description word: room heater,-0.03123
+description word: easily insert,-0.03116
+description word: detachable,-0.03105
+description word: active copper,-0.03105
+description word: sleep monitor,0.03102
+description word: earc,0.03093
+description word: microsd card,-0.03082
+description word: shaver,0.03065
+description word: virtual,0.03058
+description word: removable,-0.03056
+description word: compared,-0.03039
+description word: thanks,0.03027
+description word: strainer,0.03015
+description word: isolating,-0.0301
+description word: screen touch,-0.03005
+description word: product,-0.02989
+description word: bathroom kitchen,-0.02984
+description word: wide range,-0.02984
+description word: devices bluetooth,0.02981
+description word: source,0.02976
+description word: hr,0.02972
+description word: shackle,-0.02957
+description word: pvc outer,-0.02938
+description word: won,-0.02918
+description word: suitable water,0.02902
+description word: apps netflix,0.02892
+description word: small medium,-0.02883
+description word: mirroring,-0.02879
+description word: abs,0.02874
+description word: speedy,-0.02874
+description word: customer,0.02872
+description word: walking running,-0.02855
+description word: devices mm,0.028
+description word: knob,-0.02729
+description word: design easily,0.02727
+description word: check,0.02726
+description word: charge devices,-0.02723
+description word: chromebook pixel,0.0272
+description word: resistance,-0.0272
+description word: resolution display,-0.02715
+description word: personalized,-0.02705
+description word: personalized comfort,-0.02705
+description word: convenient carry,0.0268
+description word: phones tablets,-0.02672
+description word: garments cut,-0.02665
+description word: accidentally touching,-0.02665
+description word: shaver foil,-0.02665
+description word: steel,-0.02662
+description word: office,0.0266
+description word: lag,-0.0265
+description word: require,0.02644
+description word: charge device,-0.02642
+description word: power bank,-0.02637
+description word: stitch,0.02636
+description word: item type,0.02635
+description word: fingerprint,0.02626
+description word: question,0.02626
+description word: revolution jars,-0.02624
+description word: product support,0.0261
+description word: hold,0.02604
+description word: faucet,0.026
+description word: comfort,0.026
+description word: availability,-0.02591
+description word: mode,0.02588
+description word: uninterrupted,-0.02582
+description word: mentioned invoice,0.02576
+description word: details mentioned,0.02576
+description word: seller details,0.02576
+description word: product model,0.02576
+description word: model seller,0.02576
+description word: preset,0.02569
+description word: ok google,-0.02568
+description word: ok,-0.02568
+description word: sculpted,0.02558
+description word: blood oxygen,-0.02551
+description word: copper wire,0.02551
+description word: conductors,0.0255
+description word: enclosure,0.02548
+description word: piece,0.02536
+description word: neon,-0.0253
+description word: backward,0.02519
+description word: social media,0.02502
+description word: immediately,0.02496
+description word: display features,0.02462
+description word: heaters dependable,-0.02453
+description word: come year,-0.02453
+description word: dependable come,-0.02453
+description word: safe room,-0.02453
+description word: brands,0.02411
+description word: smart notifications,-0.02385
+description word: activity,0.0238
+description word: warranty card,0.02376
+description word: selection knob,0.02366
+description word: transport,-0.02366
+description word: tank capacity,-0.02365
+description word: moderate,-0.02364
+description word: fabric shaver,-0.02335
+description word: bis certified,0.0233
+description word: stands,-0.02308
+description word: rated voltage,0.02299
+description word: sensitivity db,0.02293
+description word: matches,-0.02281
+description word: stuff,-0.0228
+description word: easy carry,-0.02271
+description word: kills,-0.02265
+description word: tasks,0.0226
+description word: tft,-0.02257
+description word: hamper,-0.02252
+description word: secure fit,-0.02251
+description word: gadgets,-0.02211
+description word: cord plug,0.02207
+description word: hdd ssd,-0.02204
+description word: collection,-0.02194
+description word: free installation,0.02181
+description word: display inches,0.02157
+description word: way bluetooth,-0.02139
+description word: water quality,0.02117
+description word: remotes,-0.02102
+description word: keycaps,0.02086
+description word: damage,-0.02086
+description word: concealed,0.02084
+description word: calling,-0.02077
+description word: single,-0.02057
+description word: format,-0.02053
+description word: combination,-0.02041
+description word: cable adds,-0.02039
+description word: providing,0.02024
+description word: microns,-0.02022
+description word: maintaining,0.02021
+description word: stock,0.02017
+description word: oleophobic,-0.02007
+description word: billion colours,-0.01999
+description word: coconut,0.01998
+description word: containers,0.01991
+description word: vista windows,0.01991
+description word: boiled,0.01986
+description word: friendly customer,0.01977
+description word: end,0.01975
+description word: google voice,0.01946
+description word: ultra bright,0.01945
+description word: bright screen,0.01945
+description word: delivered directly,-0.01931
+description word: sheets,-0.0193
+description word: installation requesting,-0.01919
+description word: requesting installation,-0.01919
+description word: requesting,-0.01919
+description word: wireless bluetooth,0.01909
+description word: free,-0.01909
+description word: jbl,-0.01895
+description word: wide viewing,-0.01889
+description word: receivers,0.01888
+description word: minerals,0.01886
+description word: hesitate,-0.01885
+description word: lifestyle,-0.01885
+description word: shine,0.01881
+description word: provided,0.01876
+description word: players gaming,0.01866
+description word: smartwatch,0.01865
+description word: filling,0.01853
+description word: plugging unplugging,0.01843
+description word: unplugging,0.01843
+description word: avoiding,-0.01826
+description word: occasions,-0.01824
+description word: exquisite,0.01819
+description word: design laptop,0.01818
+description word: fixing,0.01807
+description word: makes cable,0.01797
+description word: grip handle,-0.01796
+description word: drip,-0.0179
+description word: related,0.01774
+description word: primary,0.01761
+description word: compliant,-0.0176
+description word: effortlessly,-0.01759
+description word: function cable,-0.01749
+description word: comes charging,-0.01749
+description word: lens mp,0.01746
+description word: placed,0.01742
+description word: bake,0.01732
+description word: brand website,-0.01718
+description word: aluminum,0.01705
+description word: generic product,0.01701
+description word: hole,-0.01683
+description word: comes hd,0.0168
+description word: pause,0.01677
+description word: length metres,0.01661
+description word: charge cable,-0.01649
+description word: fov,-0.01648
+description word: fov mp,-0.01648
+description word: delivered,-0.01642
+description word: product delivered,-0.01642
+description word: messages,-0.01642
+description word: demo product,-0.01632
+description word: relax,-0.01623
+description word: xs xr,0.0161
+description word: anode,-0.01609
+description word: usb device,0.01608
+description word: compatible device,-0.01606
+description word: pet hair,0.01602
+description word: ps,0.01601
+description word: output amp,-0.01566
+description word: built,-0.0156
+description word: purchase installation,0.01557
+description word: track daily,0.01537
+description word: tone,-0.01534
+description word: hard drives,0.01528
+description word: guarantee,-0.01524
+description word: effectively protect,0.01509
+description word: reusable,-0.01483
+description word: exciting,-0.0148
+description word: day sports,-0.01477
+description word: permanent,0.01477
+description word: foam maker,-0.01476
+description word: mini ipod,0.01474
+description word: hungama,-0.01473
+description word: hungama jiocinema,-0.01473
+description word: eros,-0.01473
+description word: miracast dlna,-0.01473
+description word: hotstar sonyliv,-0.01473
+description word: dlna,-0.01473
+description word: zee eros,-0.01473
+description word: jiocinema,-0.01473
+description word: jiocinema zee,-0.01473
+description word: dlna auto,-0.01473
+description word: sonyliv hungama,-0.01473
+description word: chromecast miracast,-0.01473
+description word: quiet,-0.01459
+description word: sense,-0.01458
+description word: ac hz,0.01456
+description word: cloud based,-0.01449
+description word: resistance level,-0.01447
+description word: level water,-0.01447
+description word: input touch,0.01437
+description word: care,0.0143
+description word: low battery,0.01415
+description word: packed,-0.01402
+description word: transfer data,0.01389
+description word: lightning cables,-0.01386
+description word: proper,-0.01384
+description word: network,0.01376
+description word: plate,-0.01372
+description word: updates,-0.01365
+description word: manufacturer,-0.01361
+description word: mediatek helio,-0.01361
+description word: device does,0.01342
+description word: does require,0.0132
+description word: xbox,-0.01309
+description word: learning,-0.01305
+description word: dial pad,0.01303
+description word: bluetooth wireless,0.01299
+description word: damaging,0.01294
+description word: mentioned,-0.01288
+description word: stay,-0.01282
+description word: uf,0.0128
+description word: tidy,0.01278
+description word: photo,-0.01278
+description word: carrying,0.01258
+description word: ensured,-0.01256
+description word: band width,0.01248
+description word: samsung,-0.01246
+description word: gb storage,0.01243
+description word: male connector,-0.0123
+description word: hdd,-0.01228
+description word: oxygen,0.01218
+description word: compatible android,0.01205
+description word: wall mounting,-0.01203
+description word: service centre,-0.01193
+description word: brand service,-0.01193
+description word: substances,-0.01189
+description word: rotate,-0.01182
+description word: spiral,0.01174
+description word: basket,-0.01173
+description word: information year,0.0116
+description word: built mah,-0.01153
+description word: stylish look,0.0115
+description word: hd touch,-0.01148
+description word: toughest,0.01135
+description word: alexa google,-0.0113
+description word: run mixer,0.01121
+description word: video youtube,0.01121
+description word: built speaker,-0.01115
+description word: powerful performance,-0.01107
+description word: environmental,0.01096
+description word: model,0.0109
+description word: resolution dpi,0.01082
+description word: inch lcd,-0.01079
+description word: usb rechargeable,0.01072
+description word: architecture,-0.0107
+description word: flashcharge,-0.0107
+description word: voice remote,0.01067
+description word: volts includes,0.01047
+description word: files,-0.01046
+description word: shakes smoothies,-0.01034
+description word: iphone iphone,-0.01033
+description word: ipad th,0.01011
+description word: stone,0.01004
+description word: speaker,-0.00994
+description word: juicer jar,0.00981
+description word: power adapter,-0.00975
+description word: qc,0.00971
+description word: mineral,-0.00969
+description word: solve,-0.00966
+description word: true wireless,0.00949
+description word: th,0.00947
+description word: protein,0.0093
+description word: recipe,-0.00928
+description word: metres,0.00924
+description word: water filter,-0.00904
+description word: ieee,0.00896
+description word: noiseless,0.00891
+description word: mounting type,0.0089
+description word: interms,-0.00883
+description word: interms design,-0.00883
+description word: zee,-0.00843
+description word: suitable,0.00835
+description word: damage features,-0.00822
+description word: delivery case,-0.00822
+description word: features matching,-0.00822
+description word: defects damage,-0.00822
+description word: matching description,-0.00822
+description word: returns,-0.00822
+description word: days delivery,-0.00822
+description word: eligible replacement,-0.00822
+description word: product defects,-0.00822
+description word: returns product,-0.00822
+description word: eligible,-0.00822
+description word: product eligible,-0.00822
+description word: easy returns,-0.00822
+description word: replacement days,-0.00816
+description word: adapt,-0.00812
+description word: query,-0.0081
+description word: favourite songs,-0.00807
+description word: fits,-0.00791
+description word: retention,0.00774
+description word: body comes,0.00772
+description word: cable durable,-0.00761
+description word: prolonged,-0.00753
+description word: devices micro,0.00751
+description word: smart watch,0.0075
+description word: body material,-0.00734
+description word: activities,0.00734
+description word: securely,0.00717
+description word: members,0.00714
+description word: high performance,0.00708
+description word: incredibly,-0.00704
+description word: water resistance,0.00703
+description word: just minutes,-0.00703
+description word: smooth touch,-0.00695
+description word: removal,0.00689
+description word: cooking,0.00677
+description word: batteries included,-0.00669
+description word: music watch,-0.00667
+description word: doing,0.00662
+description word: stress,0.00652
+description word: huawei,-0.00641
+description word: xr,-0.00637
+description word: material tpe,0.00631
+description word: calories,-0.00618
+description word: premium metallic,0.00615
+description word: durability,-0.00606
+description word: angle warranty,0.00603
+description word: mirror,-0.006
+description word: pre filter,0.0059
+description word: rapid charge,-0.00586
+description word: garment,0.00583
+description word: ahead,0.00564
+description word: heat distribution,-0.00561
+description word: motor,0.0055
+description word: mapping,0.00535
+description word: meat,-0.00501
+description word: led indicators,0.00497
+description word: dolby atmos,0.00497
+description word: atmos,0.00497
+description word: induction cooktop,-0.00494
+description word: form,0.00491
+description word: amazon customer,-0.00477
+description word: contact amazon,-0.00477
+description word: google tv,0.0047
+description word: method,0.00468
+description word: designed help,0.00466
+description word: sessions,0.00463
+description word: hot,-0.00457
+description word: tensile,0.00452
+description word: device charge,-0.00451
+description word: sets,-0.00448
+description word: solid,-0.00445
+description word: installation product,0.00427
+description word: connect hard,-0.00425
+description word: maximum signal,0.00424
+description word: makes usb,0.00418
+description word: chip makes,0.00418
+description word: support max,0.00418
+description word: cable strong,0.00418
+description word: strong support,0.00418
+description word: power support,0.00418
+description word: water heater,0.00413
+description word: watching,0.00411
+description word: slip design,-0.00407
+description word: gen pendant,0.00392
+description word: storage space,-0.00387
+description word: use easy,-0.00377
+description word: bluetooth aux,-0.00364
+description word: pod,0.00363
+description word: suction,-0.00349
+description word: weight grams,0.00348
+description word: tatasky,0.0031
+description word: resistant,-0.00308
+description word: laundry,0.00306
+description word: oil filled,-0.00305
+description word: durability tangle,0.00298
+description word: tata,0.00296
+description word: saves,0.00292
+description word: sound output,-0.00289
+description word: powerful speakers,0.00282
+description word: host,0.00278
+description word: increase,0.00271
+description word: buds,-0.00249
+description word: break,-0.00247
+description word: gym,0.00243
+description word: skip,-0.00236
+description word: table,-0.00211
+description word: iphone se,-0.00211
+description word: sitting,-0.00206
+description word: ipad stand,0.00204
+description word: auto low,-0.00197
+description word: latency mode,-0.00197
+description word: mounted,-0.00195
+description word: product dimension,-0.00194
+description word: intelligently,-0.00177
+description word: used,-0.00157
+description word: smartphone tablet,0.00153
+description word: ultra filtration,-0.00153
+description word: generation,-0.00151
+description word: design light,-0.00146
+description word: optical mouse,0.00129
+description word: according,-0.00127
+description word: miniature,0.00121
+description word: lpddr,0.00113
+description word: genuine,-0.00107
+description word: regulator,-0.00104
+description word: purify,-0.00093
+description word: ghz ghz,0.00076
+description word: setting,0.00075
+description word: soon,-0.0007
+description word: smart design,-0.00034
+description word: boils,0.00017
+description word: mineral guard,-0.00012
+description word: tablets,-2e-05

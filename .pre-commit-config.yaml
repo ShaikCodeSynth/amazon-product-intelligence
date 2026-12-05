@@ -1,0 +1,10 @@
+# Checks that run before every commit (once per clone: pre-commit install)
+# Run on everything by hand: pre-commit run --all-files
+repos:
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.16.8
+    hooks:
+      - id: ruff-check          # bugs, unused imports, import order
+        args: [--fix]
+      - id: ruff-format         # consistent formatting (fails if a file needs formatting)
+        args: [--check]

@@ -14,8 +14,9 @@ def test_scores_perfect_and_wrong():
 def test_cross_validation_with_groups(products, cfg):
     X, y = build_feature_table(products, cfg)
     model = make_pipeline("logistic_regression", X, cfg)
-    cv = evaluation.cross_validate_model(model, X, y, folds=3, random_state=42,
-                                         groups=variant_groups(products["review_id"]))
+    cv = evaluation.cross_validate_model(
+        model, X, y, folds=3, random_state=42, groups=variant_groups(products["review_id"])
+    )
     assert cv["cv_f1_mean"] > 0.9
     assert {"cv_roc_auc_mean", "cv_roc_auc_std", "cv_accuracy_mean"} <= set(cv)
 
@@ -23,10 +24,10 @@ def test_cross_validation_with_groups(products, cfg):
 def test_explain_logistic_weights(products, cfg):
     X, y = build_feature_table(products, cfg)
     model = make_pipeline("logistic_regression", X, cfg).fit(X, y)
-    labels = explain.text_labels(cfg)                       # as in the real pipeline
+    labels = explain.text_labels(cfg)  # as in the real pipeline
     weights = explain.feature_weights(model, labels).set_index("feature")["weight"]
-    assert weights["word: excellent"] > 0                  # pushes towards high
-    assert weights["word: bad"] < 0                        # pushes towards not high
+    assert weights["word: excellent"] > 0  # pushes towards high
+    assert weights["word: bad"] < 0  # pushes towards not high
 
 
 def test_readable_feature_names():

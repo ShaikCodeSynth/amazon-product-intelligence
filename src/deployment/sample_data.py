@@ -21,9 +21,10 @@ def make_sample(products: pd.DataFrame, rows: int, seed: int = 7) -> pd.DataFram
     sample["product_name"] = sample["product_name"].str.slice(0, 80)
     broken = sample.head(2).copy()
     broken["product_id"] = ["BROKEN_1", "BROKEN_2"]
-    broken.iloc[0, broken.columns.get_loc("discounted_price")] = \
-        broken.iloc[0]["actual_price"] * 2                    # higher than actual price
-    broken.iloc[1, broken.columns.get_loc("review_title")] = ""    # no review titles
+    broken.iloc[0, broken.columns.get_loc("discounted_price")] = (
+        broken.iloc[0]["actual_price"] * 2
+    )  # higher than actual price
+    broken.iloc[1, broken.columns.get_loc("review_title")] = ""  # no review titles
     return pd.concat([sample, broken], ignore_index=True)
 
 
