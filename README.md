@@ -29,7 +29,7 @@
 
 ## ✨ Highlights
 
-| | |
+| Feature | What it gives you |
 |---|---|
 | 🎯 **Two models, two questions** | **Existing product** uses reviews (F1 **0.75**, ROC-AUC **0.85**). **New listing** needs no reviews at all (F1 **0.71**, ROC-AUC **0.81**). |
 | 📏 **Honest scores** | Every score comes with a **95% bootstrap range**; the decision threshold is chosen from the **cost of mistakes**, not fixed at 0.5. |
