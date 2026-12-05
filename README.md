@@ -111,6 +111,18 @@ Tested on **270 products the models never saw** (95% bootstrap range in brackets
 - 🏷️ **New listing** is driven by the category (*batteries & chargers* ↑, *headphones & earbuds* ↓) and description words (*mouse* ↑, *use* ↓).
 - 🌲 Random forest was also tried in both modes and scored lower (cross-validated F1 0.663 and 0.639).
 
+## 🤔 Key decisions
+
+| Decision | Why |
+|---|---|
+| **Two models instead of one** | A product with reviews and a brand-new listing are different questions. One model trained on reviews would be useless for a new listing, so the `new_listing` model uses only what is known before the first review - and is honest that it is less accurate (F1 0.71 vs 0.75). |
+| **Logistic regression over random forest** | It scored higher in 5-fold cross-validation in both modes (0.699 vs 0.663, 0.663 vs 0.639). It is also fast, and its weights show exactly which words and categories push a prediction - which the app shows to the user. |
+| **Model chosen by cross-validation, not the test score** | One 270-product test set can be lucky. Cross-validation decides; the test set is used once, and every score is shown with a 95% bootstrap range. |
+| **Threshold from the cost of mistakes, not 0.5** | The cut-off is the lowest-cost value on out-of-fold training predictions. The costs of a false alarm and a missed product are set in `config/modeling_config.yaml` (equal today), so a business that fears one mistake more can change them without touching code. |
+| **Colour/size variants kept together in the split** | Variants of one product share the same reviews. Splitting them across train and test would leak the answer; grouping them keeps the test products truly unseen. |
+| **A release gate before a model goes live** | Retraining must not quietly make things worse. A new version must beat the baseline by 0.05 F1 and stay within 0.01 cross-validated F1 of the live model, or it is rejected with the reason. |
+| **Drift on inputs (PSI), not accuracy** | True ratings for new products arrive months later. Input drift is the earliest warning available, so it drives the OK / WATCH / ACT status. |
+
 ## 🚀 Quick start
 
 ```powershell
